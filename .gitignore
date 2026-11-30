@@ -1,0 +1,12 @@
+/node_modules/
+/.next/
+/out/
+/.env*
+!/.env.example
+*.tsbuildinfo
+/next-env.d.ts
+/CTET_Paper-1_Bengali_PYQ/
+/CTET_Paper-1_Without-Bengali_PYQ/
+/content-work/
+/supabase/.temp/
+__pycache__/

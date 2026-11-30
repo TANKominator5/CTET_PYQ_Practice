@@ -1,0 +1,4464 @@
+[
+  {
+    "id": "2026-03-01-set-n-english-i",
+    "year": 2026,
+    "session": "March 2026 re-exam",
+    "sitting": "2026-03-01",
+    "label": "Set N",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-N_Main-Test-Booklet_Eng-Hin-Sanskrit_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-N_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-03-01-set-n-core",
+    "year": 2026,
+    "session": "March 2026 re-exam",
+    "sitting": "2026-03-01",
+    "label": "Set N",
+    "format": "Printed booklet",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-N_Main-Test-Booklet_Eng-Hin-Sanskrit_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-N_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-03-01-set-m-english-i",
+    "year": 2026,
+    "session": "March 2026 re-exam",
+    "sitting": "2026-03-01",
+    "label": "Set M",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-M_Main-Test-Booklet_Eng-Hin-Sanskrit_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-M_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-03-01-set-m-core",
+    "year": 2026,
+    "session": "March 2026 re-exam",
+    "sitting": "2026-03-01",
+    "label": "Set M",
+    "format": "Printed booklet",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-M_Main-Test-Booklet_Eng-Hin-Sanskrit_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-M_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-03-01-set-l-english-i",
+    "year": 2026,
+    "session": "March 2026 re-exam",
+    "sitting": "2026-03-01",
+    "label": "Set L",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-L_Main-Test-Booklet_Eng-Hin-Sanskrit_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-L_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-03-01-set-l-core",
+    "year": 2026,
+    "session": "March 2026 re-exam",
+    "sitting": "2026-03-01",
+    "label": "Set L",
+    "format": "Printed booklet",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-L_Main-Test-Booklet_Eng-Hin-Sanskrit_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-L_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-03-01-set-k-english-i",
+    "year": 2026,
+    "session": "March 2026 re-exam",
+    "sitting": "2026-03-01",
+    "label": "Set K",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-K_Main-Test-Booklet_Eng-Hin-Sanskrit_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-K_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-03-01-set-k-core",
+    "year": 2026,
+    "session": "March 2026 re-exam",
+    "sitting": "2026-03-01",
+    "label": "Set K",
+    "format": "Printed booklet",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-K_Main-Test-Booklet_Eng-Hin-Sanskrit_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Mar-2026_01-Mar_Paper-I_Set-K_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-08-set-e-english-i-bengali-ii",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-08",
+    "label": "Set E",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-E_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-E_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-E_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-08-set-e-bengali-i",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-08",
+    "label": "Set E",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-E_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-E_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-E_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-08-set-d-english-i-bengali-ii",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-08",
+    "label": "Set D",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-D_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-D_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-D_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-08-set-d-bengali-i",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-08",
+    "label": "Set D",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-D_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-D_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-D_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-08-set-c-english-i-bengali-ii",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-08",
+    "label": "Set C",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-C_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-C_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-C_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-08-set-c-bengali-i",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-08",
+    "label": "Set C",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-C_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-C_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-C_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-08-set-b-english-i-bengali-ii",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-08",
+    "label": "Set B",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-B_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-B_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-B_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-08-set-b-bengali-i",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-08",
+    "label": "Set B",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-B_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-B_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_08-Feb_Paper-I_Set-B_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-07-set-v-english-i-bengali-ii",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-07",
+    "label": "Set V",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-V_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-V_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-V_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-07-set-v-bengali-i",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-07",
+    "label": "Set V",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-V_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-V_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-V_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-07-set-u-english-i-bengali-ii",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-07",
+    "label": "Set U",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-U_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-U_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-U_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-07-set-u-bengali-i",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-07",
+    "label": "Set U",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-U_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-U_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-U_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-07-set-t-english-i-bengali-ii",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-07",
+    "label": "Set T",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-T_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-T_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-T_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-07-set-t-bengali-i",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-07",
+    "label": "Set T",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-T_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-T_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-T_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-07-set-s-english-i-bengali-ii",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-07",
+    "label": "Set S",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-S_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-S_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-S_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2026-02-07-set-s-bengali-i",
+    "year": 2026,
+    "session": "February 2026",
+    "sitting": "2026-02-07",
+    "label": "Set S",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-S_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-S_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Feb-2026_07-Feb_Paper-I_Set-S_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-12-set-k-english-i-bengali-ii",
+    "year": 2024,
+    "session": "December 2024",
+    "sitting": "2024-12",
+    "label": "Set K",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-K_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-K_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-K_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-12-set-k-bengali-i",
+    "year": 2024,
+    "session": "December 2024",
+    "sitting": "2024-12",
+    "label": "Set K",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-K_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-K_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-K_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-12-set-j-english-i-bengali-ii",
+    "year": 2024,
+    "session": "December 2024",
+    "sitting": "2024-12",
+    "label": "Set J",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-J_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-J_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-J_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-12-set-j-bengali-i",
+    "year": 2024,
+    "session": "December 2024",
+    "sitting": "2024-12",
+    "label": "Set J",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-J_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-J_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-J_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-12-set-i-english-i-bengali-ii",
+    "year": 2024,
+    "session": "December 2024",
+    "sitting": "2024-12",
+    "label": "Set I",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-I_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-I_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-12-set-i-bengali-i",
+    "year": 2024,
+    "session": "December 2024",
+    "sitting": "2024-12",
+    "label": "Set I",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-I_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-I_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-12-set-h-english-i-bengali-ii",
+    "year": 2024,
+    "session": "December 2024",
+    "sitting": "2024-12",
+    "label": "Set H",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-H_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-H_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-H_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-12-set-h-bengali-i",
+    "year": 2024,
+    "session": "December 2024",
+    "sitting": "2024-12",
+    "label": "Set H",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-H_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-H_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2024_Paper-I_Set-H_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-07-set-d-english-i-bengali-ii",
+    "year": 2024,
+    "session": "July 2024",
+    "sitting": "2024-07",
+    "label": "Set D",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-D_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-D_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-D_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-07-set-d-bengali-i",
+    "year": 2024,
+    "session": "July 2024",
+    "sitting": "2024-07",
+    "label": "Set D",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-D_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-D_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-D_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-07-set-c-english-i-bengali-ii",
+    "year": 2024,
+    "session": "July 2024",
+    "sitting": "2024-07",
+    "label": "Set C",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-C_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-C_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-C_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-07-set-c-bengali-i",
+    "year": 2024,
+    "session": "July 2024",
+    "sitting": "2024-07",
+    "label": "Set C",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-C_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-C_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-C_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-07-set-b-english-i-bengali-ii",
+    "year": 2024,
+    "session": "July 2024",
+    "sitting": "2024-07",
+    "label": "Set B",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-B_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-B_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-B_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-07-set-b-bengali-i",
+    "year": 2024,
+    "session": "July 2024",
+    "sitting": "2024-07",
+    "label": "Set B",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-B_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-B_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-B_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-07-set-a-english-i-bengali-ii",
+    "year": 2024,
+    "session": "July 2024",
+    "sitting": "2024-07",
+    "label": "Set A",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-A_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-A_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-A_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-07-set-a-bengali-i",
+    "year": 2024,
+    "session": "July 2024",
+    "sitting": "2024-07",
+    "label": "Set A",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-A_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-A_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jul-2024_Paper-I_Set-A_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-01-set-l-english-i-bengali-ii",
+    "year": 2024,
+    "session": "January 2024",
+    "sitting": "2024-01",
+    "label": "Set L",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-L_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-L_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-L_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-01-set-l-bengali-i",
+    "year": 2024,
+    "session": "January 2024",
+    "sitting": "2024-01",
+    "label": "Set L",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-L_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-L_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-L_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-01-set-k-english-i-bengali-ii",
+    "year": 2024,
+    "session": "January 2024",
+    "sitting": "2024-01",
+    "label": "Set K",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-K_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-K_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-K_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-01-set-k-bengali-i",
+    "year": 2024,
+    "session": "January 2024",
+    "sitting": "2024-01",
+    "label": "Set K",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-K_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-K_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-K_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-01-set-j-english-i-bengali-ii",
+    "year": 2024,
+    "session": "January 2024",
+    "sitting": "2024-01",
+    "label": "Set J",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-J_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-J_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-J_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-01-set-j-bengali-i",
+    "year": 2024,
+    "session": "January 2024",
+    "sitting": "2024-01",
+    "label": "Set J",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-J_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-J_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-J_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-01-set-i-english-i-bengali-ii",
+    "year": 2024,
+    "session": "January 2024",
+    "sitting": "2024-01",
+    "label": "Set I",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-I_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-I_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2024-01-set-i-bengali-i",
+    "year": 2024,
+    "session": "January 2024",
+    "sitting": "2024-01",
+    "label": "Set I",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-I_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-I_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jan-2024_Paper-I_Set-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-08-set-d-english-i-bengali-ii",
+    "year": 2023,
+    "session": "August 2023",
+    "sitting": "2023-08",
+    "label": "Set D",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-D_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-D_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-D_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-08-set-d-bengali-i",
+    "year": 2023,
+    "session": "August 2023",
+    "sitting": "2023-08",
+    "label": "Set D",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-D_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-D_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-D_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-08-set-c-english-i-bengali-ii",
+    "year": 2023,
+    "session": "August 2023",
+    "sitting": "2023-08",
+    "label": "Set C",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-C_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-C_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-C_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-08-set-c-bengali-i",
+    "year": 2023,
+    "session": "August 2023",
+    "sitting": "2023-08",
+    "label": "Set C",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-C_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-C_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-C_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-08-set-b-english-i-bengali-ii",
+    "year": 2023,
+    "session": "August 2023",
+    "sitting": "2023-08",
+    "label": "Set B",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-B_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-B_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-B_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-08-set-b-bengali-i",
+    "year": 2023,
+    "session": "August 2023",
+    "sitting": "2023-08",
+    "label": "Set B",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-B_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-B_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-B_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-08-set-a-english-i-bengali-ii",
+    "year": 2023,
+    "session": "August 2023",
+    "sitting": "2023-08",
+    "label": "Set A",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-A_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-A_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-A_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-08-set-a-bengali-i",
+    "year": 2023,
+    "session": "August 2023",
+    "sitting": "2023-08",
+    "label": "Set A",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-A_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-A_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Aug-2023_Paper-I_Set-A_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-02-07-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-02-07",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-07_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-07_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-02-07-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-02-07",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-07_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-07_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-02-06-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-02-06",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-06_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-06_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-02-06-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-02-06",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-06_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-06_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-02-04-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-02-04",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-04_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-04_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-02-04-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-02-04",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-04_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-04_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-02-03-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-02-03",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-03_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-03_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-02-03-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-02-03",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-03_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-03_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-02-02-hindi-i-bengali-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-02-02",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language2"
+    ],
+    "omissions": [
+      "Language I (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-02_Paper-I_L1-Hindi_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-02_Paper-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-02-02-english-i-bengali-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-02-02",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-02_Paper-I_L1-English_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-02_Paper-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-02-01-hindi-i-bengali-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-02-01",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language2"
+    ],
+    "omissions": [
+      "Language I (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-01_Paper-I_L1-Hindi_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-01_Paper-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-02-01-english-i-bengali-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-02-01",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-01_Paper-I_L1-English_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-02-01_Paper-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-30-hindi-i-bengali-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-30",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language2"
+    ],
+    "omissions": [
+      "Language I (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-30_Paper-I_L1-Hindi_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-30_Paper-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-30-english-i-bengali-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-30",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-30_Paper-I_L1-English_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-30_Paper-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-29-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-29",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-29_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-29_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-29-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-29",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-29_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-29_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-28-hindi-i-bengali-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-28",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language2"
+    ],
+    "omissions": [
+      "Language I (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-28_Paper-I_L1-Hindi_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-28_Paper-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-28-english-i-bengali-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-28",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-28_Paper-I_L1-English_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-28_Paper-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-27-hindi-i-bengali-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-27",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language2"
+    ],
+    "omissions": [
+      "Language I (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-27_Paper-I_L1-Hindi_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-27_Paper-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-27-english-i-bengali-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-27",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-27_Paper-I_L1-English_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-27_Paper-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-25-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-25",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-25_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-25_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-25-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-25",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-25_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-25_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-24-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-24",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-24_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-24_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-24-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-24",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-24_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-24_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-23-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-23",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-23_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-23_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-23-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-23",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-23_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-23_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-20-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-20",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-20_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-20_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-20-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-20",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-20_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-20_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-18-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-18",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-18_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-18_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-18-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-18",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-18_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-18_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-17-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-17",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-17-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-17",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-11-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-11",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-11_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-11_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-11-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-11",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-11_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-11_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-10-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-10",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-10_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-10_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-10-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-10",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-10_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-10_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2023-01-09-hindi-i-bengali-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-09",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language2"
+    ],
+    "omissions": [
+      "Language I (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-09_Paper-I_L1-Hindi_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-09_Paper-I_L1-Assamese_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-09_Paper-I_L1-Sanskrit_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-09_Paper-I_L1-Urdu_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-09_Paper-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": [
+      "The included questions also match the Assamese I / Bengali II booklet for this shift.",
+      "The included questions also match the Sanskrit I / Bengali II booklet for this shift.",
+      "The included questions also match the Urdu I / Bengali II booklet for this shift."
+    ]
+  },
+  {
+    "id": "2023-01-09-english-i-bengali-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2023-01-09",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-09_Paper-I_L1-English_L2-Bengali_Question-Paper_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2023-01-09_Paper-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2022-12-29-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2022-12-29",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2022-12-29_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2022-12-29_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2022-12-29-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2022-12-29",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2022-12-29_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2022-12-29_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2022-12-28-hindi-i-english-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2022-12-28",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "Hindi",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs"
+    ],
+    "omissions": [
+      "Language I (Hindi)",
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2022-12-28_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2022-12-28_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2022-12-28-english-i-hindi-ii",
+    "year": 2022,
+    "session": "December 2022",
+    "sitting": "2022-12-28",
+    "label": "Morning shift",
+    "format": "Original CBT",
+    "language1": "English",
+    "language2": "Hindi",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (Hindi)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2022-CBT_2022-12-28_Paper-I_L1-English_L2-Hindi_Question-Paper_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2022-CBT_2022-12-28_Paper-I_Answer-Key_No-Bengali_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2021-01-set-i-english-i-bengali-ii",
+    "year": 2021,
+    "session": "January 2021",
+    "sitting": "2021-01",
+    "label": "Set I",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jan-2021_Paper-I_Set-I_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jan-2021_Paper-I_Set-I_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jan-2021_Paper-I_Set-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2021-01-set-i-bengali-i",
+    "year": 2021,
+    "session": "January 2021",
+    "sitting": "2021-01",
+    "label": "Set I",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jan-2021_Paper-I_Set-I_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Jan-2021_Paper-I_Set-I_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jan-2021_Paper-I_Set-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2019-12-set-a-english-i-bengali-ii",
+    "year": 2019,
+    "session": "December 2019",
+    "sitting": "2019-12",
+    "label": "Set A",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2019_Paper-I_Set-A_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2019_Paper-I_Set-A_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2019_Paper-I_Set-A_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2019-12-set-a-bengali-i",
+    "year": 2019,
+    "session": "December 2019",
+    "sitting": "2019-12",
+    "label": "Set A",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2019_Paper-I_Set-A_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2019_Paper-I_Set-A_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2019_Paper-I_Set-A_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2019-07-set-p-english-i-bengali-ii",
+    "year": 2019,
+    "session": "July 2019",
+    "sitting": "2019-07",
+    "label": "Set P",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jul-2019_Paper-I_Set-P_Main-Test-Booklet_Eng-Hin_Unofficial-adda247.pdf",
+        "name": "Adda247",
+        "kind": "third-party",
+        "url": "https://www.adda247.com/"
+      },
+      {
+        "file": "CTET_Jul-2019_Paper-I_Set-P_Bengali-Language-Supplement_Unofficial-adda247.pdf",
+        "name": "Adda247",
+        "kind": "third-party",
+        "url": "https://www.adda247.com/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jul-2019_Paper-I_Set-P_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2019-07-set-p-bengali-i",
+    "year": 2019,
+    "session": "July 2019",
+    "sitting": "2019-07",
+    "label": "Set P",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Jul-2019_Paper-I_Set-P_Main-Test-Booklet_Eng-Hin_Unofficial-adda247.pdf",
+        "name": "Adda247",
+        "kind": "third-party",
+        "url": "https://www.adda247.com/"
+      },
+      {
+        "file": "CTET_Jul-2019_Paper-I_Set-P_Bengali-Language-Supplement_Unofficial-adda247.pdf",
+        "name": "Adda247",
+        "kind": "third-party",
+        "url": "https://www.adda247.com/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Jul-2019_Paper-I_Set-P_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2018-12-set-i-english-i-bengali-ii",
+    "year": 2018,
+    "session": "December 2018",
+    "sitting": "2018-12",
+    "label": "Set I",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2018_Paper-I_Set-I_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2018_Paper-I_Set-I_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2018_Paper-I_Set-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2018-12-set-i-bengali-i",
+    "year": 2018,
+    "session": "December 2018",
+    "sitting": "2018-12",
+    "label": "Set I",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "CTET_Dec-2018_Paper-I_Set-I_Main-Test-Booklet_Eng-Hin_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      },
+      {
+        "file": "CTET_Dec-2018_Paper-I_Set-I_Bengali-Language-Supplement_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "keys": [
+      {
+        "file": "CTET_Dec-2018_Paper-I_Set-I_Answer-Key_Official.pdf",
+        "name": "CBSE",
+        "kind": "official",
+        "url": "https://ctet.nic.in/archive/"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "2014-09-set-p-bengali-ii",
+    "year": 2014,
+    "session": "September 2014",
+    "sitting": "2014-09",
+    "label": "Set P",
+    "format": "Printed booklet",
+    "language1": null,
+    "language2": "Bengali",
+    "sections": [
+      "language2"
+    ],
+    "omissions": [],
+    "partial": true,
+    "sources": [
+      {
+        "file": "CTET_Sep-2014_Paper-I_Set-P_Bengali-Language-Supplement_Unofficial-testbook.pdf",
+        "name": "Testbook",
+        "kind": "third-party",
+        "url": "https://testbook.com/ctet/previous-year-papers"
+      }
+    ],
+    "keys": [],
+    "notes": [
+      "Only the Bengali supplement is verified for this set. Candidates originally selected one Bengali section."
+    ]
+  },
+  {
+    "id": "2014-09-set-p-bengali-i",
+    "year": 2014,
+    "session": "September 2014",
+    "sitting": "2014-09",
+    "label": "Set P",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": null,
+    "sections": [
+      "language1"
+    ],
+    "omissions": [],
+    "partial": true,
+    "sources": [
+      {
+        "file": "CTET_Sep-2014_Paper-I_Set-P_Bengali-Language-Supplement_Unofficial-testbook.pdf",
+        "name": "Testbook",
+        "kind": "third-party",
+        "url": "https://testbook.com/ctet/previous-year-papers"
+      }
+    ],
+    "keys": [],
+    "notes": [
+      "Only the Bengali supplement is verified for this set. Candidates originally selected one Bengali section."
+    ]
+  },
+  {
+    "id": "2014-02-set-k-bengali-ii",
+    "year": 2014,
+    "session": "February 2014",
+    "sitting": "2014-02",
+    "label": "Set K",
+    "format": "Printed booklet",
+    "language1": null,
+    "language2": "Bengali",
+    "sections": [
+      "language2"
+    ],
+    "omissions": [],
+    "partial": true,
+    "sources": [
+      {
+        "file": "CTET_Feb-2014_Paper-I_Set-K_Bengali-Language-Supplement_Unofficial-testbook.pdf",
+        "name": "Testbook",
+        "kind": "third-party",
+        "url": "https://testbook.com/ctet/previous-year-papers"
+      }
+    ],
+    "keys": [],
+    "notes": [
+      "Only the Bengali supplement is verified for this set. Candidates originally selected one Bengali section."
+    ]
+  },
+  {
+    "id": "2014-02-set-k-bengali-i",
+    "year": 2014,
+    "session": "February 2014",
+    "sitting": "2014-02",
+    "label": "Set K",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": null,
+    "sections": [
+      "language1"
+    ],
+    "omissions": [],
+    "partial": true,
+    "sources": [
+      {
+        "file": "CTET_Feb-2014_Paper-I_Set-K_Bengali-Language-Supplement_Unofficial-testbook.pdf",
+        "name": "Testbook",
+        "kind": "third-party",
+        "url": "https://testbook.com/ctet/previous-year-papers"
+      }
+    ],
+    "keys": [],
+    "notes": [
+      "Only the Bengali supplement is verified for this set. Candidates originally selected one Bengali section."
+    ]
+  },
+  {
+    "id": "2013-07-set-a-bengali-ii",
+    "year": 2013,
+    "session": "July 2013",
+    "sitting": "2013-07",
+    "label": "Set A",
+    "format": "Printed booklet",
+    "language1": null,
+    "language2": "Bengali",
+    "sections": [
+      "language2"
+    ],
+    "omissions": [],
+    "partial": true,
+    "sources": [
+      {
+        "file": "CTET_Jul-2013_Paper-I_Set-A_Bengali-Language-Supplement_Unofficial-testbook.pdf",
+        "name": "Testbook",
+        "kind": "third-party",
+        "url": "https://testbook.com/ctet/previous-year-papers"
+      }
+    ],
+    "keys": [],
+    "notes": [
+      "Only the Bengali supplement is verified for this set. Candidates originally selected one Bengali section."
+    ]
+  },
+  {
+    "id": "2013-07-set-a-bengali-i",
+    "year": 2013,
+    "session": "July 2013",
+    "sitting": "2013-07",
+    "label": "Set A",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": null,
+    "sections": [
+      "language1"
+    ],
+    "omissions": [],
+    "partial": true,
+    "sources": [
+      {
+        "file": "CTET_Jul-2013_Paper-I_Set-A_Bengali-Language-Supplement_Unofficial-testbook.pdf",
+        "name": "Testbook",
+        "kind": "third-party",
+        "url": "https://testbook.com/ctet/previous-year-papers"
+      }
+    ],
+    "keys": [],
+    "notes": [
+      "Only the Bengali supplement is verified for this set. Candidates originally selected one Bengali section."
+    ]
+  },
+  {
+    "id": "2012-11-set-g-bengali-ii",
+    "year": 2012,
+    "session": "November 2012",
+    "sitting": "2012-11",
+    "label": "Set G",
+    "format": "Printed booklet",
+    "language1": null,
+    "language2": "Bengali",
+    "sections": [
+      "language2"
+    ],
+    "omissions": [],
+    "partial": true,
+    "sources": [
+      {
+        "file": "CTET_Nov-2012_Paper-I_Set-G_Bengali-Language-Supplement_Unofficial-testbook.pdf",
+        "name": "Testbook",
+        "kind": "third-party",
+        "url": "https://testbook.com/ctet/previous-year-papers"
+      }
+    ],
+    "keys": [],
+    "notes": [
+      "Only the Bengali supplement is verified for this set. Candidates originally selected one Bengali section."
+    ]
+  },
+  {
+    "id": "2012-11-set-g-bengali-i",
+    "year": 2012,
+    "session": "November 2012",
+    "sitting": "2012-11",
+    "label": "Set G",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": null,
+    "sections": [
+      "language1"
+    ],
+    "omissions": [],
+    "partial": true,
+    "sources": [
+      {
+        "file": "CTET_Nov-2012_Paper-I_Set-G_Bengali-Language-Supplement_Unofficial-testbook.pdf",
+        "name": "Testbook",
+        "kind": "third-party",
+        "url": "https://testbook.com/ctet/previous-year-papers"
+      }
+    ],
+    "keys": [],
+    "notes": [
+      "Only the Bengali supplement is verified for this set. Candidates originally selected one Bengali section."
+    ]
+  }
+]

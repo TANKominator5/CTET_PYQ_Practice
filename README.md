@@ -1,0 +1,29 @@
+# Practice Desk
+
+A CTET Paper I practice website built with Next.js, Tailwind CSS, and Supabase. The library indexes the two supplied Bengali and non-Bengali PDF archives. Papers open for attempts once the question text, scoring rules, translations, and explanations are reviewed.
+
+## Run locally
+
+1. Run `npm ci`.
+2. Copy `.env.example` to `.env.local`. Use the Supabase project URL and its **publishable key**. Set `SITE_URL` to `http://localhost:3000` for local development.
+3. Apply the SQL files in `supabase/migrations/` in order to the CTET project.
+4. [Enable Google sign-in](https://supabase.com/docs/guides/auth/social-login/auth-google) in Supabase. Add the Supabase Google provider callback URL to the Google OAuth client and `http://localhost:3000/auth/callback` to the Supabase redirect allow list. Enter the Google client secret in Supabase, not in this repository.
+5. Run `npm run dev` and open `http://localhost:3000`. `npm run check` validates the types and ready editions; `npm run build` builds the website.
+
+The public landing page includes an interactive example. Library, attempt, and dashboard pages require Google sign-in. Scoring and deadlines are enforced in PostgreSQL. Answer keys and explanations for an active Exam are kept off the client.
+
+## Process the archive
+
+Keep the two PDF folders at the repository root. Raw PDFs and extraction drafts are ignored by Git.
+
+```sh
+python -m pip install -r scripts/requirements.txt
+python scripts/catalog.py --write
+python scripts/extract_sources.py
+```
+
+The extraction step creates draft question slots, PDF page references, and matched official keys in `content-work/`. Unresolved codes and missing keys remain visibly unresolved. Verify OMR layout, passage ranges, diagrams, option numbering, and CBT printed question numbers against the original pages. Some source pages need OCR or manual transcription. The extracted key is evidence to review, not permission to publish an answer.
+
+Place a reviewed edition in `data/papers/<catalog-id>.json`. It can use shared passages and source metadata, like the February 2014 Bengali edition. Use the original printed question numbers. A full paper needs English/Bengali explanations, and its English questions need Bengali translations. A standalone Bengali supplement needs Bengali explanations only. Every explanation identifies why each option fits or does not fit and adds a short topic note. Record the actual model and reasoning effort for independently solved answers; if the effort is unavailable, disclose that.
+
+Run `npm run check` before publishing, then use `npm run --silent content:sql` to generate edition inserts for a migration. Retain the previous question file as `<catalog-id>.<revision>.json` when replacing it so past attempts can still be reviewed. The app uses a content hash as the revision; published scoring rows are never overwritten.

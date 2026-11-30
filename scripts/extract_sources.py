@@ -1,0 +1,129 @@
+"""Extract dated answer-key rows and question page references for editorial review."""
+
+import argparse
+import json
+import re
+from pathlib import Path
+
+import pymupdf
+
+from catalog import ARCHIVES, QUESTION_ID, ROOT
+
+ACCEPTED = dict(zip("ABCDEFZ", [[1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4], [1, 2, 3, 4]]))
+CBT_ROW = re.compile(r"^0*(\d{1,3})\s*\n\s*([1-49](?:\s*,\s*[1-4])*)\s*\n\s*([A-Z][A-Z /-]+)$", re.M)
+PRINTED_ROW = re.compile(r"\|\s*(\d{1,3})\s+([A-Z0-9,*& /-]+?)\s*(?=\|)")
+PRINTED_QUESTION = re.compile(r"^\s*(\d{1,3})\.\s*", re.M)
+
+
+def score(code, legend):
+    if code in ACCEPTED and legend:
+        return {"kind": "choices", "options": ACCEPTED[code]}
+    if re.fullmatch(r"[1-4](?:\s*[,/&]\s*[1-4])*", code):
+        return {"kind": "choices", "options": sorted(set(map(int, re.findall("[1-4]", code))))}
+    return None
+
+
+def extract_key(path):
+    entries = {}
+    with pymupdf.open(path) as document:
+        if "-CBT_" in path.name:
+            pages = [page.get_text() for page in document]
+            for page_no, page in enumerate(pages, 1):
+                for number, code, subject in CBT_ROW.findall(page):
+                    entries[subject.strip(), int(number)] = dict(code=code, rule=score(code, False), page=page_no)
+        else:
+            pages = [page.get_text() for page in document]
+            for page_no, page in enumerate(pages, 1):
+                match = re.search(r"\b(?:MAIN|ENGLISH|HINDI|BENGALI|BANGLA)\b", page, re.I)
+                if not match:
+                    continue
+                subject = match.group().upper().replace("BANGLA", "BENGALI")
+                legend = bool(re.search(r"\bA\s*=\s*1\s*,\s*2\b", page))
+                for number, code in PRINTED_ROW.findall(page):
+                    entries[subject, int(number)] = dict(code=code, rule=score(code, legend), page=page_no)
+    return entries
+
+
+def question_locations(path):
+    locations = {}
+    with pymupdf.open(path) as document:
+        for page_no, page in enumerate(document, 1):
+            text = page.get_text()
+            if "-CBT_" in path.name:
+                for identifier, _, number in QUESTION_ID.findall(text):
+                    locations.setdefault(int(number), []).append(dict(file=path.name, page=page_no, id=identifier))
+            else:
+                for number in set(PRINTED_QUESTION.findall(text)):
+                    locations.setdefault(int(number), []).append(dict(file=path.name, page=page_no))
+    return locations
+
+
+def section(number):
+    return ("cdp", "math", "evs", "language1", "language2")[(number - 1) // 30]
+
+
+def draft(paper, keys, locations):
+    is_cbt = paper["format"] == "Original CBT"
+    subject_by_section = {
+        "cdp": "CDP" if is_cbt else "MAIN",
+        "math": "MATHS" if is_cbt else "MAIN",
+        "evs": "EVS" if is_cbt else "MAIN",
+        "language1": (paper["language1"] or "").upper(),
+        "language2": (paper["language2"] or "").upper(),
+    }
+    questions = []
+    for number in range(1, 151):
+        part = section(number)
+        if part not in paper["sections"]:
+            continue
+        subject = subject_by_section[part]
+        sources = locations.get(number, [])
+        if not is_cbt:
+            sources = [source for source in sources if ("_Bengali-Language-Supplement_" in source["file"]) == (subject == "BENGALI")]
+        questions.append(dict(number=number, section=part, language="bn" if subject == "BENGALI" else "en",
+            candidateSources=sources, key=keys.get((subject, number))))
+    return questions
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--paper", help="Limit extraction to a paper ID; otherwise process the whole catalog.")
+    parser.add_argument("--output", type=Path, default=ROOT / "content-work")
+    args = parser.parse_args()
+    papers = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
+    if args.paper:
+        papers = [paper for paper in papers if paper["id"] == args.paper]
+    if not papers:
+        raise SystemExit("No catalog entries match.")
+    if args.output.resolve().is_relative_to(ROOT / "data"):
+        raise SystemExit("Write drafts outside the published data directory.")
+    paths = {file.name: file for archive in ARCHIVES for file in (ROOT / archive).rglob("*.pdf")}
+    key_cache = {}
+    location_cache = {}
+    args.output.mkdir(parents=True, exist_ok=True)
+    stats = [0, 0, 0]
+    for paper in papers:
+        key_file = paper["keys"][0]["file"] if paper["keys"] else None
+        keys = {}
+        if key_file:
+            if key_file not in key_cache:
+                key_cache[key_file] = extract_key(paths[key_file])
+            keys = key_cache[key_file]
+        locations = {}
+        for source in paper["sources"][:1] if paper["format"] == "Original CBT" else paper["sources"]:
+            file = source["file"]
+            if file not in location_cache:
+                location_cache[file] = question_locations(paths[file])
+            for number, found in location_cache[file].items():
+                locations.setdefault(number, []).extend(found)
+        rows = draft(paper, keys, locations)
+        stats[0] += len(rows)
+        stats[1] += sum(row["key"] is not None for row in rows)
+        stats[2] += sum(row["key"] is not None and row["key"]["rule"] is None for row in rows)
+        (args.output / f'{paper["id"]}.draft.json').write_text(
+            json.dumps(dict(paper=paper, questions=rows), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"Staged {stats[0]} question slots across {len(papers)} variants; {stats[1]} matched key rows, {stats[2]} matched rows need code review.")
+
+
+if __name__ == "__main__":
+    main()
