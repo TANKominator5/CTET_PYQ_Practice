@@ -132,29 +132,34 @@ def candidates(reference, destination):
     return matches
 
 
-def bengali_i_passages(path):
-    """Match the two full passages before reusing Language I for February 7."""
+def read_passages(path, part):
+    """Associate each language question with the passage named in its directions."""
+    pages, numbers = profile("07", part)
     passages = {}
     passage = None
     with pymupdf.open(path) as document:
-        for page_number in profile("07", "bengali-i")[0]:
+        for page_number in pages:
             page = document[page_number - 1]
             for spans in page_lines(page):
                 x, y = spans[0]["origin"]
                 text = "".join(span["text"] for span in spans).strip()
                 if y < 70 or y > page.rect.height - 48 or FURNITURE.match(text) or text == str(page_number):
                     continue
-                if text.startswith("[>ìƒ¢Å"):
-                    passage = "prose" if "Kƒ¸à}Å[i¡" in text else "poem" if "A¡[¤t¡à[i¡" in text else None
-                    if passage:
-                        if passage in passages:
-                            raise ValueError(f"{path.name}: repeated Bengali I passage")
-                        passages[passage] = []
-                elif 35 <= x <= 70 and NUMBER.match(text):
+                if text.startswith(("Read the passage", "Read the extract", "[>ìƒ¢Å")) and x < 54:
+                    limits = [int(n) for n in re.findall(r"\d{2,3}", text) if int(n) in numbers]
+                    if len(limits) != 2 or limits[0] > limits[1]:
+                        raise ValueError(f"{path.name} p{page_number}: unreadable {part} passage directions")
+                    passage = tuple(limits)
+                    if passage in passages:
+                        raise ValueError(f"{path.name}: repeated {part} passage for {passage}")
+                    passages[passage] = []
+                elif 35 <= x <= 70 and (number := NUMBER.match(text)) and int(number[1]) in numbers:
                     passage = None
                 elif passage:
                     passages[passage].append(text)
-    return {name: normalize(lines) for name, lines in passages.items()}
+    if len(passages) != 2 or not all(passages.values()):
+        raise ValueError(f"{path.name}: expected two complete {part} passages")
+    return {n: normalize(lines) for (start, end), lines in passages.items() for n in range(start, end + 1)}
 
 
 def assemble(parts, mappings, overrides, target, base_letter, files, source, key):
@@ -212,7 +217,7 @@ def main():
     if args.write and not args.variant:
         parser.error("--write requires --variant.")
     selected_sets = args.set or letters
-    if args.write and selected_sets != base_letter and (args.day, args.variant) != ("07", "bengali-i"):
+    if args.write and selected_sets != base_letter and args.day != "07":
         parser.error("Passage and figure verification for these reordered editions is still in review.")
     archive = {path.name: path for folder in ARCHIVES for path in (ROOT / folder).rglob("*.pdf")}
     lookup = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
@@ -259,11 +264,17 @@ def main():
                 ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             continue
         key = extract_key(archive[files[letter]["key"]])
-        if letter != base_letter:
-            base_passages = bengali_i_passages(archive[files[base_letter]["bengali-i"]])
-            target_passages = bengali_i_passages(archive[files[letter]["bengali-i"]])
-            if set(base_passages) != {"prose", "poem"} or not all(base_passages.values()) or target_passages != base_passages:
-                raise ValueError(f"{letter}: Bengali I passage wording needs review.")
+        if args.day == "07":
+            for part in all_parts[1:]:
+                base_passages = read_passages(archive[files[base_letter][part]], part)
+                reviewed_passages = {n for n, q in review[part].items() if q["text"].get("passage")}
+                if set(base_passages) != reviewed_passages:
+                    raise ValueError(f"Set {base_letter}: {part} passage links do not match the booklet.")
+                if letter != base_letter:
+                    target_passages = read_passages(archive[files[letter][part]], part)
+                    for number, (original, _, _) in mapped[part].items():
+                        if target_passages.get(number) != base_passages.get(original):
+                            raise ValueError(f"{letter} {part} Q{number}: passage wording or association differs.")
         result = assemble(all_parts, mapped, overrides, letter, base_letter, files[letter], review, key)
         output = ROOT / "data" / "papers" / f"{prefix}{letter.lower()}-{args.variant}.json"
         serialized = json.dumps(result, ensure_ascii=False, indent=2) + "\n"

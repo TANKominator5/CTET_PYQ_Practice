@@ -33,9 +33,10 @@ The March 2026 re-exam booklets share questions but have different question and 
 python scripts/march_2026.py data/editorial/march-2026-core.json --english data/editorial/march-2026-english.json --write
 ```
 
-The February 7, 2026 Bengali I editions derive from the reviewed Set S. The importer matches printed questions and option order, verifies both Bengali passages and compares the resulting scores with each set's final key:
+The February 7, 2026 editions derive from the reviewed Set S. The importer matches printed questions and option order, verifies passage wording and question links, and compares the resulting scores with each set's final key:
 
 ```sh
+python scripts/february_2026.py 07 --variant english-i-bengali-ii --write
 python scripts/february_2026.py 07 --variant bengali-i --write
 ```
 
