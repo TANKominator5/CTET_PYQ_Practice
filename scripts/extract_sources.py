@@ -46,15 +46,29 @@ def extract_key(path):
 
 def question_locations(path):
     locations = {}
+    image_clips = []
     with pymupdf.open(path) as document:
         for page_no, page in enumerate(document, 1):
-            text = page.get_text()
             if "-CBT_" in path.name:
-                for identifier, _, number in QUESTION_ID.findall(text):
-                    locations.setdefault(int(number), []).append(dict(file=path.name, page=page_no, id=identifier))
+                markers = [(block[1], "id", match)
+                    for block in page.get_text("blocks") if block[6] == 0
+                    for match in QUESTION_ID.findall(block[4])]
+                images = [(info["bbox"][1], "image", [round(value, 2) for value in info["bbox"]])
+                    for info in page.get_image_info() if info["bbox"][3] - info["bbox"][1] > 10]
+                for _, kind, value in sorted(markers + images, key=lambda item: item[0]):
+                    if kind == "image":
+                        image_clips.append(dict(page=page_no, box=value))
+                        continue
+                    identifier, _, number = value
+                    locations.setdefault(int(number), []).append(dict(file=path.name,
+                        page=image_clips[0]["page"] if image_clips else page_no, id=identifier,
+                        metadataPage=page_no, images=image_clips))
+                    image_clips = []
             else:
-                for number in set(PRINTED_QUESTION.findall(text)):
-                    locations.setdefault(int(number), []).append(dict(file=path.name, page=page_no))
+                for number in set(PRINTED_QUESTION.findall(page.get_text())):
+                    number = int(number)
+                    if 1 <= number <= 150:
+                        locations.setdefault(number, []).append(dict(file=path.name, page=page_no))
     return locations
 
 
