@@ -27,6 +27,12 @@ The extraction step creates draft question slots, PDF page references, and match
 For example, `python scripts/render_source.py 2023-01-09-english-i-bengali-ii 2` saves local crops for Q2, including any continuation on the next PDF page. For a scan without a detected page reference, use `--page` and, if needed, `--source`.
 Use `python scripts/extract_sources.py --printed-text` to also stage embedded text with page and font information. Check legacy Bengali font output against rendered evidence; extracted glyphs are often not valid Bengali text.
 
+The March 2026 re-exam booklets share questions but have different question and option orders. The importer checks each version against its source PDF and final key before reusing translations and notes. To regenerate those eight editions:
+
+```sh
+python scripts/march_2026.py data/editorial/march-2026-core.json --english data/editorial/march-2026-english.json --write
+```
+
 Place a reviewed edition in `data/papers/<catalog-id>.json`. It can use shared passages and source metadata, like the February 2014 Bengali edition. Use the original printed question numbers. A full paper needs English/Bengali explanations, and its English questions need Bengali translations. A standalone Bengali supplement needs Bengali explanations only. Every explanation identifies why each option fits or does not fit and adds a short topic note. Record the actual model and reasoning effort for independently solved answers; if the effort is unavailable, disclose that.
 
 Run `npm run check` before publishing, then use `npm run --silent content:sql` to generate edition inserts for a migration. Retain the previous question file as `<catalog-id>.<revision>.json` when replacing it so past attempts can still be reviewed. The app uses a content hash as the revision; published scoring rows are never overwritten.
