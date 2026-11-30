@@ -33,6 +33,14 @@ The March 2026 re-exam booklets share questions but have different question and 
 python scripts/march_2026.py data/editorial/march-2026-core.json --english data/editorial/march-2026-english.json --write
 ```
 
+The February 7, 2026 Bengali I editions derive from the reviewed Set S. The importer matches printed questions and option order, verifies both Bengali passages and compares the resulting scores with each set's final key:
+
+```sh
+python scripts/february_2026.py 07 --variant bengali-i --write
+```
+
+Run `python scripts/february_2026.py 08` to stage candidate matches for the February 8 booklets in `content-work/`.
+
 Place a reviewed edition in `data/papers/<catalog-id>.json`. It can use shared passages and source metadata, like the February 2014 Bengali edition. Use the original printed question numbers. A full paper needs English/Bengali explanations, and its English questions need Bengali translations. A standalone Bengali supplement needs Bengali explanations only. Every explanation identifies why each option fits or does not fit and adds a short topic note. Record the actual model and reasoning effort for independently solved answers; if the effort is unavailable, disclose that.
 
 Run `npm run check` before publishing, then use `npm run --silent content:sql` to generate edition inserts for a migration. Retain the previous question file as `<catalog-id>.<revision>.json` when replacing it so past attempts can still be reviewed. The app uses a content hash as the revision; published scoring rows are never overwritten.
