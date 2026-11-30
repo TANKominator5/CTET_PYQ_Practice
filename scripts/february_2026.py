@@ -223,8 +223,6 @@ def main():
     if args.write and not args.variant:
         parser.error("--write requires --variant.")
     selected_sets = args.set or letters
-    if args.write and selected_sets != base_letter and (args.day, args.variant) == ("08", "english-i-bengali-ii"):
-        parser.error("Passage and figure verification for these reordered editions is still in review.")
     archive = {path.name: path for folder in ARCHIVES for path in (ROOT / folder).rglob("*.pdf")}
     lookup = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
     lookup = {paper["id"]: paper for paper in lookup}
@@ -262,8 +260,12 @@ def main():
             source, destination = questions[base_letter][part], questions[letter][part]
             found = candidates(source, destination)
             mapped[part] = {number: (match[0], match[1], destination[number]["page"]) for number, match in found.items()}
-            remaining = sorted(set(profile(args.day, part)[1]) - set(found))
-            print(f"{letter} {part}: extracted {len(destination)}, exact matches {len(found)}, to verify {remaining}")
+            manual = overrides.get(letter, {}).get(part, {})
+            if any(number not in destination or page != destination[number]["page"] for number, (_, _, page) in manual.items()):
+                raise ValueError(f"{letter} {part}: a manual match points to the wrong PDF page.")
+            remaining = sorted(set(profile(args.day, part)[1]) - set(found) - set(manual))
+            print(f"{letter} {part}: extracted {len(destination)}, exact matches {len(found)}, "
+                  f"manual matches {len(manual)}, to verify {remaining}")
         if not args.write:
             out = root / f"feb2026-{letter.lower()}-matching.json"
             out.write_text(json.dumps({"extracted": questions[letter], "matches": mapped},
@@ -278,14 +280,19 @@ def main():
             if letter != base_letter:
                 target_passages = read_passages(archive[files[letter][part]], args.day, part)
                 for number, (original, _, _) in {**mapped[part], **overrides.get(letter, {}).get(part, {})}.items():
-                    if target_passages.get(number) != base_passages.get(original):
-                        raise ValueError(f"{letter} {part} Q{number}: passage wording or association differs.")
+                        if target_passages.get(number) != base_passages.get(original):
+                            raise ValueError(f"{letter} {part} Q{number}: passage wording or association differs.")
+        if letter == base_letter:
+            for part, examples in review.items():
+                if any(q["source"]["page"] != questions[letter][part][n]["page"] for n, q in examples.items()):
+                    raise ValueError(f"{letter} {part}: a reviewed source page does not match the booklet.")
         result = assemble(all_parts, mapped, overrides, letter, base_letter, files[letter], review, key)
         output = ROOT / "data" / "papers" / f"{prefix}{letter.lower()}-{args.variant}.json"
         serialized = json.dumps(result, ensure_ascii=False, indent=2) + "\n"
         if output.exists() and output.read_bytes() != serialized.encode("utf-8"):
             raise ValueError(f"Refusing to overwrite an existing edition at {output}; retain the previous revision first.")
-        results[output] = serialized
+        if not output.exists():
+            results[output] = serialized
     for output, serialized in results.items():
         output.write_text(serialized, encoding="utf-8", newline="\n")
 

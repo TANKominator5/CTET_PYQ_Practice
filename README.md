@@ -40,9 +40,10 @@ python scripts/february_2026.py 07 --variant english-i-bengali-ii --write
 python scripts/february_2026.py 07 --variant bengali-i --write
 ```
 
-The February 8 Bengali I editions derive from the reviewed Set B. `data/editorial/feb2026-08-matches.json` records the manually checked matches where PDF extraction misses an option label or picks up a footer.
+The February 8 editions derive from the reviewed Set B. `data/editorial/feb2026-08-matches.json` records the manually checked matches where PDF extraction misses an option label or picks up a footer.
 
 ```sh
+python scripts/february_2026.py 08 --variant english-i-bengali-ii --write
 python scripts/february_2026.py 08 --variant bengali-i --write
 ```
 
