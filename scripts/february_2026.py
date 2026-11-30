@@ -13,7 +13,7 @@ from extract_sources import extract_key, section
 NUMBER = re.compile(r"^(\d{1,3})\.")
 OPTION = re.compile(r"^\(([1-4])\)")
 HINDI_FONT = re.compile(r"chanakya|shree.dev|yogesh", re.I)
-FURNITURE = re.compile(r"^(?:P-I\s+!FSC-|Bengali-I$|FSC-26-I|CEF[–-]26|04[–-]I\s*\(Ben\s*gali\)|-o0o-$|\[ P\.T\.O\.)")
+FURNITURE = re.compile(r"^(?:P-I\s+!FSC-|Bengali-I$|FSC-26-I|CEF[–-]26|04[–-]I\s*\(Ben\s*gali\)|-o0o-$|\[ P\.T\.O\.|SPACE FOR ROUGH WORK)")
 VARIANTS = {
     "english-i-bengali-ii": ("main", "english", "bengali-ii"),
     "bengali-i": ("main", "bengali-i"),
@@ -50,6 +50,7 @@ def read_printed(path, day, part):
     current = None
     option = None
     collecting = False
+    shared_choices = False
     with pymupdf.open(path) as document:
         for page_number in pages:
             page = document[page_number - 1]
@@ -67,12 +68,14 @@ def read_printed(path, day, part):
                     current = {"page": page_number, "stem": [], "options": [[], [], [], []]}
                     questions[n] = current
                     collecting = True
+                    shared_choices = False
                     option = None
                     text = text[number.end():].strip()
                 if not collecting or not current or not text:
                     continue
                 if part == "main" and any(HINDI_FONT.search(span["font"]) for span in spans):
-                    collecting = False
+                    shared_choices = day == "08" and n in range(31, 61) and not any(current["options"])
+                    collecting = shared_choices
                     continue
                 if part != "main" and (re.match(r"^(?:Direction|Read the (?:passage|extract|poem))", text, re.I)
                     or text.startswith(("øÚÀ\uf8ff«˙", "[>ìƒ¢Å"))):
@@ -98,9 +101,9 @@ def read_printed(path, day, part):
                             break
                         end = boundaries[i + 1][0] if i + 1 < len(boundaries) else len(text)
                         current["options"][option].append(text[start + token.end():end])
-                elif option is None:
+                elif option is None and not shared_choices:
                     current["stem"].append(text)
-                else:
+                elif option is not None:
                     current["options"][option].append(text)
     return questions
 
@@ -132,9 +135,9 @@ def candidates(reference, destination):
     return matches
 
 
-def read_passages(path, part):
+def read_passages(path, day, part):
     """Associate each language question with the passage named in its directions."""
-    pages, numbers = profile("07", part)
+    pages, numbers = profile(day, part)
     passages = {}
     passage = None
     with pymupdf.open(path) as document:
@@ -145,7 +148,10 @@ def read_passages(path, part):
                 text = "".join(span["text"] for span in spans).strip()
                 if y < 70 or y > page.rect.height - 48 or FURNITURE.match(text) or text == str(page_number):
                     continue
-                if text.startswith(("Read the passage", "Read the extract", "[>ìƒ¢Å")) and x < 54:
+                english_direction = text.lower().startswith(("read the passage", "read the extract", "read the poem"))
+                bengali_direction = text.startswith("[>ìƒ¢Å") or (
+                    text.startswith("øÚÀ\uf8ff«˙") and any(value in text for value in ("·\uf8ff…±—˙", "ﬂ¬ø¬ıÓ¬±")))
+                if x < 54 and (english_direction or bengali_direction):
                     limits = [int(n) for n in re.findall(r"\d{2,3}", text) if int(n) in numbers]
                     if len(limits) != 2 or limits[0] > limits[1]:
                         raise ValueError(f"{path.name} p{page_number}: unreadable {part} passage directions")
@@ -217,7 +223,7 @@ def main():
     if args.write and not args.variant:
         parser.error("--write requires --variant.")
     selected_sets = args.set or letters
-    if args.write and selected_sets != base_letter and args.day != "07":
+    if args.write and selected_sets != base_letter and (args.day, args.variant) == ("08", "english-i-bengali-ii"):
         parser.error("Passage and figure verification for these reordered editions is still in review.")
     archive = {path.name: path for folder in ARCHIVES for path in (ROOT / folder).rglob("*.pdf")}
     lookup = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
@@ -264,17 +270,16 @@ def main():
                 ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             continue
         key = extract_key(archive[files[letter]["key"]])
-        if args.day == "07":
-            for part in all_parts[1:]:
-                base_passages = read_passages(archive[files[base_letter][part]], part)
-                reviewed_passages = {n for n, q in review[part].items() if q["text"].get("passage")}
-                if set(base_passages) != reviewed_passages:
-                    raise ValueError(f"Set {base_letter}: {part} passage links do not match the booklet.")
-                if letter != base_letter:
-                    target_passages = read_passages(archive[files[letter][part]], part)
-                    for number, (original, _, _) in mapped[part].items():
-                        if target_passages.get(number) != base_passages.get(original):
-                            raise ValueError(f"{letter} {part} Q{number}: passage wording or association differs.")
+        for part in all_parts[1:]:
+            base_passages = read_passages(archive[files[base_letter][part]], args.day, part)
+            reviewed_passages = {n for n, q in review[part].items() if q["text"].get("passage")}
+            if set(base_passages) != reviewed_passages:
+                raise ValueError(f"Set {base_letter}: {part} passage links do not match the booklet.")
+            if letter != base_letter:
+                target_passages = read_passages(archive[files[letter][part]], args.day, part)
+                for number, (original, _, _) in {**mapped[part], **overrides.get(letter, {}).get(part, {})}.items():
+                    if target_passages.get(number) != base_passages.get(original):
+                        raise ValueError(f"{letter} {part} Q{number}: passage wording or association differs.")
         result = assemble(all_parts, mapped, overrides, letter, base_letter, files[letter], review, key)
         output = ROOT / "data" / "papers" / f"{prefix}{letter.lower()}-{args.variant}.json"
         serialized = json.dumps(result, ensure_ascii=False, indent=2) + "\n"

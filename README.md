@@ -40,7 +40,13 @@ python scripts/february_2026.py 07 --variant english-i-bengali-ii --write
 python scripts/february_2026.py 07 --variant bengali-i --write
 ```
 
-Run `python scripts/february_2026.py 08` to stage candidate matches for the February 8 booklets in `content-work/`.
+The February 8 Bengali I editions derive from the reviewed Set B. `data/editorial/feb2026-08-matches.json` records the manually checked matches where PDF extraction misses an option label or picks up a footer.
+
+```sh
+python scripts/february_2026.py 08 --variant bengali-i --write
+```
+
+Run `python scripts/february_2026.py 08` without `--write` to stage candidate matches for all sections in `content-work/`.
 
 Place a reviewed edition in `data/papers/<catalog-id>.json`. It can use shared passages and source metadata, like the February 2014 Bengali edition. Use the original printed question numbers. A full paper needs English/Bengali explanations, and its English questions need Bengali translations. A standalone Bengali supplement needs Bengali explanations only. Every explanation identifies why each option fits or does not fit and adds a short topic note. Record the actual model and reasoning effort for independently solved answers; if the effort is unavailable, disclose that.
 
