@@ -51,18 +51,29 @@ export function Solver({ initial, questions, checked, openedAt, title }: {
         }
         offset.current = result.serverTime - Date.now();
         setServerClock(result.serverTime);
-        setAttempt(result.attempt);
-        if (edit.kind === "answer" && result.feedback) {
-          setFeedback((current) => ({ ...current, [edit.number]: result.feedback! }));
-          requestAnimationFrame(() => feedbackRef.current?.focus({ preventScroll: true }));
+        const updated = result.attempt;
+        setAttempt(updated);
+        if (result.feedback) {
+          const { number, data } = result.feedback;
+          setFeedback((current) => ({ ...current, [number]: data }));
+          if (edit.kind === "answer" && edit.number === number) {
+            requestAnimationFrame(() => feedbackRef.current?.focus({ preventScroll: true }));
+          }
         }
-        if (exam && result.attempt.finished_at) router.replace(results);
+        if (edit.kind !== "refresh" && !updated.finished_at) {
+          const didApply = edit.kind === "answer" ? updated.answers[edit.number] === edit.option
+            : edit.kind === "position" ? updated.position === edit.number
+            : edit.kind === "clear" ? !updated.answers[edit.number]
+            : edit.kind === "flag" && attempt.flags.includes(edit.number) !== updated.flags.includes(edit.number);
+          if (!didApply) setError("This attempt changed in another tab or device. Check the saved answers and try again.");
+        }
+        if (exam && updated.finished_at) router.replace(results);
         else if (edit.kind === "finish" || edit.kind === "refresh") setConfirm(false);
       } catch {
         setError("The connection was interrupted. Try saving again.");
       }
     });
-  }, [attempt.id, attempt.version, exam, results, router]);
+  }, [attempt.flags, attempt.id, attempt.version, exam, results, router]);
 
   useEffect(() => {
     if (!exam || attempt.finished_at) return;

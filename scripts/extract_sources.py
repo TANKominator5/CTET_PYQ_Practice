@@ -72,6 +72,21 @@ def question_locations(path):
     return locations
 
 
+def write_printed_text(path, destination):
+    """Stage text selectively; preserve font names where embedded text needs OCR."""
+    pages = []
+    with pymupdf.open(path) as document:
+        for number, page in enumerate(document, 1):
+            spans = [
+                {"font": span["font"], "text": span["text"]}
+                for block in page.get_text("dict", flags=pymupdf.TEXTFLAGS_TEXT)["blocks"]
+                for line in block.get("lines", [])
+                for span in line["spans"] if span["text"].strip()
+            ]
+            pages.append({"page": number, "scanned": not spans, "spans": spans})
+    destination.write_text(json.dumps(pages, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
 def section(number):
     return ("cdp", "math", "evs", "language1", "language2")[(number - 1) // 30]
 
@@ -103,6 +118,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--paper", help="Limit extraction to a paper ID; otherwise process the whole catalog.")
     parser.add_argument("--output", type=Path, default=ROOT / "content-work")
+    parser.add_argument("--printed-text", action="store_true", help="Also stage embedded text from printed booklet pages, with font names.")
     args = parser.parse_args()
     papers = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
     if args.paper:
@@ -115,6 +131,8 @@ def main():
     key_cache = {}
     location_cache = {}
     args.output.mkdir(parents=True, exist_ok=True)
+    if args.printed_text:
+        (args.output / "text").mkdir(exist_ok=True)
     stats = [0, 0, 0]
     for paper in papers:
         key_file = paper["keys"][0]["file"] if paper["keys"] else None
@@ -128,6 +146,8 @@ def main():
             file = source["file"]
             if file not in location_cache:
                 location_cache[file] = question_locations(paths[file])
+                if args.printed_text and paper["format"] == "Printed booklet":
+                    write_printed_text(paths[file], args.output / "text" / f"{Path(file).stem}.json")
             for number, found in location_cache[file].items():
                 locations.setdefault(number, []).extend(found)
         rows = draft(paper, keys, locations)

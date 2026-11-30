@@ -10,7 +10,7 @@ A CTET Paper I practice website built with Next.js, Tailwind CSS, and Supabase. 
 4. [Enable Google sign-in](https://supabase.com/docs/guides/auth/social-login/auth-google) in Supabase. Add the Supabase Google provider callback URL to the Google OAuth client and `http://localhost:3000/auth/callback` to the Supabase redirect allow list. Enter the Google client secret in Supabase, not in this repository.
 5. Run `npm run dev` and open `http://localhost:3000`. `npm run check` validates the types and ready editions; `npm run build` builds the website.
 
-The public landing page includes an interactive example. Library, attempt, and dashboard pages require Google sign-in. Scoring and deadlines are enforced in PostgreSQL. Answer keys and explanations for an active Exam are kept off the client.
+The public landing page includes an interactive example. Library, attempt, and dashboard pages require Google sign-in. PostgreSQL rejects late answers; Supabase Cron also finalizes expired exams if the tab is closed. Answer keys and explanations for an active Exam are kept off the client.
 
 ## Process the archive
 
@@ -25,6 +25,7 @@ python scripts/extract_sources.py
 The extraction step creates draft question slots, PDF page references, and matched official keys in `content-work/`. Unresolved codes and missing keys remain visibly unresolved. Verify OMR layout, passage ranges, diagrams, option numbering, and CBT printed question numbers against the original pages. Some source pages need OCR or manual transcription. The extracted key is evidence to review, not permission to publish an answer.
 
 For example, `python scripts/render_source.py 2023-01-09-english-i-bengali-ii 2` saves local crops for Q2, including any continuation on the next PDF page. For a scan without a detected page reference, use `--page` and, if needed, `--source`.
+Use `python scripts/extract_sources.py --printed-text` to also stage embedded text with page and font information. Check legacy Bengali font output against rendered evidence; extracted glyphs are often not valid Bengali text.
 
 Place a reviewed edition in `data/papers/<catalog-id>.json`. It can use shared passages and source metadata, like the February 2014 Bengali edition. Use the original printed question numbers. A full paper needs English/Bengali explanations, and its English questions need Bengali translations. A standalone Bengali supplement needs Bengali explanations only. Every explanation identifies why each option fits or does not fit and adds a short topic note. Record the actual model and reasoning effort for independently solved answers; if the effort is unavailable, disclose that.
 

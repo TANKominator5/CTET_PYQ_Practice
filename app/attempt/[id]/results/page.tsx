@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { SiteHeader } from "@/components/site-header";
 import { FeedbackPanel } from "@/components/feedback";
-import { QuestionBody } from "@/components/question-body";
+import { ReviewWording } from "@/components/review-wording";
 import { breakdown, SectionStats } from "@/components/stats";
 import { attemptHistory, readAttempt } from "@/lib/attempt-server";
 import { outcomeName, revisitProgress, type Outcome } from "@/lib/attempt";
@@ -74,10 +74,7 @@ export default async function Results({ params, searchParams }: {
               <details key={question.number} className="panel review-question">
                 <summary><b>Q{question.number}</b><span className={question.language === "bn" ? "bengali-text" : ""} lang={question.language}>{question.text.stem.split("\n")[0]}</span><span className={`badge feedback-${outcome}`}>{outcomeName[outcome]}</span></summary>
                 <div className="review-body">
-                  <QuestionBody question={viewQuestion(question, attempt.mode)} />
-                  <ol className="review-options" lang={question.language}>
-                    {question.text.options.map((option, i) => <li className={question.language === "bn" ? "bengali-text" : undefined} key={i}>{option}</li>)}
-                  </ol>
+                  <ReviewWording question={viewQuestion(question, attempt.mode)} />
                   <FeedbackPanel data={questionFeedback(question, attempt.mode)} outcome={outcome} selected={answer} bilingual={attempt.mode === "exam"} />
                 </div>
               </details>

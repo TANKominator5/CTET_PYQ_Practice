@@ -26,7 +26,7 @@ export async function startAttempt(paperId: string, form: FormData) {
 
 export async function editAttempt(
   id: string, version: number, edit: AttemptEdit,
-): Promise<{ attempt: Attempt; feedback?: Feedback; serverTime: number } | { error: string }> {
+): Promise<{ attempt: Attempt; feedback?: { number: number; data: Feedback }; serverTime: number } | { error: string }> {
   const { client } = await requireLearner();
   const { data, error } = await client.rpc("ctet_update", {
     p_id: id,
@@ -38,11 +38,12 @@ export async function editAttempt(
   });
   if (error || !data) return { error: "Could not save your change. Try again." };
   const attempt = attemptView(data as Attempt);
-  let feedback: Feedback | undefined;
-  if (attempt.mode !== "exam" && edit.kind === "answer" && attempt.answers[edit.number]) {
+  let feedback: { number: number; data: Feedback } | undefined;
+  const number = attempt.position;
+  if (attempt.mode !== "exam" && attempt.answers[number]) {
     const edition = await loadEdition(attempt.paper_id, attempt.paper_revision);
-    const question = edition?.questions.find((item) => item.number === edit.number);
-    if (question) feedback = questionFeedback(question, attempt.mode);
+    const question = edition?.questions.find((item) => item.number === number);
+    if (question) feedback = { number, data: questionFeedback(question, attempt.mode) };
   }
   return { attempt, feedback, serverTime: Date.now() };
 }
