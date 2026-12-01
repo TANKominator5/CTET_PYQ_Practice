@@ -1,6 +1,7 @@
 """Match and assemble reordered CTET print booklets."""
 
 import argparse
+import hashlib
 import json
 import re
 from collections import defaultdict
@@ -24,6 +25,7 @@ SITTINGS = {
     "dec24": ("2024-12", "HIJK", "dec2024"),
     "jul24": ("2024-07", "ABCD", "jul2024"),
     "jan24": ("2024-01", "IJKL", "jan2024"),
+    "aug23": ("2023-08", "ABCD", "aug2023"),
 }
 PRINT_2024 = ("dec24", "jul24", "jan24")
 ENGLISH_CHOICE_REFERENCES = {("jul24", 99), ("jan24", 102)}
@@ -60,6 +62,13 @@ def printed_lines(page, day):
 
 
 def profile(day, part):
+    if day == "aug23":
+        return {
+            "main": (range(2, 27), range(1, 91)),
+            "english": (range(28, 32), range(91, 121)),
+            "bengali-i": (range(4, 10), range(91, 121)),
+            "bengali-ii": (range(11, 17), range(121, 151)),
+        }[part]
     if day in PRINT_2024:
         return {
             "main": (range(2, 30), range(1, 91)),
@@ -76,8 +85,55 @@ def profile(day, part):
     return (range(9, 14) if day == "07" else range(11, 18)), range(121, 151)
 
 
+def august_lines(path, pages, part):
+    with pymupdf.open(path) as document:
+        for page_number in pages:
+            page = document[page_number - 1]
+            lines = list(page_lines(page))
+            for left in ((True,) if part == "main" else (True, False)):
+                for spans in lines:
+                    x, y = spans[0]["origin"]
+                    if (x < 255) != left or not 45 <= y <= page.rect.height - 17:
+                        continue
+                    text = "".join(span["text"] for span in spans).strip()
+                    if text.startswith(("SPACE FOR ROUGH WORK", "P.T.O.")):
+                        continue
+                    at_margin = 12 <= x <= 18 if left else 261 <= x <= 269
+                    yield page_number, at_margin, text
+
+
+def read_august_printed(path, part, pages, numbers):
+    questions = {}
+    current, option = None, None
+    for page_number, at_margin, text in august_lines(path, pages, part):
+        if re.match(r"^PART\s+[IVX]+\b", text) or (
+            at_margin and text.startswith(("Directions :", "[>ìƒ¢Å :"))
+        ):
+            current, option = None, None
+        number = NUMBER.match(text)
+        if at_margin and number and int(number[1]) == numbers.start + len(questions):
+            n = int(number[1])
+            if n not in numbers:
+                break
+            current = {"page": page_number, "stem": [], "options": [[], [], [], []]}
+            questions[n], option = current, None
+            text = text[number.end():].strip()
+        if not current or not text:
+            continue
+        if marker := OPTION.match(text):
+            option = int(marker[1]) - 1
+            text = text[marker.end():].strip()
+        if option is None:
+            current["stem"].append(text)
+        else:
+            current["options"][option].append(text)
+    return questions
+
+
 def read_printed(path, day, part):
     pages, numbers = profile(day, part)
+    if day == "aug23":
+        return read_august_printed(path, part, pages, numbers)
     questions = {}
     current = None
     option = None
@@ -178,6 +234,8 @@ def candidates(reference, destination):
 def read_passages(path, day, part):
     """Associate each language question with the passage named in its directions."""
     pages, numbers = profile(day, part)
+    if day == "aug23":
+        return read_august_passages(path, part, pages, numbers)
     passages = {}
     passage = None
     with pymupdf.open(path) as document:
@@ -209,6 +267,51 @@ def read_passages(path, day, part):
     if len(passages) != 2 or not all(passages.values()):
         raise ValueError(f"{path.name}: expected two complete {part} passages")
     return {n: normalize(lines) for (start, end), lines in passages.items() for n in range(start, end + 1)}
+
+
+def read_august_passages(path, part, pages, numbers):
+    passages = {}
+    active = None
+    lines = iter(august_lines(path, pages, part))
+    for page_number, at_margin, text in lines:
+        if not at_margin:
+            if active is not None:
+                passages[active].append(text)
+            continue
+        begins_passage = text.startswith("Directions : Read the") or (
+            text.startswith("[>ìƒ¢Å :") and any(mark in text for mark in ("Kƒ¸à}Å[i¡", "A¡[¤t¡à[i¡"))
+        )
+        if begins_passage:
+            direction = " ".join((text, next(lines)[2], next(lines)[2]))
+            limits = re.search(r"(\d{2,3})\s+(?:to|ì=ìA¡)\s+(\d{2,3})", direction)
+            if not limits:
+                raise ValueError(f"{path.name} p{page_number}: unreadable {part} passage directions")
+            active = tuple(map(int, limits.groups()))
+            if active in passages or active[0] not in numbers or active[1] not in numbers or active[0] > active[1]:
+                raise ValueError(f"{path.name} p{page_number}: invalid {part} passage range {active}")
+            passages[active] = []
+        elif (number := NUMBER.match(text)) and int(number[1]) in numbers:
+            active = None
+        elif active is not None:
+            passages[active].append(text)
+    if len(passages) != 2 or not all(passages.values()):
+        raise ValueError(f"{path.name}: expected two complete {part} passages")
+    return {n: normalize(parts) for (start, end), parts in passages.items() for n in range(start, end + 1)}
+
+
+def same_passage(actual, expected, day, letter, part):
+    if actual == expected:
+        return True
+    if (day, letter, part) != ("aug23", "D", "bengali-ii") or not actual or not expected:
+        return False
+    # Set D's proverb passage on p.16 drops a visible sentence from the PDF
+    # text layer. The printed text matches Set A p.11; allow only this checked pair.
+    return (
+        hashlib.sha256(actual.encode("utf-8")).hexdigest()
+        == "a7cb8a89015ba1eefcc3de5a9b71b05cf3344b5728d4ff06a38bdc9ebac19b4f"
+        and hashlib.sha256(expected.encode("utf-8")).hexdigest()
+        == "41edc66c145a6990cd0d6e17edc5a6a7fd2d4a7ae93908e9185ccf57140f5f31"
+    )
 
 
 def reordered_wording(wording, order, renumber_references):
@@ -340,7 +443,7 @@ def main():
             if letter != base_letter:
                 target_passages = read_passages(archive[files[letter][part]], args.day, part)
                 for number, (original, _, _) in {**mapped[part], **overrides.get(letter, {}).get(part, {})}.items():
-                    if target_passages.get(number) != base_passages.get(original):
+                    if not same_passage(target_passages.get(number), base_passages.get(original), args.day, letter, part):
                         raise ValueError(f"{letter} {part} Q{number}: passage wording or association differs.")
         if letter == base_letter:
             for part, examples in review.items():
