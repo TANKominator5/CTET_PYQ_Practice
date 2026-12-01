@@ -14,7 +14,7 @@ NUMBER = re.compile(r"^(\d{1,3})\.")
 OPTION = re.compile(r"^\(([1-4])\)")
 HINDI_FONT = re.compile(r"chanakya|shree.dev|yogesh", re.I)
 FURNITURE = re.compile(
-    r"^(?:P-I\s+!(?:FSC|SED|JSS)-|Bengali-I$|(?:FSC-26|SED-24|JSS-24)-I|CEF[–-]26|"
+    r"^(?:P-I\s+!(?:FSC|SED|JSS|SAS)-|Bengali-I$|(?:FSC-26|SED-24|JSS-24|SAS-24)-I|CEF[–-]26|"
     r"04[–-]I\s*\(Ben\s*gali\)|-\s*o\s*[0O]\s*o\s*-$|\[ P\.T\.O\.|SPACE FOR ROUGH WORK)"
 )
 PRINT_2024_OPTION_COLUMNS = (184.2, 240.8, 269.2, 297.6, 325.9, 411, 439.3)
@@ -23,7 +23,10 @@ SITTINGS = {
     "08": ("2026-02-08", "BCDE", "feb2026"),
     "dec24": ("2024-12", "HIJK", "dec2024"),
     "jul24": ("2024-07", "ABCD", "jul2024"),
+    "jan24": ("2024-01", "IJKL", "jan2024"),
 }
+PRINT_2024 = ("dec24", "jul24", "jan24")
+ENGLISH_CHOICE_REFERENCES = {("jul24", 99), ("jan24", 102)}
 VARIANTS = {
     "english-i-bengali-ii": ("main", "english", "bengali-ii"),
     "bengali-i": ("main", "bengali-i"),
@@ -47,7 +50,7 @@ def page_lines(page):
 def printed_lines(page, day):
     for spans in page_lines(page):
         start = 0
-        if day in ("dec24", "jul24"):
+        if day in PRINT_2024:
             for index, span in enumerate(spans[1:], start=1):
                 if (OPTION.fullmatch(span["text"].strip())
                         and any(abs(span["origin"][0] - x) < 2 for x in PRINT_2024_OPTION_COLUMNS)):
@@ -57,7 +60,7 @@ def printed_lines(page, day):
 
 
 def profile(day, part):
-    if day in ("dec24", "jul24"):
+    if day in PRINT_2024:
         return {
             "main": (range(2, 30), range(1, 91)),
             "english": (range(30, 35), range(91, 121)),
@@ -89,7 +92,7 @@ def read_printed(path, day, part):
                 text = "".join(span["text"] for span in spans).strip()
                 if (y < 70 or y > page.rect.height - 48 or FURNITURE.match(text)
                         or text == "# # #" or (text == str(page_number) and y > 740)
-                        or (day in ("dec24", "jul24") and text in SITTINGS[day][1] and y > 740)):
+                        or (day in PRINT_2024 and text in SITTINGS[day][1] and y > 740)):
                     continue
                 number = NUMBER.match(text)
                 if number and int(number[1]) in numbers and 35 <= x <= 70:
@@ -106,7 +109,7 @@ def read_printed(path, day, part):
                     continue
                 if part == "main" and any(HINDI_FONT.search(span["font"]) for span in spans):
                     shared_choices = not any(current["options"]) and (
-                        (day in ("08", "dec24", "jul24") and n in range(31, 61))
+                        ((day == "08" or day in PRINT_2024) and n in range(31, 61))
                         or (day == "dec24" and current["stem"]
                             and current["stem"][0].startswith("A person boarded an express train"))
                     )
@@ -185,7 +188,7 @@ def read_passages(path, day, part):
                 text = "".join(span["text"] for span in spans).strip()
                 if (y < 70 or y > page.rect.height - 48 or FURNITURE.match(text)
                         or (text == str(page_number) and y > 740)
-                        or (day in ("dec24", "jul24") and text in SITTINGS[day][1] and y > 740)):
+                        or (day in PRINT_2024 and text in SITTINGS[day][1] and y > 740)):
                     continue
                 english_direction = text.lower().startswith(("read the passage", "read the extract", "read the poem"))
                 bengali_direction = text.startswith("[>ìƒ¢Å") or (
@@ -211,7 +214,7 @@ def read_passages(path, day, part):
 def reordered_wording(wording, order, renumber_references):
     options = [wording["options"][index - 1] for index in order]
     if renumber_references:
-        # The July reading item has a choice of the form “both (1) and (2)”.
+        # These reading items have a choice of the form “both (1) and (2)”.
         # These are option positions in the target booklet, not statement labels.
         def renumber(match):
             digit = match[1]
@@ -254,7 +257,7 @@ def assemble(parts, mappings, overrides, target, base_letter, files, source, key
                 raise ValueError(f"{target} {part} Q{number}: unresolved key needs an explicit review.")
             translated = q.get("translation")
             reasons = q["explanation"]
-            renumber_references = files["day"] == "jul24" and part == "english" and original == 99
+            renumber_references = part == "english" and (files["day"], original) in ENGLISH_CHOICE_REFERENCES
             questions.append({
                 **q, "number": number, "section": section(number), "source": {"file": filename, "page": page},
                 "rule": rule or base_rule,
