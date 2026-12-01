@@ -1,4 +1,4 @@
-"""Map reviewed February 2026 questions across the reordered printed sets."""
+"""Match and assemble reordered CTET print booklets."""
 
 import argparse
 import json
@@ -13,7 +13,16 @@ from extract_sources import extract_key, section
 NUMBER = re.compile(r"^(\d{1,3})\.")
 OPTION = re.compile(r"^\(([1-4])\)")
 HINDI_FONT = re.compile(r"chanakya|shree.dev|yogesh", re.I)
-FURNITURE = re.compile(r"^(?:P-I\s+!FSC-|Bengali-I$|FSC-26-I|CEF[–-]26|04[–-]I\s*\(Ben\s*gali\)|-o0o-$|\[ P\.T\.O\.|SPACE FOR ROUGH WORK)")
+FURNITURE = re.compile(
+    r"^(?:P-I\s+!(?:FSC|SED)-|Bengali-I$|(?:FSC-26|SED-24)-I|CEF[–-]26|"
+    r"04[–-]I\s*\(Ben\s*gali\)|-\s*o\s*0\s*o\s*-$|\[ P\.T\.O\.|SPACE FOR ROUGH WORK)"
+)
+DECEMBER_OPTION_COLUMNS = (184.2, 269.2, 297.6, 325.9, 411, 439.3)
+SITTINGS = {
+    "07": ("2026-02-07", "STUV", "feb2026"),
+    "08": ("2026-02-08", "BCDE", "feb2026"),
+    "dec24": ("2024-12", "HIJK", "dec2024"),
+}
 VARIANTS = {
     "english-i-bengali-ii": ("main", "english", "bengali-ii"),
     "bengali-i": ("main", "bengali-i"),
@@ -34,7 +43,26 @@ def page_lines(page):
                 yield spans
 
 
+def printed_lines(page, day):
+    for spans in page_lines(page):
+        start = 0
+        if day == "dec24":
+            for index, span in enumerate(spans[1:], start=1):
+                if (OPTION.fullmatch(span["text"].strip())
+                        and any(abs(span["origin"][0] - x) < 2 for x in DECEMBER_OPTION_COLUMNS)):
+                    yield spans[start:index]
+                    start = index
+        yield spans[start:]
+
+
 def profile(day, part):
+    if day == "dec24":
+        return {
+            "main": (range(2, 30), range(1, 91)),
+            "english": (range(30, 35), range(91, 121)),
+            "bengali-i": (range(4, 10), range(91, 121)),
+            "bengali-ii": (range(11, 18), range(121, 151)),
+        }[part]
     if part == "main":
         return range(2, 30 if day == "07" else 29), range(1, 91)
     if part == "english":
@@ -54,11 +82,13 @@ def read_printed(path, day, part):
     with pymupdf.open(path) as document:
         for page_number in pages:
             page = document[page_number - 1]
-            for spans in page_lines(page):
+            for spans in printed_lines(page, day):
                 first = spans[0]
                 x, y = first["origin"]
                 text = "".join(span["text"] for span in spans).strip()
-                if y < 70 or y > page.rect.height - 48 or FURNITURE.match(text) or text in ("# # #", str(page_number)):
+                if (y < 70 or y > page.rect.height - 48 or FURNITURE.match(text)
+                        or text in ("# # #", str(page_number))
+                        or (day == "dec24" and re.fullmatch(r"[HIJK]", text) and y > 740)):
                     continue
                 number = NUMBER.match(text)
                 if number and int(number[1]) in numbers and 35 <= x <= 70:
@@ -74,11 +104,15 @@ def read_printed(path, day, part):
                 if not collecting or not current or not text:
                     continue
                 if part == "main" and any(HINDI_FONT.search(span["font"]) for span in spans):
-                    shared_choices = day == "08" and n in range(31, 61) and not any(current["options"])
+                    shared_choices = not any(current["options"]) and (
+                        (day in ("08", "dec24") and n in range(31, 61))
+                        or (day == "dec24" and current["stem"]
+                            and current["stem"][0].startswith("A person boarded an express train"))
+                    )
                     collecting = shared_choices
                     continue
                 if part != "main" and (re.match(r"^(?:Direction|Read the (?:passage|extract|poem))", text, re.I)
-                    or text.startswith(("øÚÀ\uf8ff«˙", "[>ìƒ¢Å"))):
+                 or text.startswith(("øÚÀ\uf8ff«˙", "øÚÀ\uf8ff√«˙", "[>ìƒ¢Å"))):
                     collecting = False
                     continue
                 marker = OPTION.match(text)
@@ -150,7 +184,8 @@ def read_passages(path, day, part):
                     continue
                 english_direction = text.lower().startswith(("read the passage", "read the extract", "read the poem"))
                 bengali_direction = text.startswith("[>ìƒ¢Å") or (
-                    text.startswith("øÚÀ\uf8ff«˙") and any(value in text for value in ("·\uf8ff…±—˙", "ﬂ¬ø¬ıÓ¬±")))
+                    text.startswith(("øÚÀ\uf8ff«˙", "øÚÀ\uf8ff√«˙"))
+                    and any(value in text for value in ("·\uf8ff…±—˙", "·\uf8ff√…±—˙", "ﬂ¬ø¬ıÓ¬±", "ﬂ¡ø¬ıÓ¬±")))
                 if x < 54 and (english_direction or bengali_direction):
                     limits = [int(n) for n in re.findall(r"\d{2,3}", text) if int(n) in numbers]
                     if len(limits) != 2 or limits[0] > limits[1]:
@@ -211,14 +246,14 @@ def assemble(parts, mappings, overrides, target, base_letter, files, source, key
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("day", choices=("07", "08"))
+    parser.add_argument("day", choices=SITTINGS)
     parser.add_argument("--write", action="store_true", help="Assemble complete reviewed editions.")
-    parser.add_argument("--set", choices=tuple("STUVBCDE"), help="Only assemble the specified set.")
+    parser.add_argument("--set", help="Only assemble the specified set.")
     parser.add_argument("--variant", choices=VARIANTS, help="Select the edition to assemble when writing.")
     args = parser.parse_args()
-    base_letter = "S" if args.day == "07" else "B"
-    letters = "STUV" if args.day == "07" else "BCDE"
-    if args.set and args.set not in letters:
+    sitting, letters, work_prefix = SITTINGS[args.day]
+    base_letter = letters[0]
+    if args.set and args.set not in tuple(letters):
         parser.error("That set letter does not match the exam date.")
     if args.write and not args.variant:
         parser.error("--write requires --variant.")
@@ -226,7 +261,7 @@ def main():
     archive = {path.name: path for folder in ARCHIVES for path in (ROOT / folder).rglob("*.pdf")}
     lookup = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
     lookup = {paper["id"]: paper for paper in lookup}
-    prefix = f"2026-02-{args.day}-set-"
+    prefix = f"{sitting}-set-"
     all_parts = VARIANTS[args.variant] if args.variant else ("main", "english", "bengali-i", "bengali-ii")
     files, questions = {}, {}
     for letter in letters:
@@ -239,14 +274,15 @@ def main():
     root = ROOT / "content-work"
     root.mkdir(exist_ok=True)
     review = {}
-    override_path = ROOT / "data" / "editorial" / f"feb2026-{args.day}-matches.json"
+    override_name = "dec2024-matches.json" if args.day == "dec24" else f"feb2026-{args.day}-matches.json"
+    override_path = ROOT / "data" / "editorial" / override_name
     overrides = json.loads(override_path.read_text(encoding="utf-8")) if override_path.exists() else {}
     overrides = {letter: {part: {int(n): value for n, value in rows.items()} for part, rows in parts.items()}
                  for letter, parts in overrides.items()}
     if args.write:
         reference_path = ROOT / "data" / "papers" / f"{prefix}{base_letter.lower()}-{args.variant}.json"
         if not reference_path.exists():
-            reference_path = root / f"feb2026-{base_letter.lower()}-{args.variant}.reviewed.json"
+            reference_path = root / f"{work_prefix}-{base_letter.lower()}-{args.variant}.reviewed.json"
         rows = json.loads(reference_path.read_text(encoding="utf-8-sig"))
         for part in all_parts:
             numbers = profile(args.day, part)[1]
@@ -267,7 +303,7 @@ def main():
             print(f"{letter} {part}: extracted {len(destination)}, exact matches {len(found)}, "
                   f"manual matches {len(manual)}, to verify {remaining}")
         if not args.write:
-            out = root / f"feb2026-{letter.lower()}-matching.json"
+            out = root / f"{work_prefix}-{letter.lower()}-matching.json"
             out.write_text(json.dumps({"extracted": questions[letter], "matches": mapped},
                 ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             continue
@@ -280,8 +316,8 @@ def main():
             if letter != base_letter:
                 target_passages = read_passages(archive[files[letter][part]], args.day, part)
                 for number, (original, _, _) in {**mapped[part], **overrides.get(letter, {}).get(part, {})}.items():
-                        if target_passages.get(number) != base_passages.get(original):
-                            raise ValueError(f"{letter} {part} Q{number}: passage wording or association differs.")
+                    if target_passages.get(number) != base_passages.get(original):
+                        raise ValueError(f"{letter} {part} Q{number}: passage wording or association differs.")
         if letter == base_letter:
             for part, examples in review.items():
                 if any(q["source"]["page"] != questions[letter][part][n]["page"] for n, q in examples.items()):
