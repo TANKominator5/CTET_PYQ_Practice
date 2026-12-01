@@ -13,9 +13,15 @@ ACCEPTED = dict(zip("ABCDEFZ", [[1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4], 
 CBT_ROW = re.compile(r"^0*(\d{1,3})\s*\n\s*([1-49](?:\s*,\s*[1-4])*)\s*\n\s*([A-Z][A-Z /-]+)$", re.M)
 PRINTED_ROW = re.compile(r"\|\s*(\d{1,3})\s+([A-Z0-9,*& /-]+?)\s*(?=\|)")
 PRINTED_QUESTION = re.compile(r"^\s*(\d{1,3})\.\s*", re.M)
+AWARD_ALL = re.compile(
+    r"\b(?:Answer\s+key\s+9\s+means\s+marks\s+awarded\s+to\s+all\s+the\s+candidates"
+    r"|9\s+IN\s+ANS\s+ONE\s+MARK\s+TO\s+ALL)\b", re.I
+)
 
 
-def score(code, legend):
+def score(code, legend, award_all=False):
+    if code == "9" and award_all:
+        return {"kind": "bonus"}
     if code in ACCEPTED and legend:
         return {"kind": "choices", "options": ACCEPTED[code]}
     if re.fullmatch(r"[1-4](?:\s*[,/&]\s*[1-4])*", code):
@@ -26,13 +32,13 @@ def score(code, legend):
 def extract_key(path):
     entries = {}
     with pymupdf.open(path) as document:
+        pages = [page.get_text() for page in document]
+        award_all = any(AWARD_ALL.search(page) for page in pages)
         if "-CBT_" in path.name:
-            pages = [page.get_text() for page in document]
             for page_no, page in enumerate(pages, 1):
                 for number, code, subject in CBT_ROW.findall(page):
-                    entries[subject.strip(), int(number)] = dict(code=code, rule=score(code, False), page=page_no)
+                    entries[subject.strip(), int(number)] = dict(code=code, rule=score(code, False, award_all), page=page_no)
         else:
-            pages = [page.get_text() for page in document]
             for page_no, page in enumerate(pages, 1):
                 match = re.search(r"\b(?:MAIN|ENGLISH|HINDI|BENGALI|BANGLA)\b", page, re.I)
                 if not match:
@@ -40,7 +46,7 @@ def extract_key(path):
                 subject = match.group().upper().replace("BANGLA", "BENGALI")
                 legend = bool(re.search(r"\bA\s*=\s*1\s*,\s*2\b", page))
                 for number, code in PRINTED_ROW.findall(page):
-                    entries[subject, int(number)] = dict(code=code, rule=score(code, legend), page=page_no)
+                    entries[subject, int(number)] = dict(code=code, rule=score(code, legend, award_all), page=page_no)
     return entries
 
 
