@@ -12,6 +12,10 @@ function languageLabel(paper: Paper) {
   ].filter(Boolean).join(" + ") || "Core subjects";
 }
 
+function preferredLanguages(paper: Paper) {
+  return Number(paper.language1 === "English" && paper.language2 === "Bengali");
+}
+
 export function PaperLibrary({ papers, readyMarks }: { papers: Paper[]; readyMarks: Record<string, number> }) {
   const [year, setYear] = useState<number | null>(null);
   const [query, setQuery] = useState("");
@@ -35,7 +39,8 @@ export function PaperLibrary({ papers, readyMarks }: { papers: Paper[]; readyMar
           <section key={session} className="session">
             <header><h2>{session}</h2><span>{list.length} {list.length === 1 ? "version" : "versions"}</span></header>
             <ul className="paper-table">
-              {list.map((paper) => (
+              {list.toSorted((a, b) => b.sitting.localeCompare(a.sitting) || b.label.localeCompare(a.label) ||
+                preferredLanguages(b) - preferredLanguages(a)).map((paper) => (
                 <li key={paper.id}>
                   <Link href={`/papers/${paper.id}`}>
                     <span className="paper-icon"><BookCopy size={19} /></span>
