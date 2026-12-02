@@ -139,6 +139,7 @@ def build_review(paper_id, rows, comparison_id, comparison, review_dir, scoring_
             if (question["source"] != source_reference(row) or question["section"] != part
                     or question["language"] != row["language"]):
                 raise ValueError(f"{part} Q{number}: reviewed provenance does not match the source")
+            question.pop("solvedBy", None)
             if number in decisions:
                 questions.append({**question, **decisions[number]})
                 continue
