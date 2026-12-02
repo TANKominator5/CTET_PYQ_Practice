@@ -4354,6 +4354,51 @@
     ]
   },
   {
+    "id": "2013-07-set-a-english-i-bengali-ii",
+    "year": 2013,
+    "session": "July 2013",
+    "sitting": "2013-07",
+    "label": "Set A",
+    "format": "Printed booklet",
+    "language1": "English",
+    "language2": "Bengali",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1",
+      "language2"
+    ],
+    "omissions": [],
+    "partial": false,
+    "sources": [
+      {
+        "file": "ctet-jul13-adda-paper1.pdf",
+        "name": "Adda247 · Paper I, JP-1, Set A",
+        "kind": "third-party",
+        "url": "https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/07/23160702/2013-July-CTET-Question-Paper-I-1.pdf"
+      },
+      {
+        "file": "CTET_Jul-2013_Paper-I_Set-A_Bengali-Language-Supplement_Unofficial-testbook.pdf",
+        "name": "Testbook",
+        "kind": "third-party",
+        "url": "https://testbook.com/ctet/previous-year-papers"
+      }
+    ],
+    "keys": [
+      {
+        "file": "ctet-jul13-adda-key1.pdf",
+        "name": "Adda247 · Paper I, English I / Hindi II (page 1; no set printed)",
+        "kind": "third-party",
+        "url": "https://www.adda247.com/jobs/wp-content/uploads/sites/13/2022/10/17173158/CTET-2013-Answer-Key-Paper-1.pdf"
+      }
+    ],
+    "notes": [
+      "The main booklet JP-1 and the Bengali supplement JP-1-04 both identify Paper I, Set A.",
+      "Core and English answers were checked against the separately sourced Adda247 key. Bengali answers and any departures from that key were resolved independently."
+    ]
+  },
+  {
     "id": "2013-07-set-a-bengali-ii",
     "year": 2013,
     "session": "July 2013",
@@ -4377,7 +4422,53 @@
     ],
     "keys": [],
     "notes": [
-      "Only the Bengali supplement is verified for this set. Candidates originally selected one Bengali section."
+      "Standalone practice from supplement JP-1-04. The combined Paper I editions are also available in this sitting."
+    ]
+  },
+  {
+    "id": "2013-07-set-a-bengali-i-english-ii",
+    "year": 2013,
+    "session": "July 2013",
+    "sitting": "2013-07",
+    "label": "Set A",
+    "format": "Printed booklet",
+    "language1": "Bengali",
+    "language2": "English",
+    "sections": [
+      "cdp",
+      "math",
+      "evs",
+      "language1"
+    ],
+    "omissions": [
+      "Language II (English)"
+    ],
+    "partial": false,
+    "sources": [
+      {
+        "file": "ctet-jul13-adda-paper1.pdf",
+        "name": "Adda247 · Paper I, JP-1, Set A",
+        "kind": "third-party",
+        "url": "https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/07/23160702/2013-July-CTET-Question-Paper-I-1.pdf"
+      },
+      {
+        "file": "CTET_Jul-2013_Paper-I_Set-A_Bengali-Language-Supplement_Unofficial-testbook.pdf",
+        "name": "Testbook",
+        "kind": "third-party",
+        "url": "https://testbook.com/ctet/previous-year-papers"
+      }
+    ],
+    "keys": [
+      {
+        "file": "ctet-jul13-adda-key1.pdf",
+        "name": "Adda247 · Paper I, English I / Hindi II (page 1; no set printed)",
+        "kind": "third-party",
+        "url": "https://www.adda247.com/jobs/wp-content/uploads/sites/13/2022/10/17173158/CTET-2013-Answer-Key-Paper-1.pdf"
+      }
+    ],
+    "notes": [
+      "The main booklet JP-1 and the Bengali supplement JP-1-04 both identify Paper I, Set A.",
+      "Core and English answers were checked against the separately sourced Adda247 key. Bengali answers and any departures from that key were resolved independently."
     ]
   },
   {
@@ -4404,7 +4495,7 @@
     ],
     "keys": [],
     "notes": [
-      "Only the Bengali supplement is verified for this set. Candidates originally selected one Bengali section."
+      "Standalone practice from supplement JP-1-04. The combined Paper I editions are also available in this sitting."
     ]
   },
   {

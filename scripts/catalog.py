@@ -13,6 +13,23 @@ CORE = ["cdp", "math", "evs"]
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 CBSE = "https://ctet.nic.in/archive/"
 QUESTION_ID = re.compile(r"\[Question ID = (\d+)\]\[Question Description = ([^\]]+_Q(\d+))\]")
+JULY_2013_BOOKLET = {
+    "file": "ctet-jul13-adda-paper1.pdf",
+    "name": "Adda247 · Paper I, JP-1, Set A",
+    "kind": "third-party",
+    "url": "https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/07/23160702/2013-July-CTET-Question-Paper-I-1.pdf",
+}
+JULY_2013_KEY = {
+    "file": "ctet-jul13-adda-key1.pdf",
+    "name": "Adda247 · Paper I, English I / Hindi II (page 1; no set printed)",
+    "kind": "third-party",
+    "url": "https://www.adda247.com/jobs/wp-content/uploads/sites/13/2022/10/17173158/CTET-2013-Answer-Key-Paper-1.pdf",
+}
+
+
+def local_pdfs():
+    folders = (*ARCHIVES, "content-work/external-sources")
+    return {file.name: file for folder in folders for file in (ROOT / folder).rglob("*.pdf")}
 
 
 def source(path):
@@ -101,7 +118,24 @@ def papers():
             def entry(tail, parts, l1, l2, sources, partial=False, notes=None):
                 return {"id": f"{base}-{tail}", **metadata(year, session, sitting, label, "Printed booklet",
                     parts, l1, l2, sources, key, partial, notes)}
-            if main and bengali:
+            if bengali and base == "2013-07-set-a":
+                # Keep the original supplement IDs and their attempt histories.
+                note = ["Standalone practice from supplement JP-1-04. The combined Paper I editions are also available in this sitting."]
+                yield entry("bengali-i", ["language1"], "Bengali", None, [bengali], True, note)
+                yield entry("bengali-ii", ["language2"], None, "Bengali", [bengali], True, note)
+                for tail, l1, l2, parts in (
+                    ("english-i-bengali-ii", "English", "Bengali", CORE + ["language1", "language2"]),
+                    ("bengali-i-english-ii", "Bengali", "English", CORE + ["language1"]),
+                ):
+                    paper = entry(tail, parts, l1, l2, [bengali], notes=[
+                        "The main booklet JP-1 and the Bengali supplement JP-1-04 both identify Paper I, Set A.",
+                        "Core and English answers were checked against the separately sourced Adda247 key. "
+                        "Bengali answers and any departures from that key were resolved independently.",
+                    ])
+                    paper["sources"].insert(0, JULY_2013_BOOKLET)
+                    paper["keys"] = [JULY_2013_KEY]
+                    yield paper
+            elif main and bengali:
                 yield entry("english-i-bengali-ii", CORE + ["language1", "language2"], "English", "Bengali", [main, bengali])
                 yield entry("bengali-i", CORE + ["language1"], "Bengali", "English", [main, bengali])
             elif main:

@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pymupdf
 
-from catalog import ARCHIVES, QUESTION_ID, ROOT
+from catalog import QUESTION_ID, ROOT, local_pdfs
 
 ACCEPTED = dict(zip("ABCDEFZ", [[1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4], [1, 2, 3, 4]]))
 CBT_ROW = re.compile(r"^0*(\d{1,3})\s*\n\s*([1-49](?:\s*,\s*[1-4])*)\s*\n\s*([A-Z][A-Z /-]+)$", re.M)
@@ -133,7 +133,7 @@ def main():
         raise SystemExit("No catalog entries match.")
     if args.output.resolve().is_relative_to(ROOT / "data"):
         raise SystemExit("Write drafts outside the published data directory.")
-    paths = {file.name: file for archive in ARCHIVES for file in (ROOT / archive).rglob("*.pdf")}
+    paths = local_pdfs()
     key_cache = {}
     location_cache = {}
     args.output.mkdir(parents=True, exist_ok=True)
@@ -141,7 +141,7 @@ def main():
         (args.output / "text").mkdir(exist_ok=True)
     stats = [0, 0, 0]
     for paper in papers:
-        key_file = paper["keys"][0]["file"] if paper["keys"] else None
+        key_file = next((key["file"] for key in paper["keys"] if key["kind"] == "official"), None)
         keys = {}
         if key_file:
             if key_file not in key_cache:
@@ -150,6 +150,11 @@ def main():
         locations = {}
         for source in paper["sources"][:1] if paper["format"] == "Original CBT" else paper["sources"]:
             file = source["file"]
+            if file not in paths:
+                if source["kind"] != "official":
+                    print(f"Missing local third-party booklet: {file}")
+                    continue
+                raise FileNotFoundError(file)
             if file not in location_cache:
                 location_cache[file] = question_locations(paths[file])
                 if args.printed_text and paper["format"] == "Printed booklet":

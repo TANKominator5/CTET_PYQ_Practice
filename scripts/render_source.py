@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pymupdf
 
-from catalog import ARCHIVES, ROOT
+from catalog import ROOT, local_pdfs
 
 
 def main():
@@ -30,8 +30,9 @@ def main():
         references = [{"file": draft["paper"]["sources"][args.source - 1]["file"], "page": args.page}]
     if not references:
         parser.error("No page reference was detected. Specify --source and --page to render the original.")
+    paths = local_pdfs()
     for i, reference in enumerate(references, 1):
-        source = next((file for archive in ARCHIVES for file in (ROOT / archive).rglob(reference["file"])), None)
+        source = paths.get(reference["file"])
         if not source:
             parser.error(f"Local PDF not found: {reference['file']}")
         with pymupdf.open(source) as document:

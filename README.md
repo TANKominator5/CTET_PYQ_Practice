@@ -16,6 +16,8 @@ The public landing page includes an interactive example. Library, attempt, and d
 
 Keep the two PDF folders at the repository root. Raw PDFs and extraction drafts are ignored by Git.
 
+The July 2013 Set A combined editions use the matching Adda247 main booklet alongside the supplied Bengali supplement. To render that main booklet locally, save the PDF linked in its catalog entry as `content-work/external-sources/ctet-jul13-adda-paper1.pdf`. The separately linked Adda247 key is a review reference, not a CBSE key.
+
 ```sh
 python -m pip install -r scripts/requirements.txt
 python scripts/catalog.py --write
