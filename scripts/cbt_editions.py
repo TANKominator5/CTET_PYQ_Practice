@@ -100,7 +100,32 @@ def stage(rows, paths, scratch):
     print(scratch)
 
 
-def build_review(paper_id, rows, comparison_id, comparison, review_dir):
+def scoring_overrides(path, rows):
+    """Accept documented editorial decisions only for unresolved key rows."""
+    if path is None:
+        return {}
+    decisions = {}
+    by_number = {row["number"]: row for row in rows}
+    for decision in json.loads(path.read_text(encoding="utf-8-sig")):
+        number = decision["number"]
+        row = by_number[number]
+        key = row["key"] or {"rule": None, "code": None}
+        if (number in decisions or key["rule"] is not None or key["code"] != decision["officialCode"]
+                or decision["source"] != source_reference(row) or not decision["keyNote"].strip()):
+            raise ValueError(f"Q{number}: scoring review does not match an unresolved source/key row")
+        rule = decision["rule"]
+        if rule["kind"] == "choices":
+            solver = decision["solvedBy"]
+            if not solver["model"].strip() or not solver["effort"].strip():
+                raise ValueError(f"Q{number}: independently solved answers require model and effort")
+        elif rule["kind"] != "unscored":
+            raise ValueError(f"Q{number}: a bonus requires an official scoring legend")
+        decisions[number] = {field: decision[field] for field in ("rule", "keyNote", "solvedBy") if field in decision}
+    return decisions
+
+
+def build_review(paper_id, rows, comparison_id, comparison, review_dir, scoring_review):
+    decisions = scoring_overrides(scoring_review, rows)
     questions = []
     for part in PARTS:
         expected = [row for row in rows if row["section"] == part]
@@ -110,11 +135,17 @@ def build_review(paper_id, rows, comparison_id, comparison, review_dir):
         if [row["number"] for row in expected] != [question["number"] for question in prepared]:
             raise ValueError(f"{part}: expected all numbers in order")
         for row, question in zip(expected, prepared):
+            number = row["number"]
+            if (question["source"] != source_reference(row) or question["section"] != part
+                    or question["language"] != row["language"]):
+                raise ValueError(f"{part} Q{number}: reviewed provenance does not match the source")
+            if number in decisions:
+                questions.append({**question, **decisions[number]})
+                continue
             rule = row["key"]["rule"] if row["key"] else None
-            if (not rule or question["source"] != source_reference(row) or question["rule"] != rule
-                    or question["section"] != part or question["language"] != row["language"]):
-                raise ValueError(f"{part} Q{row['number']}: expected reviewed provenance and a verified official rule")
-        questions.extend(prepared)
+            if not rule or question["rule"] != rule:
+                raise ValueError(f"{part} Q{number}: expected a verified official rule or a scoring review")
+            questions.append(question)
     result = {paper_id: questions}
     if comparison_id:
         by_number = {q["number"]: q for q in questions}
@@ -134,7 +165,10 @@ def main():
     parser.add_argument("--output", type=Path, help="Directory for the native evidence and metadata.")
     parser.add_argument("--compare-only", action="store_true")
     parser.add_argument("--review-dir", type=Path, help="Assemble completed editorial drafts into reviewed arrays.")
+    parser.add_argument("--scoring-review", type=Path, help="Reviewed decisions for unresolved answer-key rows.")
     args = parser.parse_args()
+    if args.scoring_review and not args.review_dir:
+        parser.error("--scoring-review requires --review-dir")
     paths = {path.name: path for folder in ARCHIVES for path in (ROOT / folder).rglob("*.pdf")}
     base = load(args.paper_id)
     rows = base["questions"]
@@ -163,7 +197,7 @@ def main():
     if differences and (args.review_dir or args.compare_only):
         raise ValueError("The comparison edition contains distinct questions that require separate review.")
     if args.review_dir:
-        build_review(args.paper_id, rows, args.compare, target, args.review_dir)
+        build_review(args.paper_id, rows, args.compare, target, args.review_dir, args.scoring_review)
     elif not args.compare_only:
         scratch = args.output or Path(os.environ["LOCALAPPDATA"]) / "Temp" / "opencode" / f"{args.paper_id}-review"
         stage(rows, paths, scratch)
