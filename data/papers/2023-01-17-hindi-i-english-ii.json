@@ -1,0 +1,4869 @@
+[
+  {
+    "number": 1,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Principle of 'cephalocaudal' suggests that development ______.",
+      "options": [
+        "proceeds from centre to outward",
+        "proceeds from head to toe",
+        "occurs at same rate among all individuals",
+        "is a coaction of nature and environment"
+      ]
+    },
+    "translation": {
+      "stem": "'cephalocaudal' নীতির অর্থ হলো বিকাশ ______।",
+      "options": [
+        "কেন্দ্র থেকে বাইরের দিকে অগ্রসর হয়",
+        "মাথা থেকে পায়ের দিকে অগ্রসর হয়",
+        "সকল ব্যক্তির মধ্যে একই হারে ঘটে",
+        "প্রকৃতি ও পরিবেশের মিথস্ক্রিয়ার ফল"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 1,
+      "id": "1"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: centre-to-outward growth is the proximodistal principle, not cephalocaudal.",
+          "Correct: cephalocaudal development proceeds from head to toe.",
+          "Incorrect: development rates vary among individuals; an equal rate is not implied.",
+          "Incorrect: nature and environment coact, but that does not define cephalocaudal direction."
+        ],
+        "note": "Topic: cephalocaudal principle — development proceeds from head to toe, contrasting with proximodistal growth from centre outward."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: কেন্দ্র থেকে বাইরের দিকে বিকাশ proximodistal নীতি, cephalocaudal নয়।",
+          "সঠিক: cephalocaudal বিকাশ মাথা থেকে পায়ের দিকে অগ্রসর হয়।",
+          "ভুল: ব্যক্তিভেদে বিকাশের হার ভিন্ন; সমান হার বোঝায় না।",
+          "ভুল: প্রকৃতি ও পরিবেশের মিথস্ক্রিয়া ঘটে, কিন্তু তা cephalocaudal দিক নির্ধারণ করে না।"
+        ],
+        "note": "বিষয়: cephalocaudal নীতি — বিকাশ মাথা থেকে পায়ের দিকে হয়, proximodistal-এ কেন্দ্র থেকে বাইরের দিকে হয়।"
+      }
+    }
+  },
+  {
+    "number": 2,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Which of the following is a hereditary factor which influences development ?",
+      "options": [
+        "Social policies",
+        "Educational institutions",
+        "Biological maturation",
+        "Cultural practices"
+      ]
+    },
+    "translation": {
+      "stem": "নিম্নলিখিতগুলির মধ্যে কোনটি বিকাশকে প্রভাবিত করে এমন একটি বংশগত (hereditary) কারণ ?",
+      "options": [
+        "সামাজিক নীতি",
+        "শিক্ষাপ্রতিষ্ঠান",
+        "জৈবিক পরিপক্বতা",
+        "সাংস্কৃতিক প্রথা"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 1,
+      "id": "2"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: social policies are environmental, not hereditary.",
+          "Incorrect: educational institutions are environmental influences.",
+          "Correct: biological maturation is rooted in heredity and influences development.",
+          "Incorrect: cultural practices are environmental, not hereditary."
+        ],
+        "note": "Topic: hereditary versus environmental factors — biological maturation is hereditary; policies, institutions and culture are environmental."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: সামাজিক নীতি পরিবেশগত, বংশগত নয়।",
+          "ভুল: শিক্ষাপ্রতিষ্ঠান পরিবেশগত প্রভাব।",
+          "সঠিক: জৈবিক পরিপক্বতা বংশগতির সঙ্গে যুক্ত এবং বিকাশকে প্রভাবিত করে।",
+          "ভুল: সাংস্কৃতিক প্রথা পরিবেশগত, বংশগত নয়।"
+        ],
+        "note": "বিষয়: hereditary বনাম environmental factor — biological maturation বংশগত; social policy, institution ও culture পরিবেশগত।"
+      }
+    }
+  },
+  {
+    "number": 3,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Which of the following is the primary agent of socialization for very young children ?",
+      "options": [
+        "Books",
+        "Cinema",
+        "Parents' workplace",
+        "Family"
+      ]
+    },
+    "translation": {
+      "stem": "নিম্নলিখিতগুলির মধ্যে খুব ছোট শিশুদের জন্য সমাজীকরণের (socialization) প্রাথমিক মাধ্যম কোনটি ?",
+      "options": [
+        "বই",
+        "সিনেমা",
+        "পিতামাতার কর্মস্থল",
+        "পরিবার"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 2,
+      "id": "3"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: books are a secondary source of socialization, not the primary agent for the very young.",
+          "Incorrect: cinema is a secondary media influence.",
+          "Incorrect: the parents' workplace is not the primary socialization agency.",
+          "Correct: the family is the first and primary agent of socialization for young children."
+        ],
+        "note": "Topic: socialization — the family is the primary agency in early childhood; books, cinema and workplace are secondary."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: বই সমাজীকরণের গৌণ উৎস, অতি ছোট শিশুদের প্রাথমিক মাধ্যম নয়।",
+          "ভুল: সিনেমা গৌণ মাধ্যমের প্রভাব।",
+          "ভুল: পিতামাতার কর্মস্থল প্রাথমিক সমাজীকরণ সংস্থা নয়।",
+          "সঠিক: পরিবার অতি ছোট শিশুদের প্রথম ও প্রধান সমাজীকরণ সংস্থা।"
+        ],
+        "note": "বিষয়: socialization — প্রাথমিক শৈশবে family প্রধান সংস্থা; books, cinema ও workplace গৌণ।"
+      }
+    }
+  },
+  {
+    "number": 4,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "According to Jean Piaget's theory of cognitive development, most children become capable to think logically about concrete problems at ______ stage.",
+      "options": [
+        "Sensorimotor",
+        "Preoperational",
+        "Concrete operational",
+        "Formal operational"
+      ]
+    },
+    "translation": {
+      "stem": "Jean Piaget-এর সংজ্ঞানাত্মক বিকাশ তত্ত্ব অনুসারে, অধিকাংশ শিশু ______ পর্যায়ে মূর্ত সমস্যা সম্পর্কে যুক্তিসঙ্গতভাবে চিন্তা করতে সক্ষম হয়।",
+      "options": [
+        "সংবেদন-সঞ্চালনমূলক (Sensorimotor)",
+        "প্রাক-ক্রিয়ামূলক (Preoperational)",
+        "মূর্ত ক্রিয়ামূলক (Concrete operational)",
+        "আনুষ্ঠানিক ক্রিয়ামূলক (Formal operational)"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 2,
+      "id": "4"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: sensorimotor intelligence is practical and sensory-motor, not logical thought about concrete problems.",
+          "Incorrect: preoperational thought is symbolic but not yet operational or logical.",
+          "Correct: concrete operational children can think logically about concrete problems.",
+          "Incorrect: formal operational thought deals with abstract and hypothetical problems."
+        ],
+        "note": "Topic: Piaget's concrete operational stage (about 7–11 years) — logical reasoning about concrete objects and events."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: sensorimotor পর্যায়ে সংবেদন ও নড়াচড়াভিত্তিক বুদ্ধি থাকে, মূর্ত সমস্যার যুক্তি নয়।",
+          "ভুল: preoperational চিন্তা প্রতীকভিত্তিক, কিন্তু এখনও ক্রিয়ামূলক বা যুক্তিসঙ্গত নয়।",
+          "সঠিক: concrete operational পর্যায়ে শিশু মূর্ত সমস্যা সম্পর্কে যুক্তিসঙ্গতভাবে চিন্তা করতে পারে।",
+          "ভুল: formal operational চিন্তা বিমূর্ত ও অনুমানভিত্তিক সমস্যা নিয়ে কাজ করে।"
+        ],
+        "note": "বিষয়: Piaget-এর concrete operational পর্যায় (প্রায় ৭–১১ বছর) — মূর্ত বস্তু ও ঘটনা নিয়ে যুক্তিসঙ্গত চিন্তা।"
+      }
+    }
+  },
+  {
+    "number": 5,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "According to Jean Piaget, the combining, arranging, recombining and rearranging of behaviours and thoughts into coherent systems is called",
+      "options": [
+        "disequilibration",
+        "conceptualisation",
+        "organisation",
+        "misconception"
+      ]
+    },
+    "translation": {
+      "stem": "Jean Piaget-এর মতে, আচরণ ও চিন্তাকে সংযুক্ত, বিন্যস্ত, পুনঃসংযুক্ত ও পুনর্বিন্যাস করে সুসংগত ব্যবস্থায় আনার প্রক্রিয়াকে কী বলা হয় ?",
+      "options": [
+        "অসাম্যায়ন (disequilibration)",
+        "ধারণা গঠন (conceptualisation)",
+        "সংগঠন (organisation)",
+        "ভ্রান্ত ধারণা (misconception)"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 2,
+      "id": "5"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: disequilibration is a state of cognitive imbalance that motivates change.",
+          "Incorrect: conceptualisation is forming concepts, not integrating schemes into systems.",
+          "Correct: organisation is the combining and rearranging of schemes into coherent systems.",
+          "Incorrect: a misconception is a wrong idea, not this integrative process."
+        ],
+        "note": "Topic: Piaget's organisation — coordination and integration of schemes into coherent cognitive systems."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: disequilibration হলো সংজ্ঞানাত্মক ভারসাম্যহীনতা, যা পরিবর্তনে প্রেরণা দেয়।",
+          "ভুল: conceptualisation হলো ধারণা গঠন, schemes-কে ব্যবস্থায় সংযুক্ত করা নয়।",
+          "সঠিক: organisation হলো schemes-কে সংযুক্ত, বিন্যস্ত ও পুনর্বিন্যাস করে সুসংগত ব্যবস্থায় আনা।",
+          "ভুল: misconception হলো ভ্রান্ত ধারণা, এই সংহতিমূলক প্রক্রিয়া নয়।"
+        ],
+        "note": "বিষয়: Piaget-এর organisation — schemes-কে সুসংগত cognitive system-এ সমন্বয় ও সংহত করা।"
+      }
+    }
+  },
+  {
+    "number": 6,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Lev Vygotsky gave significant importance to ______ in development of thinking and learning.",
+      "options": [
+        "Rewards and punishments",
+        "Cultural tools",
+        "Same ability-based groupings",
+        "Advance organisers"
+      ]
+    },
+    "translation": {
+      "stem": "Lev Vygotsky চিন্তা ও শিখনের বিকাশে ______-কে উল্লেখযোগ্য গুরুত্ব দিয়েছেন।",
+      "options": [
+        "পুরস্কার ও শাস্তি",
+        "সাংস্কৃতিক সরঞ্জাম (cultural tools)",
+        "সমান ক্ষমতাভিত্তিক দল গঠন",
+        "অগ্রিম সংগঠক (advance organisers)"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 3,
+      "id": "6"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: rewards and punishments are behaviourist, not Vygotskian.",
+          "Correct: Vygotsky stressed cultural tools such as language and signs as mediators of thinking.",
+          "Incorrect: same-ability grouping is not the core of Vygotsky's theory.",
+          "Incorrect: advance organisers are associated with Ausubel, not Vygotsky."
+        ],
+        "note": "Topic: Vygotsky — cultural tools and mediation in the development of thinking and learning."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: rewards ও punishments behaviourist ধারণা, Vygotskian নয়।",
+          "সঠিক: Vygotsky ভাষা ও চিহ্নের মতো cultural tools-কে চিন্তার mediator হিসেবে গুরুত্ব দিয়েছেন।",
+          "ভুল: same-ability grouping Vygotsky-র তত্ত্বের মূল বিষয় নয়।",
+          "ভুল: advance organisers Ausubel-এর সঙ্গে যুক্ত, Vygotsky-র নয়।"
+        ],
+        "note": "বিষয়: Vygotsky — চিন্তা ও শিখনের বিকাশে cultural tools ও mediation-এর ভূমিকা।"
+      }
+    }
+  },
+  {
+    "number": 7,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "In Lev Vygotsky's theory, the strategy of 'simplifying questions, giving cues and telling initial steps to solve a question helps them in overcoming the obstacles of solving a given question' is referred to as :",
+      "options": [
+        "Scaffolding",
+        "Analogy",
+        "Maturation",
+        "Socialisation"
+      ]
+    },
+    "translation": {
+      "stem": "Lev Vygotsky-র তত্ত্বে, 'প্রশ্নগুলিকে সরল করা, সংকেত দেওয়া এবং কোনো প্রশ্ন সমাধানের প্রাথমিক ধাপগুলি বলা শিক্ষার্থীকে সেই প্রশ্ন সমাধানের বাধা অতিক্রম করতে সাহায্য করে' — এই কৌশলকে কী বলা হয় ?",
+      "options": [
+        "ভারা/স্ক্যাফোল্ডিং (Scaffolding)",
+        "সাদৃশ্য (Analogy)",
+        "পরিপক্বতা (Maturation)",
+        "সমাজীকরণ (Socialisation)"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 3,
+      "id": "7"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Correct: scaffolding is temporary teacher support that helps learners overcome obstacles.",
+          "Incorrect: an analogy is a comparison used to explain, not this support strategy.",
+          "Incorrect: maturation is biological unfolding, not instructional support.",
+          "Incorrect: socialisation is the process of learning social norms, not scaffolding."
+        ],
+        "note": "Topic: scaffolding — Vygotskian temporary support within the zone of proximal development."
+      },
+      "bn": {
+        "reasons": [
+          "সঠিক: scaffolding হলো শিক্ষকের সাময়িক সহায়তা, যা শিক্ষার্থীকে বাধা অতিক্রম করতে সাহায্য করে।",
+          "ভুল: analogy হলো ব্যাখ্যার জন্য তুলনা, এই সহায়ক কৌশল নয়।",
+          "ভুল: maturation জৈবিক পরিপক্বতা, instructional support নয়।",
+          "ভুল: socialisation সামাজিক নিয়ম শেখার প্রক্রিয়া, scaffolding নয়।"
+        ],
+        "note": "বিষয়: scaffolding — ZPD-তে Vygotskian সাময়িক সহায়তা।"
+      }
+    }
+  },
+  {
+    "number": 8,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Lawrence Kohlberg evaluated the ______ among children and adults.",
+      "options": [
+        "impact of praise on emotions",
+        "factors influencing physical development",
+        "development of moral reasoning",
+        "course of emotional development"
+      ]
+    },
+    "translation": {
+      "stem": "Lawrence Kohlberg শিশু ও প্রাপ্তবয়স্কদের মধ্যে ______ মূল্যায়ন করেছিলেন।",
+      "options": [
+        "আবেগের উপর প্রশংসার প্রভাব",
+        "শারীরিক বিকাশকে প্রভাবিত করার কারণ",
+        "নৈতিক যুক্তির বিকাশ",
+        "আবেগের বিকাশের ধারা"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 4,
+      "id": "8"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: praise and emotions were not Kohlberg's focus.",
+          "Incorrect: factors of physical development are not his subject.",
+          "Correct: Kohlberg studied stages in the development of moral reasoning.",
+          "Incorrect: emotional development was not the focus of his stage theory."
+        ],
+        "note": "Topic: Kohlberg's stages of moral reasoning in children and adults."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: প্রশংসা ও আবেগ Kohlberg-এর মূল আলোচনা নয়।",
+          "ভুল: শারীরিক বিকাশের কারণ তাঁর বিষয় নয়।",
+          "সঠিক: Kohlberg নৈতিক যুক্তির বিকাশের পর্যায়গুলি অধ্যয়ন করেন।",
+          "ভুল: আবেগের বিকাশ তাঁর পর্যায় তত্ত্বের কেন্দ্র নয়।"
+        ],
+        "note": "বিষয়: শিশু ও প্রাপ্তবয়স্কদের moral reasoning-এর Kohlberg পর্যায়।"
+      }
+    }
+  },
+  {
+    "number": 9,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Which of the following aspect should be promoted by a teacher among her students ?",
+      "options": [
+        "Passive imitation",
+        "Rote memorisation",
+        "Knowledge construction",
+        "High competition"
+      ]
+    },
+    "translation": {
+      "stem": "একজন শিক্ষক তার শিক্ষার্থীদের মধ্যে নিম্নলিখিত কোন দিকটিকে উৎসাহিত করবেন ?",
+      "options": [
+        "নিষ্ক্রিয় অনুকরণ",
+        "যান্ত্রিক মুখস্থকরণ (rote memorisation)",
+        "জ্ঞান নির্মাণ (knowledge construction)",
+        "উচ্চ প্রতিযোগিতা"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 4,
+      "id": "9"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: passive imitation discourages independent thinking.",
+          "Incorrect: rote memorisation emphasizes recall without understanding.",
+          "Correct: knowledge construction engages students in building understanding.",
+          "Incorrect: high competition can hinder cooperation and inclusive learning."
+        ],
+        "note": "Topic: constructivist pedagogy — teachers should promote knowledge construction, not passive imitation or rote learning."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: passive imitation স্বাধীন চিন্তাকে নিরুৎসাহিত করে।",
+          "ভুল: rote memorisation বোঝার বদলে স্মরণে জোর দেয়।",
+          "সঠিক: knowledge construction শিক্ষার্থীদের বোঝাপড়া গড়ে তুলতে সক্রিয় করে।",
+          "ভুল: high competition সহযোগিতা ও inclusive learning-এ বাধা দিতে পারে।"
+        ],
+        "note": "বিষয়: constructivist pedagogy — passive imitation বা rote learning নয়, knowledge construction-কে উৎসাহিত করা উচিত।"
+      }
+    }
+  },
+  {
+    "number": 10,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "As per recent conceptualisation of intelligence, Intelligence Quotient (IQ) tests are not appropriate to assess an individual's intelligence because they are often",
+      "options": [
+        "valid",
+        "reliable",
+        "culturally biased",
+        "comprehensive"
+      ]
+    },
+    "translation": {
+      "stem": "বুদ্ধির সাম্প্রতিক ধারণা (conceptualisation) অনুসারে, Intelligence Quotient (IQ) পরীক্ষাগুলি কোনো ব্যক্তির বুদ্ধি মূল্যায়নের জন্য উপযুক্ত নয়, কারণ সেগুলি প্রায়ই ______ হয়।",
+      "options": [
+        "বৈধ (valid)",
+        "নির্ভরযোগ্য (reliable)",
+        "সাংস্কৃতিকভাবে পক্ষপাতদুষ্ট (culturally biased)",
+        "ব্যাপক (comprehensive)"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 5,
+      "id": "10"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: validity is desirable; the criticism is not that IQ tests are valid.",
+          "Incorrect: reliability is desirable; it is not the reason for inappropriateness.",
+          "Correct: IQ tests are often culturally biased and favour particular cultural experiences.",
+          "Incorrect: being comprehensive would not make a test inappropriate."
+        ],
+        "note": "Topic: cultural bias in intelligence testing — IQ tests often reflect the culture of the test-maker."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: validity কাঙ্ক্ষিত গুণ; IQ test valid বলে সমালোচনা নয়।",
+          "ভুল: reliability কাঙ্ক্ষিত গুণ; এটি inappropriate হওয়ার কারণ নয়।",
+          "সঠিক: IQ test প্রায়ই culturally biased এবং নির্দিষ্ট সাংস্কৃতিক অভিজ্ঞতাকে সুবিধা দেয়।",
+          "ভুল: comprehensive হলে পরীক্ষা inappropriate হতো না।"
+        ],
+        "note": "বিষয়: intelligence testing-এ cultural bias — IQ test প্রায়ই test-maker-এর সংস্কৃতিকে প্রতিফলিত করে।"
+      }
+    }
+  },
+  {
+    "number": 11,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Language and thought ______.",
+      "options": [
+        "interact in many significant ways",
+        "develop independent of each other",
+        "have no influence on an individual's development",
+        "interact only in a fixed and uniform way"
+      ]
+    },
+    "translation": {
+      "stem": "ভাষা ও চিন্তা ______।",
+      "options": [
+        "বহু গুরুত্বপূর্ণ উপায়ে পরস্পরের সঙ্গে ক্রিয়া করে",
+        "একে অপরের থেকে স্বাধীনভাবে বিকাশ লাভ করে",
+        "ব্যক্তির বিকাশে কোনো প্রভাব ফেলে না",
+        "কেবল একটি নির্দিষ্ট ও একরূপ উপায়ে ক্রিয়া করে"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 5,
+      "id": "11"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Correct: language and thought interact in many significant ways.",
+          "Incorrect: they are not wholly independent; thought is shaped by language and vice versa.",
+          "Incorrect: they do influence an individual's development.",
+          "Incorrect: their interaction is varied, not fixed and uniform."
+        ],
+        "note": "Topic: language–thought relationship — the two interact in multiple significant ways rather than developing independently."
+      },
+      "bn": {
+        "reasons": [
+          "সঠিক: ভাষা ও চিন্তা বহু গুরুত্বপূর্ণ উপায়ে পরস্পরের সঙ্গে ক্রিয়া করে।",
+          "ভুল: তারা সম্পূর্ণ স্বাধীন নয়; চিন্তা ভাষা দ্বারা এবং ভাষা চিন্তা দ্বারা প্রভাবিত হয়।",
+          "ভুল: তারা ব্যক্তির বিকাশকে প্রভাবিত করে।",
+          "ভুল: মিথস্ক্রিয়া বৈচিত্র্যময়, স্থির ও একরূপ নয়।"
+        ],
+        "note": "বিষয়: language–thought সম্পর্ক — ভাষা ও চিন্তা বহুমুখী গুরুত্বপূর্ণ interaction করে, স্বাধীনভাবে বিকশিত হয় না।"
+      }
+    }
+  },
+  {
+    "number": 12,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Around what age do children generally get an initial sense of gender roles ?",
+      "options": [
+        "4 years",
+        "10 years",
+        "14 years",
+        "18 years"
+      ]
+    },
+    "translation": {
+      "stem": "সাধারণত কোন বয়সে শিশুরা জেন্ডার ভূমিকা (gender roles) সম্পর্কে প্রাথমিক ধারণা পায় ?",
+      "options": [
+        "৪ বছর",
+        "১০ বছর",
+        "১৪ বছর",
+        "১৮ বছর"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 6,
+      "id": "12"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Correct: children typically develop an initial sense of gender roles around 3–4 years, so 4 years fits.",
+          "Incorrect: 10 years is later than the initial acquisition of gender roles.",
+          "Incorrect: 14 years is adolescence, not the initial stage.",
+          "Incorrect: 18 years is adulthood, not early gender-role awareness."
+        ],
+        "note": "Topic: gender-role development — children show an initial awareness of gender roles around 3–4 years."
+      },
+      "bn": {
+        "reasons": [
+          "সঠিক: সাধারণত ৩–৪ বছর বয়সে শিশুরা জেন্ডার ভূমিকা সম্পর্কে প্রাথমিক ধারণা তৈরি করে; তাই ৪ বছর সঠিক।",
+          "ভুল: ১০ বছর প্রাথমিক ধারণা গঠনের পরে আসে।",
+          "ভুল: ১৪ বছর কৈশোরকাল, প্রাথমিক পর্যায় নয়।",
+          "ভুল: ১৮ বছর প্রাপ্তবয়স, প্রাথমিক জেন্ডার-ভূমিকা সচেতনতা নয়।"
+        ],
+        "note": "বিষয়: gender-role development — প্রায় ৩–৪ বছর বয়সে শিশুরা gender roles সম্পর্কে প্রাথমিক ধারণা পায়।"
+      }
+    }
+  },
+  {
+    "number": 13,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "To promote inclusion in education, a teacher should create a class environment which ______.",
+      "options": [
+        "nurtures acceptance of diversity",
+        "promotes stereotypes and labelling",
+        "nurtures entity belief about ability",
+        "promotes competitive feeling among students"
+      ]
+    },
+    "translation": {
+      "stem": "শিক্ষায় অন্তর্ভুক্তি (inclusion) বাড়ানোর জন্য একজন শিক্ষক এমন একটি শ্রেণিকক্ষের পরিবেশ তৈরি করবেন যা ______।",
+      "options": [
+        "বৈচিত্র্যের প্রতি গ্রহণযোগ্যতাকে লালন করে",
+        "স্টেরিওটাইপ ও লেবেলিং-কে উৎসাহিত করে",
+        "ক্ষমতা সম্পর্কে স্থির বিশ্বাস (entity belief) লালন করে",
+        "শিক্ষার্থীদের মধ্যে প্রতিযোগিতামূলক মনোভাব বাড়ায়"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 6,
+      "id": "13"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Correct: inclusion is strengthened when the classroom accepts and values diversity.",
+          "Incorrect: stereotypes and labelling are barriers to inclusion.",
+          "Incorrect: entity belief treats ability as fixed and undermines inclusive learning.",
+          "Incorrect: competitive feelings can exclude and divide students."
+        ],
+        "note": "Topic: inclusive education — a classroom that accepts diversity supports the inclusion of all learners."
+      },
+      "bn": {
+        "reasons": [
+          "সঠিক: শ্রেণিকক্ষে বৈচিত্র্যকে গ্রহণ ও মূল্যায়ন করলে inclusion শক্তিশালী হয়।",
+          "ভুল: stereotypes ও labelling inclusion-এর বাধা।",
+          "ভুল: entity belief ক্ষমতাকে স্থির ধরে, যা inclusive learning-কে দুর্বল করে।",
+          "ভুল: প্রতিযোগিতামূলক মনোভাব শিক্ষার্থীদের বাদ দিতে ও বিভক্ত করতে পারে।"
+        ],
+        "note": "বিষয়: inclusive education — diversity-কে গ্রহণ করা শ্রেণিকক্ষ সব শিক্ষার্থীর inclusion-কে সমর্থন করে।"
+      }
+    }
+  },
+  {
+    "number": 14,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "To utilise assessment as 'Assessment for learning,' it should be done mainly :",
+      "options": [
+        "as an on-going activity",
+        "after completion of half syllabus",
+        "at end of the session only",
+        "at beginning of the session only"
+      ]
+    },
+    "translation": {
+      "stem": "মূল্যায়নকে 'Assessment for learning' হিসেবে ব্যবহার করতে হলে তা মূলত ______ করা উচিত।",
+      "options": [
+        "একটি চলমান কার্যকলাপ হিসেবে",
+        "অর্ধেক সিলেবাস শেষ হওয়ার পরে",
+        "কেবল সেশন শেষে",
+        "কেবল সেশন শুরুতে"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 7,
+      "id": "14"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Correct: assessment for learning is formative and ongoing, guiding teaching as learning proceeds.",
+          "Incorrect: assessment only after half the syllabus is periodic, not continuous.",
+          "Incorrect: end-of-session assessment is summative.",
+          "Incorrect: beginning-only assessment gives a baseline but is not ongoing."
+        ],
+        "note": "Topic: assessment for learning — continuous formative assessment is used to guide teaching and learning."
+      },
+      "bn": {
+        "reasons": [
+          "সঠিক: assessment for learning হলো formative ও চলমান, যা শিখন চলাকালীন শিক্ষণকে পথ দেখায়।",
+          "ভুল: অর্ধেক সিলেবাসের পরে মূল্যায়ন পর্যায়ক্রমিক, চলমান নয়।",
+          "ভুল: সেশন শেষের মূল্যায়ন summative।",
+          "ভুল: কেবল শুরুতে মূল্যায়ন baseline দেয়, চলমান নয়।"
+        ],
+        "note": "বিষয়: assessment for learning — চলমান formative assessment শিক্ষণ ও শিখনকে পথ দেখায়।"
+      }
+    }
+  },
+  {
+    "number": 15,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Which of the following questions will be helpful in promoting critical thinking among students ?",
+      "options": [
+        "What is the formula of (a+b)² ?",
+        "Who was India's first President ?",
+        "How can we avoid water crisis in future ?",
+        "On which date is Children's Day celebrated ?"
+      ]
+    },
+    "translation": {
+      "stem": "নিম্নলিখিত কোন প্রশ্নটি শিক্ষার্থীদের মধ্যে সমালোচনামূলক চিন্তা (critical thinking) বাড়াতে সাহায্য করবে ?",
+      "options": [
+        "(a+b)²-এর সূত্র কী ?",
+        "ভারতের প্রথম রাষ্ট্রপতি কে ছিলেন ?",
+        "ভবিষ্যতে আমরা কীভাবে জলসংকট এড়াতে পারি ?",
+        "কোন তারিখে শিশু দিবস উদযাপিত হয় ?"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 7,
+      "id": "15"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: recalling a formula is lower-order recall, not critical thinking.",
+          "Incorrect: naming the first President requires factual recall.",
+          "Correct: an open-ended, real-life problem invites analysis, evaluation and problem solving.",
+          "Incorrect: recalling a date is factual memory."
+        ],
+        "note": "Topic: critical thinking — open-ended, real-life questions promote analysis and problem solving better than factual recall."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: সূত্র মনে করা নিম্নস্তরের recall, critical thinking নয়।",
+          "ভুল: প্রথম রাষ্ট্রপতির নাম factual recall।",
+          "সঠিক: open-ended বাস্তব-জীবনভিত্তিক সমস্যা বিশ্লেষণ, মূল্যায়ন ও problem solving-কে উৎসাহিত করে।",
+          "ভুল: তারিখ মনে করা factual memory।"
+        ],
+        "note": "বিষয়: critical thinking — open-ended বাস্তব-জীবনভিত্তিক প্রশ্ন factual recall-এর চেয়ে বিশ্লেষণ ও problem solving বেশি বাড়ায়।"
+      }
+    }
+  },
+  {
+    "number": 16,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "For successful inclusion of students belonging to disadvantaged groups, it is important to",
+      "options": [
+        "teach them in a separate section only.",
+        "promote sense of belonging among them.",
+        "ignore the social-cultural context of these students.",
+        "make tuition-taking after school compulsory for them."
+      ]
+    },
+    "translation": {
+      "stem": "সুবিধাবঞ্চিত গোষ্ঠীর শিক্ষার্থীদের সফল অন্তর্ভুক্তির জন্য এটি গুরুত্বপূর্ণ যে",
+      "options": [
+        "তাদের কেবল একটি পৃথক শাখায় পড়ানো হবে।",
+        "তাদের মধ্যে নিজস্বত্বের (belonging) অনুভূতি বাড়ানো হবে।",
+        "এই শিক্ষার্থীদের সামাজিক-সাংস্কৃতিক প্রেক্ষাপট উপেক্ষা করা হবে।",
+        "তাদের জন্য স্কুলের পরে টিউশন নেওয়া বাধ্যতামূলক করা হবে।"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 8,
+      "id": "16"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: separate teaching is segregation and works against inclusion.",
+          "Correct: a sense of belonging helps disadvantaged students feel accepted and included.",
+          "Incorrect: ignoring the socio-cultural context is exclusionary.",
+          "Incorrect: compulsory after-school tuition adds a burden and does not ensure inclusion."
+        ],
+        "note": "Topic: inclusion of disadvantaged groups — belonging and respect for students' socio-cultural contexts are essential."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: পৃথকভাবে পড়ানো segregation, যা inclusion-এর বিরুদ্ধে কাজ করে।",
+          "সঠিক: sense of belonging সুবিধাবঞ্চিত শিক্ষার্থীদের গ্রহণযোগ্য ও অন্তর্ভুক্ত অনুভব করতে সাহায্য করে।",
+          "ভুল: socio-cultural context উপেক্ষা করা exclusionary।",
+          "ভুল: বাধ্যতামূলক after-school tuition বোঝা বাড়ায়, inclusion নিশ্চিত করে না।"
+        ],
+        "note": "বিষয়: সুবিধাবঞ্চিত গোষ্ঠীর inclusion — sense of belonging ও শিক্ষার্থীর socio-cultural context-এর প্রতি সম্মান অপরিহার্য।"
+      }
+    }
+  },
+  {
+    "number": 17,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Students with Dyscalculia are likely to face challenge in",
+      "options": [
+        "Mathematics",
+        "Singing",
+        "Running",
+        "Drawing"
+      ]
+    },
+    "translation": {
+      "stem": "ডিসক্যালকুলিয়া (Dyscalculia)-তে আক্রান্ত শিক্ষার্থীরা সাধারণত কোন বিষয়ে চ্যালেঞ্জের সম্মুখীন হয় ?",
+      "options": [
+        "গণিত",
+        "গান গাওয়া",
+        "দৌড়",
+        "আঁকা"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 8,
+      "id": "17"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Correct: dyscalculia is a specific learning disability affecting mathematics and number processing.",
+          "Incorrect: singing relates to musical ability, not dyscalculia.",
+          "Incorrect: running relates to motor ability, not dyscalculia.",
+          "Incorrect: drawing relates to visuomotor and artistic ability, not dyscalculia."
+        ],
+        "note": "Topic: dyscalculia — a specific learning disability in mathematics and number sense."
+      },
+      "bn": {
+        "reasons": [
+          "সঠিক: dyscalculia গণিত ও সংখ্যা প্রক্রিয়াকরণে প্রভাব ফেলা specific learning disability।",
+          "ভুল: গান গাওয়া musical ability-এর সঙ্গে সম্পর্কিত, dyscalculia-র নয়।",
+          "ভুল: দৌড়ানো motor ability-এর সঙ্গে সম্পর্কিত, dyscalculia-র নয়।",
+          "ভুল: আঁকা visuomotor ও artistic ability-এর সঙ্গে সম্পর্কিত, dyscalculia-র নয়।"
+        ],
+        "note": "বিষয়: dyscalculia — গণিত ও number sense-এর specific learning disability।"
+      }
+    }
+  },
+  {
+    "number": 18,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Which of the following provisions becomes a barrier for inclusion of students with visual impairment ?",
+      "options": [
+        "Braille books",
+        "Tactile maps",
+        "Assistance of scribe",
+        "Written exams"
+      ]
+    },
+    "translation": {
+      "stem": "নিম্নলিখিত কোন বিধানটি দৃষ্টিপ্রতিবন্ধী শিক্ষার্থীদের অন্তর্ভুক্তির ক্ষেত্রে বাধা হয়ে দাঁড়ায় ?",
+      "options": [
+        "ব্রেইল বই",
+        "স্পর্শযোগ্য মানচিত্র",
+        "লিপিকরের সহায়তা",
+        "লিখিত পরীক্ষা"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 9,
+      "id": "18"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: Braille books are an accommodation that supports visually impaired students.",
+          "Incorrect: tactile maps are an accommodation, not a barrier.",
+          "Incorrect: a scribe's assistance is an accommodation.",
+          "Correct: written exams without suitable accommodation create a barrier for visually impaired students."
+        ],
+        "note": "Topic: inclusion of visually impaired students — standard written exams can be a barrier without accommodations."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: ব্রেইল বই দৃষ্টিপ্রতিবন্ধী শিক্ষার্থীদের সহায়ক accommodation।",
+          "ভুল: স্পর্শযোগ্য মানচিত্র accommodation, বাধা নয়।",
+          "ভুল: লিপিকরের সহায়তা accommodation।",
+          "সঠিক: উপযুক্ত accommodation ছাড়া লিখিত পরীক্ষা দৃষ্টিপ্রতিবন্ধী শিক্ষার্থীদের জন্য বাধা তৈরি করে।"
+        ],
+        "note": "বিষয়: দৃষ্টিপ্রতিবন্ধী শিক্ষার্থীদের inclusion — accommodation ছাড়া standard written exam বাধা হয়ে দাঁড়ায়।"
+      }
+    }
+  },
+  {
+    "number": 19,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Which of the following is a typical characteristic of students with Autism ?",
+      "options": [
+        "Repetitive behaviour",
+        "Cognitive flexibility",
+        "High communicable skills",
+        "Urge for frequent changes in routine"
+      ]
+    },
+    "translation": {
+      "stem": "নিম্নলিখিতগুলির মধ্যে কোনটি অটিজম (Autism) থাকা শিক্ষার্থীদের একটি সাধারণ বৈশিষ্ট্য ?",
+      "options": [
+        "পুনরাবৃত্তিমূলক আচরণ",
+        "সংজ্ঞানাত্মক নমনীয়তা",
+        "উচ্চ যোগাযোগ দক্ষতা",
+        "রুটিনে ঘন ঘন পরিবর্তনের ইচ্ছা"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 9,
+      "id": "19"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Correct: repetitive behaviour is a core characteristic of autism spectrum disorder.",
+          "Incorrect: cognitive flexibility is typically reduced, not a characteristic.",
+          "Incorrect: communication difficulties are common, not high communicable skills.",
+          "Incorrect: resistance to change is typical, not an urge for frequent routine changes."
+        ],
+        "note": "Topic: autism spectrum disorder — repetitive behaviour and restricted interests are typical characteristics."
+      },
+      "bn": {
+        "reasons": [
+          "সঠিক: repetitive behaviour হলো autism spectrum disorder-এর একটি মূল বৈশিষ্ট্য।",
+          "ভুল: cognitive flexibility সাধারণত কম থাকে, এটি বৈশিষ্ট্য নয়।",
+          "ভুল: যোগাযোগে অসুবিধা সাধারণ, high communicable skills নয়।",
+          "ভুল: পরিবর্তনে অনিচ্ছা সাধারণ, ঘন ঘন routine পরিবর্তনের ইচ্ছা নয়।"
+        ],
+        "note": "বিষয়: autism spectrum disorder — repetitive behaviour ও সীমিত আগ্রহ সাধারণ বৈশিষ্ট্য।"
+      }
+    }
+  },
+  {
+    "number": 20,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Reshma started to read independently at the age of 3 and has read every book she could get her hands on. Reshma is showing characteristics of",
+      "options": [
+        "Autism",
+        "Giftedness",
+        "Dyslexia",
+        "Intellectual disability"
+      ]
+    },
+    "translation": {
+      "stem": "রেশমা ৩ বছর বয়সে স্বাধীনভাবে পড়া শুরু করেন এবং তার হাতের কাছে পাওয়া প্রতিটি বই পড়েছেন। রেশমা কীসের বৈশিষ্ট্য দেখাচ্ছেন ?",
+      "options": [
+        "অটিজম (Autism)",
+        "প্রতিভাধরতা (Giftedness)",
+        "ডিসলেক্সিয়া",
+        "বৌদ্ধিক প্রতিবন্ধকতা"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 10,
+      "id": "20"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: autism does not typically present as precocious independent reading.",
+          "Correct: giftedness includes advanced reading and intense engagement in learning.",
+          "Incorrect: dyslexia involves reading difficulty, not precocious reading.",
+          "Incorrect: intellectual disability involves below-average cognitive functioning."
+        ],
+        "note": "Topic: giftedness — precocious reading and advanced learning are characteristics of gifted children."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: autism সাধারণত অকালপক্ব স্বাধীন পাঠ হিসেবে প্রকাশ পায় না।",
+          "সঠিক: giftedness-এ উন্নত পাঠক্ষমতা ও শিখনে তীব্র সম্পৃক্ততা দেখা যায়।",
+          "ভুল: dyslexia-তে পাঠে অসুবিধা হয়, অকালপক্ব পাঠ নয়।",
+          "ভুল: intellectual disability-তে গড়ের নিচে সংজ্ঞানাত্মক কার্যকারিতা থাকে।"
+        ],
+        "note": "বিষয়: giftedness — অকালপক্ব পাঠ ও উন্নত শিখন gifted শিশুদের বৈশিষ্ট্য।"
+      }
+    }
+  },
+  {
+    "number": 21,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Children learn best by",
+      "options": [
+        "Guided discovery",
+        "Drill and practice",
+        "Passive imitation",
+        "Rote memorisation"
+      ]
+    },
+    "translation": {
+      "stem": "শিশুরা সবচেয়ে ভালো শেখে ______-এর মাধ্যমে।",
+      "options": [
+        "পরিচালিত অন্বেষণ (guided discovery)",
+        "ড্রিল ও অনুশীলন",
+        "নিষ্ক্রিয় অনুকরণ",
+        "যান্ত্রিক মুখস্থকরণ (rote memorisation)"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 10,
+      "id": "21"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Correct: guided discovery combines learner exploration with teacher guidance and promotes understanding.",
+          "Incorrect: drill and practice may build fluency but is not the best overall mode of learning.",
+          "Incorrect: passive imitation does not promote active understanding.",
+          "Incorrect: rote memorisation is not meaningful learning."
+        ],
+        "note": "Topic: guided discovery — active exploration with teacher guidance supports meaningful learning."
+      },
+      "bn": {
+        "reasons": [
+          "সঠিক: guided discovery শিক্ষার্থীর অন্বেষণ ও শিক্ষকের নির্দেশনাকে একত্র করে বোঝাপড়া বাড়ায়।",
+          "ভুল: drill and practice দক্ষতা বাড়াতে পারে, কিন্তু শিখনের সেরা সামগ্রিক পদ্ধতি নয়।",
+          "ভুল: passive imitation সক্রিয় বোঝাপড়া বাড়ায় না।",
+          "ভুল: rote memorisation অর্থপূর্ণ শিখন নয়।"
+        ],
+        "note": "বিষয়: guided discovery — শিক্ষকের নির্দেশনাসহ সক্রিয় অন্বেষণ অর্থপূর্ণ শিখনকে সমর্থন করে।"
+      }
+    }
+  },
+  {
+    "number": 22,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Assertion (A) : School should emphasize on mere reproduction of materials learned.\nReason (R) : Memory is neither constructive nor interpretative.\nChoose the correct option :",
+      "options": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "(A) is true but (R) is false.",
+        "Both (A) and (R) are false."
+      ]
+    },
+    "translation": {
+      "stem": "দাবি (A) : বিদ্যালয়গুলিতে কেবল শেখা বিষয়বস্তুর পুনরুৎপাদনের উপর জোর দেওয়া উচিত।\nকারণ (R) : স্মৃতি গঠনমূলকও নয়, ব্যাখ্যামূলকও নয়।\nসঠিক বিকল্পটি বেছে নিন :",
+      "options": [
+        "(A) এবং (R) উভয়ই সত্য এবং (R) হলো (A)-এর সঠিক ব্যাখ্যা।",
+        "(A) এবং (R) উভয়ই সত্য কিন্তু (R) (A)-এর সঠিক ব্যাখ্যা নয়।",
+        "(A) সত্য কিন্তু (R) মিথ্যা।",
+        "(A) এবং (R) উভয়ই মিথ্যা।"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 11,
+      "id": "22"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: (A) is false because schools should not emphasize mere reproduction, so 'both true' cannot hold.",
+          "Incorrect: (A) is false, so the claim that both are true is wrong.",
+          "Incorrect: (A) is false and (R) is also false.",
+          "Correct: both (A) and (R) are false — memory is constructive and interpretative, and mere reproduction is not an adequate aim."
+        ],
+        "note": "Topic: memory and learning — memory is constructive and interpretative; mere reproduction is not an adequate educational aim."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: (A) মিথ্যা, কারণ বিদ্যালয়ে কেবল পুনরুৎপাদনে জোর দেওয়া উচিত নয়; তাই 'উভয়ই সত্য' হতে পারে না।",
+          "ভুল: (A) মিথ্যা, তাই উভয়কে সত্য বলা ভুল।",
+          "ভুল: (A) মিথ্যা এবং (R)-ও মিথ্যা।",
+          "সঠিক: (A) ও (R) উভয়ই মিথ্যা — memory গঠনমূলক ও ব্যাখ্যামূলক, এবং mere reproduction উপযুক্ত শিক্ষার লক্ষ্য নয়।"
+        ],
+        "note": "বিষয়: memory ও learning — memory constructive ও interpretative; mere reproduction উপযুক্ত educational aim নয়।"
+      }
+    }
+  },
+  {
+    "number": 23,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "A teacher should design and transact learning activities which are",
+      "options": [
+        "very abstract in nature",
+        "in sync with students' interest",
+        "alien and foreign to students' context",
+        "aimed at mere reproduction of previous knowledge"
+      ]
+    },
+    "translation": {
+      "stem": "একজন শিক্ষক এমন শিখন কার্যকলাপ ডিজাইন ও পরিচালনা করবেন যা",
+      "options": [
+        "প্রকৃতিতে অত্যন্ত বিমূর্ত",
+        "শিক্ষার্থীদের আগ্রহের সঙ্গে সামঞ্জস্যপূর্ণ",
+        "শিক্ষার্থীদের প্রেক্ষাপটের সঙ্গে অপরিচিত ও বহিরাগত",
+        "পূর্ববর্তী জ্ঞানের নিছক পুনরুৎপাদনের লক্ষ্যে"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 11,
+      "id": "23"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: very abstract activities are less accessible to young learners.",
+          "Correct: activities in sync with students' interests promote engagement and understanding.",
+          "Incorrect: alien content disconnects learning from students' context.",
+          "Incorrect: mere reproduction limits understanding and transfer."
+        ],
+        "note": "Topic: learner-centred activities — activities should connect with students' interests and contexts."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: অত্যন্ত বিমূর্ত কার্যকলাপ অল্পবয়সী শিক্ষার্থীদের জন্য কম সহজগম্য।",
+          "সঠিক: শিক্ষার্থীদের আগ্রহের সঙ্গে সামঞ্জস্যপূর্ণ কার্যকলাপ engagement ও বোঝাপড়া বাড়ায়।",
+          "ভুল: অপরিচিত বিষয়বস্তু শিখনকে শিক্ষার্থীদের context থেকে বিচ্ছিন্ন করে।",
+          "ভুল: mere reproduction বোঝাপড়া ও transfer-কে সীমিত করে।"
+        ],
+        "note": "বিষয়: learner-centred activity — কার্যকলাপ শিক্ষার্থীর interest ও context-এর সঙ্গে যুক্ত হওয়া উচিত।"
+      }
+    }
+  },
+  {
+    "number": 24,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "In order to maximise students' engagement in learning process, a teacher should",
+      "options": [
+        "minimise autonomy of students",
+        "maximise distractions",
+        "minimise individual choices",
+        "maximise authenticity of task"
+      ]
+    },
+    "translation": {
+      "stem": "শিখন প্রক্রিয়ায় শিক্ষার্থীদের সম্পৃক্ততা (engagement) সর্বাধিক করতে একজন শিক্ষকের উচিত",
+      "options": [
+        "শিক্ষার্থীদের স্বায়ত্তশাসন হ্রাস করা",
+        "বিক্ষেপ সর্বাধিক করা",
+        "ব্যক্তিগত পছন্দ হ্রাস করা",
+        "কাজের প্রামাণিকতা (authenticity) সর্বাধিক করা"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 12,
+      "id": "24"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: minimising autonomy reduces students' engagement and ownership.",
+          "Incorrect: maximising distractions reduces engagement.",
+          "Incorrect: minimising individual choices reduces students' sense of agency.",
+          "Correct: authentic, meaningful tasks increase students' engagement."
+        ],
+        "note": "Topic: student engagement — authentic tasks connect learning to real life and increase engagement."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: autonomy হ্রাস করলে শিক্ষার্থীর engagement ও ownership কমে।",
+          "ভুল: বিক্ষেপ বাড়ালে engagement কমে।",
+          "ভুল: ব্যক্তিগত পছন্দ কমালে শিক্ষার্থীর agency কমে।",
+          "সঠিক: authentic ও অর্থপূর্ণ task শিক্ষার্থীর engagement বাড়ায়।"
+        ],
+        "note": "বিষয়: student engagement — authentic task শিখনকে বাস্তব জীবনের সঙ্গে যুক্ত করে engagement বাড়ায়।"
+      }
+    }
+  },
+  {
+    "number": 25,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "A general strategy that might lead to solution of a given problem is called",
+      "options": [
+        "Mnemonics",
+        "Functional fixedness",
+        "Response set",
+        "Heuristics"
+      ]
+    },
+    "translation": {
+      "stem": "কোনো প্রদত্ত সমস্যার সমাধানে পৌঁছাতে পারে এমন একটি সাধারণ কৌশলকে কী বলা হয় ?",
+      "options": [
+        "স্মৃতিসহায়ক (Mnemonics)",
+        "কার্যকরী স্থিতি (Functional fixedness)",
+        "প্রতিক্রিয়া সেট (Response set)",
+        "হিউরিস্টিকস (Heuristics)"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 12,
+      "id": "25"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: mnemonics are memory aids, not general problem-solving strategies.",
+          "Incorrect: functional fixedness is a rigidity in using objects only in their usual way.",
+          "Incorrect: response set is a tendency to respond in a fixed way.",
+          "Correct: heuristics are general strategies or rules of thumb that may lead to a solution."
+        ],
+        "note": "Topic: problem solving — heuristics are general strategies or rules of thumb, unlike rigid response sets."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: mnemonics স্মৃতি সহায়ক, সাধারণ problem-solving strategy নয়।",
+          "ভুল: functional fixedness হলো বস্তুকে কেবল স্বাভাবিক উপায়ে ব্যবহারের অনমনীয়তা।",
+          "ভুল: response set হলো নির্দিষ্ট উপায়ে প্রতিক্রিয়া দেওয়ার প্রবণতা।",
+          "সঠিক: heuristics হলো সাধারণ strategy বা rule of thumb, যা সমাধানে পৌঁছাতে পারে।"
+        ],
+        "note": "বিষয়: problem solving — heuristics সাধারণ strategy বা rule of thumb, অনমনীয় response set নয়।"
+      }
+    }
+  },
+  {
+    "number": 26,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Alternative conceptions carried by students",
+      "options": [
+        "serve no purpose in process of learning.",
+        "are purely illogical and irrational.",
+        "represent students' 'naive' theories.",
+        "should be absolutely ignored by the teacher."
+      ]
+    },
+    "translation": {
+      "stem": "শিক্ষার্থীদের মনে থাকা বিকল্প ধারণাগুলি",
+      "options": [
+        "শিখন প্রক্রিয়ায় কোনো উদ্দেশ্য সাধন করে না।",
+        "সম্পূর্ণ অযৌক্তিক ও অমূলক।",
+        "শিক্ষার্থীদের 'অপরিপক্ব' (naive) তত্ত্বগুলিকে প্রতিনিধিত্ব করে।",
+        "শিক্ষক দ্বারা সম্পূর্ণভাবে উপেক্ষা করা উচিত।"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 12,
+      "id": "26"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: alternative conceptions serve as prior knowledge that teaching can build on.",
+          "Incorrect: they are not purely illogical; they often have coherent learner logic.",
+          "Correct: alternative conceptions represent students' naive theories about the world.",
+          "Incorrect: they should not be ignored; teachers should elicit and address them."
+        ],
+        "note": "Topic: alternative conceptions — learners' naive theories are resources for constructing accurate understanding."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: alternative conception হলো prior knowledge, যা শিক্ষণে কাজে লাগানো যায়।",
+          "ভুল: এগুলি সম্পূর্ণ অযৌক্তিক নয়; প্রায়ই শিক্ষার্থীর সুসংগত যুক্তি থাকে।",
+          "সঠিক: alternative conception শিক্ষার্থীর জগৎ সম্পর্কে naive theory-কে প্রতিনিধিত্ব করে।",
+          "ভুল: এগুলি উপেক্ষা করা উচিত নয়; শিক্ষক এগুলি প্রকাশ ও সমাধান করবেন।"
+        ],
+        "note": "বিষয়: alternative conception — শিক্ষার্থীর naive theory সঠিক বোঝাপড়া গড়ার সম্পদ।"
+      }
+    }
+  },
+  {
+    "number": 27,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Learning is",
+      "options": [
+        "significantly influenced by emotions.",
+        "not influenced by emotions.",
+        "rarely influenced by social context.",
+        "not influenced by social context."
+      ]
+    },
+    "translation": {
+      "stem": "শিখন ______।",
+      "options": [
+        "আবেগ দ্বারা উল্লেখযোগ্যভাবে প্রভাবিত হয়।",
+        "আবেগ দ্বারা প্রভাবিত হয় না।",
+        "সামাজিক প্রেক্ষাপট দ্বারা খুব কম প্রভাবিত হয়।",
+        "সামাজিক প্রেক্ষাপট দ্বারা প্রভাবিত হয় না।"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 13,
+      "id": "27"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Correct: emotions significantly influence attention, motivation and learning.",
+          "Incorrect: emotions do influence learning.",
+          "Incorrect: social context often influences learning.",
+          "Incorrect: social context does influence learning."
+        ],
+        "note": "Topic: emotional and social influences on learning — emotions and social context significantly shape learning."
+      },
+      "bn": {
+        "reasons": [
+          "সঠিক: আবেগ মনোযোগ, প্রেরণা ও শিখনকে উল্লেখযোগ্যভাবে প্রভাবিত করে।",
+          "ভুল: আবেগ শিখনকে প্রভাবিত করে।",
+          "ভুল: social context প্রায়ই শিখনকে প্রভাবিত করে।",
+          "ভুল: social context শিখনকে প্রভাবিত করে।"
+        ],
+        "note": "বিষয়: শিখনে emotional ও social প্রভাব — emotion ও social context learning-কে উল্লেখযোগ্যভাবে প্রভাবিত করে।"
+      }
+    }
+  },
+  {
+    "number": 28,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Assertion (A) : A teacher should motivate students to learn for understanding the concept.\nReason (R) : Learning is more effective and meaningful when it is mastery oriented.\nChoose the correct option :",
+      "options": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "(A) is true but (R) is false.",
+        "both (A) and (R) are false."
+      ]
+    },
+    "translation": {
+      "stem": "দাবি (A) : একজন শিক্ষক শিক্ষার্থীদের ধারণাটি বোঝার জন্য শিখতে অনুপ্রাণিত করবেন।\nকারণ (R) : শিখন আরও কার্যকর ও অর্থপূর্ণ হয় যখন তা দক্ষতা-কেন্দ্রিক (mastery oriented) হয়।\nসঠিক বিকল্পটি বেছে নিন :",
+      "options": [
+        "(A) এবং (R) উভয়ই সত্য এবং (R) হলো (A)-এর সঠিক ব্যাখ্যা।",
+        "(A) এবং (R) উভয়ই সত্য কিন্তু (R) (A)-এর সঠিক ব্যাখ্যা নয়।",
+        "(A) সত্য কিন্তু (R) মিথ্যা।",
+        "(A) এবং (R) উভয়ই মিথ্যা।"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 13,
+      "id": "28"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Correct: both (A) and (R) are true, and mastery-oriented learning explains why understanding should be the goal.",
+          "Incorrect: (R) does explain (A), so this option is wrong.",
+          "Incorrect: (R) is true, not false.",
+          "Incorrect: both (A) and (R) are true."
+        ],
+        "note": "Topic: mastery-oriented learning — learning for understanding is more effective and meaningful than mere reproduction."
+      },
+      "bn": {
+        "reasons": [
+          "সঠিক: (A) ও (R) উভয়ই সত্য, এবং mastery-oriented learning ব্যাখ্যা করে কেন understanding লক্ষ্য হওয়া উচিত।",
+          "ভুল: (R) (A)-কে ব্যাখ্যা করে, তাই এই বিকল্প ভুল।",
+          "ভুল: (R) সত্য, মিথ্যা নয়।",
+          "ভুল: (A) ও (R) উভয়ই সত্য।"
+        ],
+        "note": "বিষয়: mastery-oriented learning — understanding-এর জন্য শিখন mere reproduction-এর চেয়ে বেশি কার্যকর ও অর্থপূর্ণ।"
+      }
+    }
+  },
+  {
+    "number": 29,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Which of the following factor hinders learning among students ?",
+      "options": [
+        "Playful interaction with environment",
+        "Self-motivated practice",
+        "Urge to know and discover",
+        "Rigid and inflexible curriculum"
+      ]
+    },
+    "translation": {
+      "stem": "নিম্নলিখিত কোন কারণটি শিক্ষার্থীদের মধ্যে শিখনে বাধা সৃষ্টি করে ?",
+      "options": [
+        "পরিবেশের সঙ্গে ক্রীড়াময় মিথস্ক্রিয়া",
+        "স্ব-অনুপ্রাণিত অনুশীলন",
+        "জানার ও আবিষ্কারের ইচ্ছা",
+        "অনমনীয় ও অপরিবর্তনীয় পাঠ্যক্রম"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 14,
+      "id": "29"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: playful interaction with the environment facilitates learning.",
+          "Incorrect: self-motivated practice supports learning.",
+          "Incorrect: the urge to know and discover facilitates learning.",
+          "Correct: a rigid and inflexible curriculum hinders curiosity and meaningful learning."
+        ],
+        "note": "Topic: barriers to learning — a rigid, inflexible curriculum restricts curiosity and meaningful learning."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: পরিবেশের সঙ্গে ক্রীড়াময় মিথস্ক্রিয়া শিখনকে সহজ করে।",
+          "ভুল: self-motivated practice শিখনকে সমর্থন করে।",
+          "ভুল: জানার ও আবিষ্কারের ইচ্ছা শিখনকে সহজ করে।",
+          "সঠিক: rigid ও inflexible curriculum কৌতূহল ও অর্থপূর্ণ শিখনকে সীমিত করে।"
+        ],
+        "note": "বিষয়: শিখনের বাধা — rigid ও inflexible curriculum কৌতূহল ও meaningful learning-কে সীমিত করে।"
+      }
+    }
+  },
+  {
+    "number": 30,
+    "section": "cdp",
+    "language": "en",
+    "text": {
+      "stem": "Being cognizant of one's own cognitive processes is referred to as ______.",
+      "options": [
+        "Memorisation",
+        "Accommodation",
+        "Metacognition",
+        "Delayed imitation"
+      ]
+    },
+    "translation": {
+      "stem": "নিজের সংজ্ঞানাত্মক প্রক্রিয়া সম্পর্কে সচেতন হওয়াকে ______ বলা হয়।",
+      "options": [
+        "মুখস্থকরণ",
+        "সমন্বয়ন (accommodation)",
+        "মেটাকগনিশন (metacognition)",
+        "বিলম্বিত অনুকরণ"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 14,
+      "id": "30"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Incorrect: memorisation is retaining information, not awareness of cognitive processes.",
+          "Incorrect: accommodation is adjusting schemes to new information.",
+          "Correct: metacognition is knowledge and regulation of one's own cognitive processes.",
+          "Incorrect: delayed imitation is copying a model after a delay."
+        ],
+        "note": "Topic: metacognition — awareness and regulation of one's own thinking and cognitive processes."
+      },
+      "bn": {
+        "reasons": [
+          "ভুল: memorisation তথ্য ধরে রাখা, cognitive process সম্পর্কে সচেতনতা নয়।",
+          "ভুল: accommodation নতুন তথ্যের সঙ্গে scheme সমন্বয় করা।",
+          "সঠিক: metacognition হলো নিজের cognitive process সম্পর্কে জ্ঞান ও নিয়ন্ত্রণ।",
+          "ভুল: delayed imitation হলো বিলম্বের পরে মডেল অনুকরণ।"
+        ],
+        "note": "বিষয়: metacognition — নিজের চিন্তা ও cognitive process সম্পর্কে সচেতনতা ও নিয়ন্ত্রণ।"
+      }
+    }
+  },
+  {
+    "number": 31,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "Without repeating the digits 0, 3 and 5, how many different three digit numbers can be formed using these three digits ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "translation": {
+      "stem": "0, 3 এবং 5 অঙ্কগুলি পুনরাবৃত্তি না করে এই তিনটি অঙ্ক ব্যবহার করে কতগুলি ভিন্ন তিন অঙ্কের সংখ্যা তৈরি করা যায় ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 15,
+      "id": "31"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: more than one number is possible, so 1 is too small.",
+          "No: 2 counts only the hundreds-digit choice and ignores the arrangements of the other two digits.",
+          "No: the hundreds place cannot be 0, so the count is not 3.",
+          "Yes: hundreds = 3 or 5 (2 ways), tens = either remaining digit (2 ways), units = last digit (1 way), so 2 × 2 × 1 = 4 (305, 350, 503, 530)."
+        ],
+        "note": "Number formation: with 0 disallowed in the hundreds place, the count is 2 × 2 × 1 = 4."
+      },
+      "bn": {
+        "reasons": [
+          "না: একাধিক সংখ্যা সম্ভব, তাই ১ খুব কম।",
+          "না: ২ কেবল শতকের অঙ্কের পছন্দ গুনেছে, বাকি দুই অঙ্কের বিন্যাস বাদ দিয়েছে।",
+          "না: শতকের ঘরে ০ বসানো যায় না, তাই গণনা ৩ নয়।",
+          "হ্যাঁ: শতক = 3 বা 5 (২ উপায়), দশক = অবশিষ্ট দুই অঙ্কের একটি (২ উপায়), একক = শেষ অঙ্ক (১ উপায়); 2 × 2 × 1 = 4 (305, 350, 503, 530)।"
+        ],
+        "note": "অঙ্ক গঠন (Number formation) — শতকের ঘরে ০ নিষিদ্ধ, তাই 2 × 2 × 1 = 4।"
+      }
+    }
+  },
+  {
+    "number": 32,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "In the number 10467, which digit has the highest place value ?",
+      "options": [
+        "7",
+        "6",
+        "1",
+        "4"
+      ]
+    },
+    "translation": {
+      "stem": "10467 সংখ্যায় কোন অঙ্কের স্থানীয় মান সর্বাধিক ?",
+      "options": [
+        "7",
+        "6",
+        "1",
+        "4"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 15,
+      "id": "32"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: 7 is in the units place, with place value 7.",
+          "No: 6 is in the tens place, with place value 60.",
+          "Yes: 1 is in the ten-thousands place, with place value 10,000, the highest in 10467.",
+          "No: 4 is in the hundreds place, with place value 400."
+        ],
+        "note": "Place value: the leftmost digit has the greatest place value."
+      },
+      "bn": {
+        "reasons": [
+          "না: ৭ এককের ঘরে, স্থানীয় মান ৭।",
+          "না: ৬ দশকের ঘরে, স্থানীয় মান ৬০।",
+          "হ্যাঁ: ১ দশ-হাজারের ঘরে, স্থানীয় মান ১০,০০০ — সর্বাধিক।",
+          "না: ৪ শতকের ঘরে, স্থানীয় মান ৪০০।"
+        ],
+        "note": "স্থানীয় মান (Place value) — বাঁ দিকের অঙ্কের স্থানীয় মান সবচেয়ে বেশি।"
+      }
+    }
+  },
+  {
+    "number": 33,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "20 litres of milk was divided equally among all students of a school. If each student got 1/4 litre of milk, then number of students in the school was :",
+      "options": [
+        "180",
+        "82",
+        "80",
+        "100"
+      ]
+    },
+    "translation": {
+      "stem": "একটি স্কুলের সব শিক্ষার্থীর মধ্যে 20 লিটার দুধ সমানভাবে ভাগ করা হলো। যদি প্রত্যেক শিক্ষার্থী 1/4 লিটার দুধ পায়, তবে স্কুলে শিক্ষার্থীর সংখ্যা ছিল :",
+      "options": [
+        "180",
+        "82",
+        "80",
+        "100"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 16,
+      "id": "33"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: 180 students would need 180 × 1/4 = 45 litres.",
+          "No: 82 students would need 82 × 1/4 = 20.5 litres, more than 20 litres.",
+          "Yes: 20 ÷ 1/4 = 20 × 4 = 80 students.",
+          "No: 100 students would need 100 × 1/4 = 25 litres."
+        ],
+        "note": "Dividing by a unit fraction is the same as multiplying by its denominator: 20 × 4 = 80."
+      },
+      "bn": {
+        "reasons": [
+          "না: ১৮০ জনের ১৮০ × 1/4 = ৪৫ লিটার লাগত।",
+          "না: ৮২ জনের ৮২ × 1/4 = ২০.৫ লিটার লাগত, ২০ লিটারের বেশি।",
+          "হ্যাঁ: ২০ ÷ 1/4 = ২০ × ৪ = ৮০ জন।",
+          "না: ১০০ জনের ১০০ × 1/4 = ২৫ লিটার লাগত।"
+        ],
+        "note": "একক ভগ্নাংশ দিয়ে ভাগ (Division by a unit fraction) — 1/4 দিয়ে ভাগ = ৪ দিয়ে গুণ।"
+      }
+    }
+  },
+  {
+    "number": 34,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "How many twin primes are there between 1 and 50 ?",
+      "options": [
+        "5",
+        "6",
+        "3",
+        "4"
+      ]
+    },
+    "translation": {
+      "stem": "১ ও ৫০-এর মধ্যে কত জোড়া যমজ মৌলিক সংখ্যা আছে?",
+      "options": [
+        "5",
+        "6",
+        "3",
+        "4"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 16,
+      "id": "34"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: 5 misses one pair; there are six pairs below 50.",
+          "Yes: (3, 5), (5, 7), (11, 13), (17, 19), (29, 31), (41, 43) — 6 pairs.",
+          "No: 3 counts only a few of the pairs.",
+          "No: 4 is too small; there are six pairs."
+        ],
+        "note": "Twin primes differ by 2; do not overlook (5, 7) or the pairs in the 40s."
+      },
+      "bn": {
+        "reasons": [
+          "না: ৫ একটি জোড়া বাদ দেয়; 50-এর নিচে ছয়টি জোড়া আছে।",
+          "হ্যাঁ: (3, 5), (5, 7), (11, 13), (17, 19), (29, 31), (41, 43) — ৬টি জোড়া।",
+          "না: ৩ কেবল কয়েকটি জোড়া গণনা করে।",
+          "না: ৪ খুব কম; এখানে ছয়টি জোড়া আছে।"
+        ],
+        "note": "যুগ্ম মৌলিক সংখ্যা (Twin primes) — পার্থক্য ২; (5, 7) ও ৪০-এর ঘরের জোড়া ভুলে যাওয়া যাবে না।"
+      }
+    }
+  },
+  {
+    "number": 35,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "The product of a proper fraction and an improper fraction is :",
+      "options": [
+        "greater than both proper fraction and improper fraction",
+        "less than both proper fraction and improper fraction",
+        "greater than proper fraction and less than improper fraction",
+        "less than proper fraction and greater than improper fraction"
+      ]
+    },
+    "translation": {
+      "stem": "একটি প্রকৃত ভগ্নাংশ ও একটি অপ্রকৃত ভগ্নাংশের গুণফল :",
+      "options": [
+        "প্রকৃত ভগ্নাংশ ও অপ্রকৃত ভগ্নাংশ — উভয়ের চেয়ে বড়",
+        "প্রকৃত ভগ্নাংশ ও অপ্রকৃত ভগ্নাংশ — উভয়ের চেয়ে ছোট",
+        "প্রকৃত ভগ্নাংশের চেয়ে বড় এবং অপ্রকৃত ভগ্নাংশের চেয়ে ছোট",
+        "প্রকৃত ভগ্নাংশের চেয়ে ছোট এবং অপ্রকৃত ভগ্নাংশের চেয়ে বড়"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 17,
+      "id": "35"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: multiplying the improper fraction by a proper fraction (less than 1) makes it smaller, so the product cannot exceed both.",
+          "No: the product is larger than the proper fraction because it is multiplied by a number greater than 1.",
+          "Yes: for 0 < p < 1 and i > 1, p × i lies between p and i, e.g. 2/3 × 3/2 = 1.",
+          "No: this reverses the inequalities; the product is above the proper fraction and below the improper fraction."
+        ],
+        "note": "Multiplying by a proper fraction decreases a positive number; multiplying by an improper fraction increases it."
+      },
+      "bn": {
+        "reasons": [
+          "না: অপ্রকৃত ভগ্নাংশকে ১-এর কম দিয়ে গুণ করলে তা ছোট হয়, তাই গুণফল উভয়ের চেয়ে বড় নয়।",
+          "না: প্রকৃত ভগ্নাংশকে ১-এর বেশি দিয়ে গুণ করায় গুণফল তার চেয়ে বড়।",
+          "হ্যাঁ: 0 < p < 1 ও i > 1 হলে p × i, p ও i-এর মাঝে থাকে; যেমন 2/3 × 3/2 = 1।",
+          "না: এটি অসমতা উল্টে দেয়; গুণফল প্রকৃত ভগ্নাংশের উপরে ও অপ্রকৃত ভগ্নাংশের নিচে।"
+        ],
+        "note": "প্রকৃত ভগ্নাংশ (Proper fraction) ও অপ্রকৃত ভগ্নাংশ (Improper fraction) — গুণফল তাদের মাঝে থাকে।"
+      }
+    }
+  },
+  {
+    "number": 36,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "The sum of the greatest and smallest numbers of four digits is :",
+      "options": [
+        "8999",
+        "10999",
+        "11110",
+        "11111"
+      ]
+    },
+    "translation": {
+      "stem": "চার অঙ্কের বৃহত্তম ও ক্ষুদ্রতম সংখ্যাদ্বয়ের যোগফল :",
+      "options": [
+        "8999",
+        "10999",
+        "11110",
+        "11111"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 17,
+      "id": "36"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: 8999 is less than 9999 itself, so it cannot be the sum.",
+          "Yes: the greatest four-digit number is 9999 and the smallest is 1000; 9999 + 1000 = 10999.",
+          "No: 11110 is not 9999 + 1000.",
+          "No: 11111 is not 9999 + 1000; the sum is 10999."
+        ],
+        "note": "Four-digit extremes: 9999 and 1000, whose sum is 10999."
+      },
+      "bn": {
+        "reasons": [
+          "না: ৮৯৯৯ < ৯৯৯৯, তাই এটি যোগফল হতে পারে না।",
+          "হ্যাঁ: বৃহত্তম চার অঙ্কের সংখ্যা ৯৯৯৯ ও ক্ষুদ্রতম ১০০০; ৯৯৯৯ + ১০০০ = ১০৯৯৯।",
+          "না: ১১১১০ ≠ ৯৯৯৯ + ১০০০।",
+          "না: ১১১১১ ≠ ৯৯৯৯ + ১০০০; যোগফল ১০৯৯৯।"
+        ],
+        "note": "চার অঙ্কের প্রান্তীয় সংখ্যা (Four-digit extremes) — ৯৯৯৯ + ১০০০ = ১০৯৯৯।"
+      }
+    }
+  },
+  {
+    "number": 37,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "Number of lines that can be drawn through a point is :",
+      "options": [
+        "Two",
+        "Four",
+        "Ten",
+        "Infinitely many"
+      ]
+    },
+    "translation": {
+      "stem": "একটি বিন্দু দিয়ে কতগুলি রেখা আঁকা যায় ?",
+      "options": [
+        "দুই",
+        "চার",
+        "দশ",
+        "অসীম সংখ্যক"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 18,
+      "id": "37"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: more than two lines pass through one point; two points determine one line.",
+          "No: four is an arbitrary finite count.",
+          "No: ten is also arbitrary; lines can be drawn in every direction.",
+          "Yes: a point imposes no direction restriction, so infinitely many lines pass through it."
+        ],
+        "note": "A point admits infinitely many lines; two distinct points determine exactly one line."
+      },
+      "bn": {
+        "reasons": [
+          "না: এক বিন্দু দিয়ে দুইয়ের বেশি রেখা যায়; দুই বিন্দু একটি রেখা নির্ধারণ করে।",
+          "না: চার একটি ইচ্ছামতো সীমিত সংখ্যা।",
+          "না: দশও ইচ্ছামতো; প্রতিটি দিকে রেখা আঁকা যায়।",
+          "হ্যাঁ: বিন্দু কোনো দিক সীমাবদ্ধ করে না, তাই অসীম সংখ্যক রেখা যায়।"
+        ],
+        "note": "বিন্দু ও রেখা (Point and line) — এক বিন্দু দিয়ে অসীম রেখা, দুই বিন্দু দিয়ে একটি সরলরেখা।"
+      }
+    }
+  },
+  {
+    "number": 38,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "What is the shape of each face of a cube ?",
+      "options": [
+        "Rectangle",
+        "Triangle",
+        "Square",
+        "Pentagon"
+      ]
+    },
+    "translation": {
+      "stem": "একটি ঘনকের প্রতিটি তলের আকৃতি কী ?",
+      "options": [
+        "আয়ত",
+        "ত্রিভুজ",
+        "বর্গ",
+        "পঞ্চভুজ"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 18,
+      "id": "38"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: rectangular faces belong to a cuboid, not a cube.",
+          "No: a triangle has three sides, not four.",
+          "Yes: all six faces of a cube are congruent squares.",
+          "No: a pentagon has five sides."
+        ],
+        "note": "Cube: six congruent square faces, 12 equal edges and 8 vertices."
+      },
+      "bn": {
+        "reasons": [
+          "না: আয়তাকার তল আয়তঘনকের, ঘনকের নয়।",
+          "না: ত্রিভুজের তিন বাহু, চার নয়।",
+          "হ্যাঁ: ঘনকের ছয়টি তলই সর্বসম বর্গ।",
+          "না: পঞ্চভুজের পাঁচ বাহু।"
+        ],
+        "note": "ঘনক (Cube) — ছয়টি সর্বসম বর্গাকার তল, ১২টি সমান ধার, ৮টি শীর্ষবিন্দু।"
+      }
+    }
+  },
+  {
+    "number": 39,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "2⅔ of a right angle is equal to",
+      "options": [
+        "180°",
+        "200°",
+        "210°",
+        "240°"
+      ]
+    },
+    "translation": {
+      "stem": "এক সমকোণের 2⅔ অংশ সমান",
+      "options": [
+        "180°",
+        "200°",
+        "210°",
+        "240°"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 18,
+      "id": "39"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: 180° equals two right angles, not 2⅔ right angles.",
+          "No: 200° is not a multiple of 90°.",
+          "No: 210° equals 2⅓ × 90°.",
+          "Yes: 2⅔ = 8/3, so 8/3 × 90° = 240°."
+        ],
+        "note": "One right angle is 90°; convert the mixed number 2⅔ to 8/3 before multiplying."
+      },
+      "bn": {
+        "reasons": [
+          "না: ১৮০° = ২ সমকোণ, 2⅔ নয়।",
+          "না: ২০০° কোনো ৯০°-গুণিতক নয়।",
+          "না: ২১০° = 2⅓ × ৯০°।",
+          "হ্যাঁ: 2⅔ = 8/3, তাই 8/3 × 90° = 240°।"
+        ],
+        "note": "মিশ্র সংখ্যা ও সমকোণ (Mixed number and right angle) — 2⅔ = 8/3; 8/3 × 90° = 240°।"
+      }
+    }
+  },
+  {
+    "number": 40,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "A scooter travelled 67 km 8 hm 4 dam in one month and 48 km 8 dam 7 m in the second month. How much more distance did it travel in the first month than the second month ?",
+      "options": [
+        "19 km 7 hm 5 dam 3 m",
+        "20 km 8 hm 6 dam",
+        "20 km 9 hm 8 dam 4 m",
+        "15 km 9 hm 7 dam 5 m"
+      ]
+    },
+    "translation": {
+      "stem": "একটি স্কুটার প্রথম মাসে 67 কিমি 8 হেমি 4 ডেমি এবং দ্বিতীয় মাসে 48 কিমি 8 ডেমি 7 মি দূরত্ব অতিক্রম করে। দ্বিতীয় মাসের তুলনায় প্রথম মাসে এটি কত বেশি দূরত্ব অতিক্রম করেছিল ?",
+      "options": [
+        "19 কিমি 7 হেমি 5 ডেমি 3 মি",
+        "20 কিমি 8 হেমি 6 ডেমি",
+        "20 কিমি 9 হেমি 8 ডেমি 4 মি",
+        "15 কিমি 9 হেমি 7 ডেমি 5 মি"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 19,
+      "id": "40"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Yes: 67 km 8 hm 4 dam = 67,840 m and 48 km 8 dam 7 m = 48,087 m; difference = 19,753 m = 19 km 7 hm 5 dam 3 m.",
+          "No: 20 km 8 hm 6 dam results from misaligned units.",
+          "No: 20 km 9 hm 8 dam 4 m is too large.",
+          "No: 15 km 9 hm 7 dam 5 m is too small."
+        ],
+        "note": "Metric length: convert to metres before subtracting; 1 km = 10 hm = 100 dam = 1000 m."
+      },
+      "bn": {
+        "reasons": [
+          "হ্যাঁ: 67 কিমি 8 হেমি 4 ডেমি = 67,840 মি; 48 কিমি 8 ডেমি 7 মি = 48,087 মি; পার্থক্য 19,753 মি = 19 কিমি 7 হেমি 5 ডেমি 3 মি।",
+          "না: 20 কিমি 8 হেমি 6 ডেমি একক ভুলভাবে সাজালে পাওয়া যায়।",
+          "না: 20 কিমি 9 হেমি 8 ডেমি 4 মি অনেক বেশি।",
+          "না: 15 কিমি 9 হেমি 7 ডেমি 5 মি অনেক কম।"
+        ],
+        "note": "মেট্রিক দৈর্ঘ্য (Metric length) — বিয়োগের আগে মিটারে রূপান্তর; 1 কিমি = 10 হেমি = 100 ডেমি = 1000 মি।"
+      }
+    }
+  },
+  {
+    "number": 41,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "In a school, the students started studying at 10:10 a.m. and recess was at 12:55 p.m. What was the study time up to recess ?",
+      "options": [
+        "2 hours 35 minutes",
+        "2 hours 40 minutes",
+        "2 hours 45 minutes",
+        "3 hours 45 minutes"
+      ]
+    },
+    "translation": {
+      "stem": "একটি স্কুলে শিক্ষার্থীদের পড়াশোনা 10:10 a.m.-এ শুরু হয় এবং 12:55 p.m.-এ মধ্যহ্নবিরতি হয়। মধ্যহ্নবিরতি পর্যন্ত পড়ার সময় কত ছিল ?",
+      "options": [
+        "2 ঘণ্টা 35 মিনিট",
+        "2 ঘণ্টা 40 মিনিট",
+        "2 ঘণ্টা 45 মিনিট",
+        "3 ঘণ্টা 45 মিনিট"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 19,
+      "id": "41"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: 10:10 to 12:55 is 2 hours 45 minutes, not 2 hours 35 minutes.",
+          "No: 2 hours 40 minutes would end at 12:50.",
+          "Yes: 10:10 to 12:10 is 2 hours, and 12:10 to 12:55 is 45 minutes; total 2 hours 45 minutes.",
+          "No: 3 hours 45 minutes would end at 1:55 p.m."
+        ],
+        "note": "Elapsed time: count whole hours first, then the remaining minutes across the a.m./p.m. boundary."
+      },
+      "bn": {
+        "reasons": [
+          "না: 10:10 থেকে 12:55 = 2 ঘণ্টা 45 মিনিট, 2 ঘণ্টা 35 নয়।",
+          "না: 2 ঘণ্টা 40 মিনিট হলে 12:50-এ শেষ হতো।",
+          "হ্যাঁ: 10:10 থেকে 12:10 = 2 ঘণ্টা, 12:10 থেকে 12:55 = 45 মিনিট; মোট 2 ঘণ্টা 45 মিনিট।",
+          "না: 3 ঘণ্টা 45 মিনিট হলে 1:55 p.m.-এ শেষ হতো।"
+        ],
+        "note": "অতিবাহিত সময় (Elapsed time) — আগে পূর্ণ ঘণ্টা, পরে বাকি মিনিট; a.m./p.m. সীমা লক্ষ্য রাখুন।"
+      }
+    }
+  },
+  {
+    "number": 42,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "Four identical squares are joined together to form a rectangle whose area is 256 sq units. What is the perimeter of each square ?",
+      "options": [
+        "24 units",
+        "32 units",
+        "40 units",
+        "16 units"
+      ]
+    },
+    "translation": {
+      "stem": "চারটি অভিন্ন বর্গ জোড়া দিয়ে একটি আয়ত তৈরি করা হয় যার ক্ষেত্রফল 256 বর্গ একক। প্রতিটি বর্গের পরিসীমা কত ?",
+      "options": [
+        "24 একক",
+        "32 একক",
+        "40 একক",
+        "16 একক"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 20,
+      "id": "42"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: a perimeter of 24 gives side 6 and total area 4 × 36 = 144 sq units.",
+          "Yes: each square has area 256 ÷ 4 = 64 sq units, side 8 units, perimeter 4 × 8 = 32 units.",
+          "No: a perimeter of 40 gives side 10 and total area 400 sq units.",
+          "No: 16 units is twice the side, not the perimeter."
+        ],
+        "note": "Square: area = side² and perimeter = 4 × side; the rectangle's area is split equally among four squares."
+      },
+      "bn": {
+        "reasons": [
+          "না: পরিসীমা ২৪ হলে বাহু ৬, মোট ক্ষেত্রফল ৪ × ৩৬ = ১৪৪ বর্গ একক।",
+          "হ্যাঁ: প্রতি বর্গের ক্ষেত্রফল ২৫৬ ÷ ৪ = ৬৪; বাহু ৮, পরিসীমা ৪ × ৮ = ৩২ একক।",
+          "না: পরিসীমা ৪০ হলে বাহু ১০, মোট ক্ষেত্রফল ৪০০ বর্গ একক।",
+          "না: ১৬ হলো বাহুর দ্বিগুণ, পরিসীমা নয়।"
+        ],
+        "note": "বর্গের ক্ষেত্রফল ও পরিসীমা (Area and perimeter) — বাহু² = ৬৪, বাহু = ৮, পরিসীমা = ৩২।"
+      }
+    }
+  },
+  {
+    "number": 43,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "What will be the next statement in the following pattern ?\n1 + 3 = 4,\n3 + 6 = 9,\n6 + 10 = 16,\n__ + __ = __",
+      "options": [
+        "7 + 17 = 24",
+        "8 + 17 = 25",
+        "10 + 15 = 25",
+        "10 + 14 = 24"
+      ]
+    },
+    "translation": {
+      "stem": "নিম্নলিখিত ধারায় পরবর্তী বিবৃতি কী হবে ?\n1 + 3 = 4,\n3 + 6 = 9,\n6 + 10 = 16,\n__ + __ = __",
+      "options": [
+        "7 + 17 = 24",
+        "8 + 17 = 25",
+        "10 + 15 = 25",
+        "10 + 14 = 24"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 20,
+      "id": "43"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: the first addend should be 6 + 4 = 10, not 7.",
+          "No: the first addend should be 10, not 8.",
+          "Yes: first addends 1, 3, 6, 10 (+2, +3, +4); second addends 3, 6, 10, 15 (+3, +4, +5); 10 + 15 = 25.",
+          "No: the second addend should be 10 + 5 = 15, not 14."
+        ],
+        "note": "Number pattern: triangular sequences 1, 3, 6, 10 and 3, 6, 10, 15; the sums are 4, 9, 16, 25."
+      },
+      "bn": {
+        "reasons": [
+          "না: প্রথম পদ ৬ + ৪ = ১০ হওয়া উচিত, ৭ নয়।",
+          "না: প্রথম পদ ১০ হওয়া উচিত, ৮ নয়।",
+          "হ্যাঁ: প্রথম পদ 1, 3, 6, 10 (+2, +3, +4); দ্বিতীয় পদ 3, 6, 10, 15 (+3, +4, +5); 10 + 15 = 25।",
+          "না: দ্বিতীয় পদ ১০ + ৫ = ১৫ হওয়া উচিত, ১৪ নয়।"
+        ],
+        "note": "সংখ্যার ধারা (Number pattern) — 1, 3, 6, 10 ও 3, 6, 10, 15; যোগফল 4, 9, 16, 25।"
+      }
+    }
+  },
+  {
+    "number": 44,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "In the “tally marks” representation, which of the following correctly represents 9 observations ?",
+      "options": [
+        "Six vertical strokes crossed by a diagonal, then two vertical strokes",
+        "Four vertical strokes crossed by a diagonal, then four vertical strokes",
+        "Four vertical strokes crossed by a diagonal, then three crossed by a diagonal",
+        "Five vertical strokes, then three crossed by a diagonal"
+      ]
+    },
+    "translation": {
+      "stem": "“ট্যালি চিহ্ন” উপস্থাপনে নিম্নলিখিতগুলির মধ্যে কোনটি 9টি পর্যবেক্ষণকে সঠিকভাবে উপস্থাপন করে ?",
+      "options": [
+        "ছয়টি উল্লম্ব দাগের ওপর একটি তির্যক দাগ, তারপর দুটি উল্লম্ব দাগ",
+        "চারটি উল্লম্ব দাগের ওপর একটি তির্যক দাগ, তারপর চারটি উল্লম্ব দাগ",
+        "চারটি উল্লম্ব দাগের ওপর একটি তির্যক দাগ, তারপর তিনটি দাগের ওপর একটি তির্যক দাগ",
+        "পাঁচটি উল্লম্ব দাগ, তারপর তিনটি দাগের ওপর একটি তির্যক দাগ"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 21,
+      "id": "44"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "figure": {
+      "src": "/figures/2023-01-17/q044.png",
+      "alt": "The four tally-mark options from the original booklet, listed in order and described in the answer choices below."
+    },
+    "keyNote": "Each diagram has nine strokes. CBSE credits option 2 because it groups five as four vertical strokes crossed by a diagonal and leaves four uncrossed strokes.",
+    "explanation": {
+      "en": {
+        "reasons": [
+          "The crossed group has seven strokes (six vertical and one diagonal), not the standard group of five.",
+          "The diagonal crosses four vertical strokes to count five, followed by four separate strokes: 5 + 4 = 9.",
+          "The second group contains a diagonal over only three vertical strokes; a group of four should remain uncrossed.",
+          "The first five strokes are uncrossed and a diagonal is used for the next four; this reverses the convention."
+        ],
+        "note": "Tally marks group observations in fives; 9 = one full group of 5 plus 4 plain vertical strokes."
+      },
+      "bn": {
+        "reasons": [
+          "তির্যক দাগসহ প্রথম দলে সাতটি দাগ আছে; নিয়ম অনুযায়ী ওই দলে পাঁচটি থাকার কথা।",
+          "একটি তির্যক দাগ চারটি উল্লম্ব দাগকে ছেদ করে পাঁচ বোঝায়। এরপর চারটি আলাদা দাগ: ৫ + ৪ = ৯।",
+          "দ্বিতীয় দলে তিনটি উল্লম্ব দাগের ওপর তির্যক দাগ আছে। চারটি দাগ হলে তির্যক দাগ দেওয়া হয় না।",
+          "প্রথম পাঁচটি দাগের ওপর তির্যক দাগ নেই, পরের চারটিতে আছে; নিয়মটি উল্টো হয়ে গেছে।"
+        ],
+        "note": "ট্যালি চিহ্ন (Tally marks) — পাঁচে পাঁচে দল; ৯ = একটি পূর্ণ ৫ + ৪টি সাধারণ উল্লম্ব দাগ।"
+      }
+    }
+  },
+  {
+    "number": 45,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "The mean of the first ten even natural numbers is",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "20"
+      ]
+    },
+    "translation": {
+      "stem": "প্রথম দশটি জোড় স্বাভাবিক সংখ্যার গড়",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "20"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 21,
+      "id": "45"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: 10 is the median of 2, 4, ..., 20, not their mean.",
+          "Yes: the numbers are 2, 4, ..., 20; sum = 110 and 110 ÷ 10 = 11.",
+          "No: 12 would require a larger sum.",
+          "No: 20 is the largest term, not the mean."
+        ],
+        "note": "For the AP 2, 4, ..., 20, mean = (first + last)/2 = (2 + 20)/2 = 11."
+      },
+      "bn": {
+        "reasons": [
+          "না: ১০ হলো 2, 4, ..., 20-এর মধ্যক, গড় নয়।",
+          "হ্যাঁ: সংখ্যাগুলি 2, 4, ..., 20; যোগফল 110, গড় 110 ÷ 10 = 11।",
+          "না: ১২ হতে হলে যোগফল আরও বড় হতে হতো।",
+          "না: ২০ বৃহত্তম পদ, গড় নয়।"
+        ],
+        "note": "সমান্তর ধারার গড় (Mean of an AP) — (প্রথম + শেষ)/2 = (2 + 20)/2 = 11।"
+      }
+    }
+  },
+  {
+    "number": 46,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "Harman, a class-V student can describe the properties of a square but is not able to explain the relationship between squares, rectangles and parallelograms. Harman is at which level of thinking as per Van-Hiele Theory of Geometric thinking ?",
+      "options": [
+        "Visualisation",
+        "Abstraction",
+        "Deduction",
+        "Analysis"
+      ]
+    },
+    "translation": {
+      "stem": "পঞ্চম শ্রেণির শিক্ষার্থী হারমান একটি বর্গের বৈশিষ্ট্য বর্ণনা করতে পারে, কিন্তু বর্গ, আয়ত ও সামান্তরিকের মধ্যে সম্পর্ক ব্যাখ্যা করতে পারে না। ভ্যান-হিলে জ্যামিতিক চিন্তনের তত্ত্ব অনুসারে হারমান চিন্তনের কোন স্তরে আছে ?",
+      "options": [
+        "দৃশ্যায়ন",
+        "বিমূর্তন",
+        "অবরোহ",
+        "বিশ্লেষণ"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 22,
+      "id": "46"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: at the Visualisation level a child recognises shapes as wholes but cannot describe their properties.",
+          "No: Abstraction/ordering is the next level, where relationships between figures begin.",
+          "No: Deduction requires formal reasoning and proof.",
+          "Yes: describing properties but not relating figures characterises the Analysis level."
+        ],
+        "note": "Van Hiele: Visualisation → Analysis (properties) → Abstraction/ordering (relations) → Deduction (proof)."
+      },
+      "bn": {
+        "reasons": [
+          "না: দৃশ্যায়ন স্তরে শিশু আকৃতি সামগ্রিকভাবে চেনে, বৈশিষ্ট্য বর্ণনা করতে পারে না।",
+          "না: বিমূর্তন/ক্রমবিন্যাস পরবর্তী স্তর, যেখানে আকৃতির সম্পর্ক শুরু হয়।",
+          "না: অবরোহে আনুষ্ঠানিক যুক্তি ও প্রমাণ লাগে।",
+          "হ্যাঁ: বৈশিষ্ট্য বর্ণনা করা কিন্তু সম্পর্ক না বোঝা বিশ্লেষণ স্তরের বৈশিষ্ট্য।"
+        ],
+        "note": "ভ্যান-হিলে স্তর (Van Hiele levels) — দৃশ্যায়ন → বিশ্লেষণ (বৈশিষ্ট্য) → বিমূর্তন (সম্পর্ক) → অবরোহ (প্রমাণ)।"
+      }
+    }
+  },
+  {
+    "number": 47,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "Which of the following are mostly utilised to establish mathematical truths ?\nA. Experimentation\nB. Verification\nC. Logical reasoning\nD. Postulates\nOptions :",
+      "options": [
+        "A, B and C",
+        "Only B",
+        "A, C and D",
+        "C and D"
+      ]
+    },
+    "translation": {
+      "stem": "নিম্নলিখিতগুলির মধ্যে কী কী গাণিতিক সত্য প্রতিষ্ঠার জন্য অধিকতর ব্যবহার করা হয় ?\nA. পরীক্ষণ\nB. যাচাইকরণ\nC. যৌক্তিক যুক্তি\nD. স্বীকার্য\nবিকল্প :",
+      "options": [
+        "A, B এবং C",
+        "কেবল B",
+        "A, C এবং D",
+        "C এবং D"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 23,
+      "id": "47"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: experimentation and mere verification cannot establish a general mathematical truth.",
+          "No: verifying examples is useful but not sufficient for a universal statement.",
+          "No: experimentation is not a foundation of mathematical proof, though logical reasoning is.",
+          "Yes: mathematical truths are derived by logical reasoning from postulates/axioms."
+        ],
+        "note": "Nature of mathematics: postulates and deduction, not empirical experimentation or mere verification, establish truths."
+      },
+      "bn": {
+        "reasons": [
+          "না: পরীক্ষণ ও কেবল যাচাই সাধারণ গাণিতিক সত্য প্রতিষ্ঠা করতে পারে না।",
+          "না: উদাহরণ যাচাই উপকারী, কিন্তু সার্বিক বিবৃতির জন্য যথেষ্ট নয়।",
+          "না: পরীক্ষণ প্রমাণের ভিত্তি নয়, যদিও যৌক্তিক যুক্তি ভিত্তি।",
+          "হ্যাঁ: স্বীকার্য থেকে যৌক্তিক যুক্তি দিয়ে গাণিতিক সত্য প্রতিষ্ঠিত হয়।"
+        ],
+        "note": "গণিতের প্রকৃতি (Nature of mathematics) — স্বীকার্য (Postulates) ও যৌক্তিক যুক্তি (Logical reasoning), পরীক্ষণ বা যাচাই নয়।"
+      }
+    }
+  },
+  {
+    "number": 48,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "Which among the following is/are helpful in developing aesthetic values while learning mathematics ?\nA. Providing students with opportunities to solve more problems.\nB. Exploring the use of mathematics in various arts, architecture and rangolis.\nC. Providing opportunities to students to formulate their own questions and Investigate mathematical situations in their surroundings.\nChoose the correct options :",
+      "options": [
+        "A and B",
+        "A and C",
+        "B and C",
+        "only B"
+      ]
+    },
+    "translation": {
+      "stem": "গণিত শেখার সময় নিম্নলিখিতগুলির মধ্যে কোনটি/কোনগুলি নান্দনিক মূল্যবোধ বিকাশে সহায়ক ?\nA. শিক্ষার্থীদের আরও বেশি সমস্যা সমাধানের সুযোগ দেওয়া।\nB. বিভিন্ন শিল্প, স্থাপত্য ও রঙ্গোলিতে গণিতের ব্যবহার অন্বেষণ করা।\nC. শিক্ষার্থীদের নিজেদের প্রশ্ন তৈরি করতে এবং তাদের আশপাশের গাণিতিক পরিস্থিতি অনুসন্ধান করতে সুযোগ দেওয়া।\nসঠিক বিকল্প নির্বাচন করুন :",
+      "options": [
+        "A এবং B",
+        "A এবং C",
+        "B এবং C",
+        "কেবল B"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 23,
+      "id": "48"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: solving more routine problems builds fluency, not aesthetic appreciation.",
+          "No: A is not aesthetic, while B clearly is.",
+          "Yes: mathematics in arts/architecture/rangolis (B) and formulating/investigating one's own questions (C) nurture aesthetic values.",
+          "No: only B omits C, whose open investigation also supports aesthetic appreciation."
+        ],
+        "note": "Aesthetic values: appreciation of pattern and beauty through art, architecture, rangoli and open investigation."
+      },
+      "bn": {
+        "reasons": [
+          "না: বেশি নিয়মিত সমস্যা সমাধান দক্ষতা বাড়ায়, নান্দনিক উপলব্ধি নয়।",
+          "না: A নান্দনিক নয়, B স্পষ্টভাবে নান্দনিক।",
+          "হ্যাঁ: শিল্প/স্থাপত্য/রঙ্গোলিতে গণিত (B) এবং নিজের প্রশ্ন তৈরি ও অনুসন্ধান (C) নান্দনিক মূল্যবোধ গড়ে।",
+          "না: কেবল B বললে C বাদ পড়ে; মুক্ত অনুসন্ধানও নান্দনিক উপলব্ধি বাড়ায়।"
+        ],
+        "note": "নান্দনিক মূল্যবোধ (Aesthetic values) — শিল্প, স্থাপত্য, রঙ্গোলি ও মুক্ত অনুসন্ধানে সৌন্দর্য ও নিদর্শের উপলব্ধি।"
+      }
+    }
+  },
+  {
+    "number": 49,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "Individuals are assessed by comparing their performance or score against their own previous performance or score in",
+      "options": [
+        "Benchmark Assessment",
+        "Ipsative Assessment",
+        "Criterion-Referenced Assessment",
+        "Norm-Referenced Assessment"
+      ]
+    },
+    "translation": {
+      "stem": "ব্যক্তিদের তাদের নিজের পূর্ববর্তী প্রদর্শন বা স্কোরের সঙ্গে তাদের প্রদর্শন বা স্কোর তুলনা করে মূল্যায়ন করা হয়",
+      "options": [
+        "বেঞ্চমার্ক মূল্যায়ন",
+        "ইপসেটিভ মূল্যায়ন",
+        "মাপকাঠি-সাপেক্ষ মূল্যায়ন",
+        "নিয়ম-সাপেক্ষ মূল্যায়ন"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 24,
+      "id": "49"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: benchmark assessment compares against a set standard.",
+          "Yes: ipsative assessment compares current performance with the learner's own previous performance.",
+          "No: criterion-referenced assessment compares against fixed criteria.",
+          "No: norm-referenced assessment compares against a reference group."
+        ],
+        "note": "Ipsative = self-referential; criterion = fixed criteria; norm = peer norms; benchmark = standard."
+      },
+      "bn": {
+        "reasons": [
+          "না: বেঞ্চমার্ক মূল্যায়ন নির্ধারিত মানদণ্ডের সঙ্গে তুলনা করে।",
+          "হ্যাঁ: ইপসেটিভ মূল্যায়নে বর্তমান প্রদর্শন নিজের পূর্ববর্তী প্রদর্শনের সঙ্গে তুলনা করা হয়।",
+          "না: মাপকাঠি-সাপেক্ষ মূল্যায়ন নির্দিষ্ট মানদণ্ডের সঙ্গে তুলনা করে।",
+          "না: নিয়ম-সাপেক্ষ মূল্যায়ন একটি তুলনামূলক গোষ্ঠীর সঙ্গে তুলনা করে।"
+        ],
+        "note": "মূল্যায়নের ধরন (Assessment types) — ইপসেটিভ = নিজের পূর্ববর্তী স্কোর; মাপকাঠি = নির্দিষ্ট মানদণ্ড; নিয়ম = সহপাঠী গোষ্ঠী।"
+      }
+    }
+  },
+  {
+    "number": 50,
+    "section": "math",
+    "language": "en",
+    "text": {
+      "stem": "Which among the following is/are major aim/aims at introducing shapes in primary level mathematics ?\nA. To develop visualisation skill.\nB. To develop spatial reasoning skill.\nC. To memorize the names of the shapes.\nChoose the correct option :",
+      "options": [
+        "Only A",
+        "A and B",
+        "Only B",
+        "B and C"
+      ]
+    },
+    "translation": {
+      "stem": "প্রাথমিক স্তরের গণিতে আকৃতির পরিচয় দেওয়ার প্রধান উদ্দেশ্য নিম্নলিখিতগুলির মধ্যে কোনটি/কোনগুলি ?\nA. দৃশ্যায়ন দক্ষতা বিকাশ করা।\nB. স্থানিক যুক্তি দক্ষতা বিকাশ করা।\nC. আকৃতির নাম মুখস্থ করা।\nসঠিক বিকল্প নির্বাচন করুন :",
+      "options": [
+        "কেবল A",
+        "A এবং B",
+        "কেবল B",
+        "B এবং C"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 25,
+      "id": "50"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "No: visualisation is an aim, but not the only one.",
+          "Yes: shape work develops both visualisation and spatial reasoning; memorising names is not a major aim.",
+          "No: spatial reasoning alone omits visualisation.",
+          "No: memorising names is not a major aim, and B alone omits visualisation."
+        ],
+        "note": "Primary geometry: shapes develop visualisation and spatial reasoning, not rote memorisation of names."
+      },
+      "bn": {
+        "reasons": [
+          "না: দৃশ্যায়ন একটি উদ্দেশ্য, কিন্তু একমাত্র নয়।",
+          "হ্যাঁ: আকৃতির কাজ দৃশ্যায়ন ও স্থানিক যুক্তি — দুটোই বিকাশ করে; নাম মুখস্থ প্রধান উদ্দেশ্য নয়।",
+          "না: কেবল স্থানিক যুক্তি বললে দৃশ্যায়ন বাদ পড়ে।",
+          "না: নাম মুখস্থ প্রধান উদ্দেশ্য নয়, আর B বললে দৃশ্যায়ন বাদ পড়ে।"
+        ],
+        "note": "প্রাথমিক জ্যামিতি (Primary geometry) — দৃশ্যায়ন (Visualisation) ও স্থানিক যুক্তি (Spatial reasoning), মুখস্থ নয়।"
+      }
+    }
+  },
+  {
+    "number": 51,
+    "section": "math",
+    "language": "en",
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 25,
+      "id": "51"
+    },
+    "text": {
+      "stem": "Which of the following items are a necessary component(s) of a resource room for primary school mathematics teaching and learning ?\nA. Charts, books and multiplication tables\nB. Stationery items like pen, pencil, ruler, etc.\nC. Concrete teaching-learning material like ganitmala, tangrams, 3D-shapes, geoboards, blocks, tiles, etc.\nD. Catalogues, teacher journals, and other reading materials for teachers",
+      "options": [
+        "Only C",
+        "A and B",
+        "A and C",
+        "A, C and D"
+      ]
+    },
+    "translation": {
+      "stem": "প্রাথমিক বিদ্যালয়ে গণিত শেখানো ও শেখার জন্য উপকরণ কক্ষে নিচের কোন উপকরণগুলি থাকা প্রয়োজন?\nA. চার্ট, বই ও নামতা\nB. কলম, পেনসিল, স্কেল ইত্যাদি লেখাপড়ার সরঞ্জাম\nC. গণিতমালা, ট্যানগ্রাম, ত্রিমাত্রিক আকৃতি, জিয়োবোর্ড, ব্লক, টালি ইত্যাদি মূর্ত শিখন-শিক্ষণ উপকরণ\nD. ক্যাটালগ, শিক্ষকদের পত্রিকা ও শিক্ষকদের জন্য অন্যান্য পাঠসামগ্রী",
+      "options": [
+        "শুধু C",
+        "A ও B",
+        "A ও C",
+        "A, C ও D"
+      ]
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Manipulatives are essential, but this leaves out visual and teacher reference materials.",
+          "This excludes manipulatives used to build mathematical concepts.",
+          "It includes visual resources and manipulatives but leaves out teacher reference materials.",
+          "This includes resources learners can read and handle as well as materials teachers can consult."
+        ],
+        "note": "A mathematics resource room serves both learners and teachers with visual materials, manipulatives and references."
+      },
+      "bn": {
+        "reasons": [
+          "হাতে ধরে ব্যবহারযোগ্য উপকরণ প্রয়োজনীয়, কিন্তু এতে দেখার উপকরণ ও শিক্ষকদের পাঠসামগ্রী বাদ পড়ে।",
+          "গাণিতিক ধারণা গড়তে সাহায্য করে এমন মূর্ত উপকরণ এখানে নেই।",
+          "চিত্র ও মূর্ত উপকরণ থাকলেও শিক্ষকদের দেখার মতো তথ্যসূত্র বাদ পড়েছে।",
+          "পড়ার উপকরণ, হাতে ব্যবহারের উপকরণ এবং শিক্ষকদের তথ্যসূত্র—তিনটিই এতে রয়েছে।"
+        ],
+        "note": "গণিতের উপকরণ কক্ষ (mathematics resource room) শিক্ষার্থী ও শিক্ষক—উভয়ের জন্য চিত্র, হাতে ব্যবহারের উপকরণ (manipulatives) এবং পাঠসামগ্রী রাখে।"
+      }
+    }
+  },
+  {
+    "number": 52,
+    "section": "math",
+    "language": "en",
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 26,
+      "id": "52"
+    },
+    "text": {
+      "stem": "A class-V student can recognize and group different geometrical shapes according to their properties and attributes. Which of the following cognitive skills most appropriately helps the child to complete the above task ?",
+      "options": [
+        "Induction",
+        "Decomposition",
+        "Reversibility",
+        "Classification"
+      ]
+    },
+    "translation": {
+      "stem": "পঞ্চম শ্রেণির একজন শিক্ষার্থী বিভিন্ন জ্যামিতিক আকৃতিকে তাদের ধর্ম ও বৈশিষ্ট্য অনুযায়ী চিনতে ও দলে ভাগ করতে পারে। এই কাজটি করতে কোন জ্ঞানীয় দক্ষতা শিশুটিকে সবচেয়ে বেশি সাহায্য করে?",
+      "options": [
+        "আরোহী যুক্তি",
+        "অংশে বিভাজন",
+        "বিপরীতমুখিতা",
+        "শ্রেণিবিন্যাস"
+      ]
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Induction infers a general pattern from examples, rather than sorting examples by known properties.",
+          "Decomposition breaks something into parts.",
+          "Reversibility is mentally undoing an operation.",
+          "Classification groups objects by shared attributes."
+        ],
+        "note": "Classification can use criteria such as the number of sides, parallel sides or equal angles."
+      },
+      "bn": {
+        "reasons": [
+          "আরোহী যুক্তিতে উদাহরণ থেকে সাধারণ নিয়ম অনুমান করা হয়; এখানে জানা বৈশিষ্ট্য দিয়ে দলে ভাগ করা হচ্ছে।",
+          "অংশে বিভাজনে একটি জিনিসকে কয়েকটি অংশে ভাঙা হয়।",
+          "বিপরীতমুখিতা হলো মনে মনে কোনো প্রক্রিয়া উল্টো করে ভাবা।",
+          "শ্রেণিবিন্যাসে সাধারণ বৈশিষ্ট্য অনুযায়ী বস্তুগুলিকে একই দলে রাখা হয়।"
+        ],
+        "note": "শ্রেণিবিন্যাসে (classification) বাহুর সংখ্যা, সমান্তরাল বাহু বা সমান কোণের মতো মানদণ্ড ব্যবহার করা যায়।"
+      }
+    }
+  },
+  {
+    "number": 53,
+    "section": "math",
+    "language": "en",
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 27,
+      "id": "53"
+    },
+    "text": {
+      "stem": "Which among the following is the most appropriate activity for teaching the concept of money in daily life to primary class students ?\nA. Organising a role play\nB. Visiting a nearby market\nC. Teaching the rules of conversion for different types of money\nD. Using an algorithm\nChoose the correct option :",
+      "options": [
+        "A and B",
+        "Only C",
+        "C and D",
+        "B and D"
+      ]
+    },
+    "translation": {
+      "stem": "প্রাথমিক শ্রেণির শিক্ষার্থীদের দৈনন্দিন জীবনে টাকার ধারণা শেখাতে নিচের কোন কাজটি সবচেয়ে উপযুক্ত?\nA. ভূমিকাভিনয়ের আয়োজন\nB. কাছের বাজার ঘুরে দেখা\nC. বিভিন্ন ধরনের মুদ্রা রূপান্তরের নিয়ম শেখানো\nD. ধাপে ধাপে হিসাবের পদ্ধতি ব্যবহার\nসঠিক বিকল্পটি বেছে নিন:",
+      "options": [
+        "A ও B",
+        "শুধু C",
+        "C ও D",
+        "B ও D"
+      ]
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Role play and a market visit show how buyers and sellers use prices, payment and change.",
+          "Conversion rules alone do not show how money is used in daily transactions.",
+          "Rules and an algorithm both emphasise procedures over real use.",
+          "The market visit is useful, but an algorithm alone does not offer the practical simulation of role play."
+        ],
+        "note": "Role play and first-hand observation let children use money concepts before formalising procedures."
+      },
+      "bn": {
+        "reasons": [
+          "ভূমিকাভিনয় ও বাজার দেখা—দুটিতেই ক্রেতা–বিক্রেতারা দাম, টাকা দেওয়া ও ফেরত নেওয়া কীভাবে সামলান তা বোঝা যায়।",
+          "শুধু রূপান্তরের নিয়মে রোজকার কেনাবেচায় টাকা কীভাবে ব্যবহৃত হয় তা শেখা যায় না।",
+          "নিয়ম ও গণনাপদ্ধতি দুটিই বাস্তব ব্যবহারের চেয়ে প্রক্রিয়াকে বেশি গুরুত্ব দেয়।",
+          "বাজার দেখা উপযোগী, কিন্তু গণনাপদ্ধতি একা ভূমিকাভিনয়ের মতো কেনাবেচার অভিজ্ঞতা দেয় না।"
+        ],
+        "note": "ভূমিকাভিনয় (role play) ও সরাসরি পর্যবেক্ষণে শিশু আনুষ্ঠানিক গণনার আগে দামের হিসাব ও টাকা ফেরত নেওয়া শেখে।"
+      }
+    }
+  },
+  {
+    "number": 54,
+    "section": "math",
+    "language": "en",
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 27,
+      "id": "54"
+    },
+    "text": {
+      "stem": "Which of the following(s) is/are negation of the statement ‘All triangles are equilateral triangles’ ?\nA. It is false that all triangles are equilateral triangles.\nB. There exists a triangle which is not an equilateral triangle.\nC. All equilateral triangles are triangles.",
+      "options": [
+        "A and B",
+        "Only C",
+        "Only B",
+        "A and C"
+      ]
+    },
+    "translation": {
+      "stem": "‘সব ত্রিভুজই সমবাহু ত্রিভুজ’—এই উক্তিটির নাকরণ নিচের কোনটি বা কোনগুলি?\nA. সব ত্রিভুজ সমবাহু ত্রিভুজ—এ কথা মিথ্যা।\nB. অন্তত একটি ত্রিভুজ আছে যা সমবাহু ত্রিভুজ নয়।\nC. সব সমবাহু ত্রিভুজই ত্রিভুজ।",
+      "options": [
+        "A ও B",
+        "শুধু C",
+        "শুধু B",
+        "A ও C"
+      ]
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "A denies the universal claim; B expresses the same denial through a counterexample.",
+          "C states a different inclusion; it does not negate the original claim.",
+          "B is a negation, but A is one as well.",
+          "A is a negation, but C is not and B is missing."
+        ],
+        "note": "The negation of ‘every A has property P’ is ‘at least one A lacks P’."
+      },
+      "bn": {
+        "reasons": [
+          "A সরাসরি সর্বজনীন দাবিটি অস্বীকার করে; B একটি বিপরীত উদাহরণ থাকার কথা বলে একই অর্থ প্রকাশ করে।",
+          "C একটি আলাদা অন্তর্ভুক্তির সম্পর্ক জানায়; এটি মূল দাবির নাকরণ নয়।",
+          "B নাকরণ, তবে A-ও নাকরণ।",
+          "A নাকরণ হলেও C নয়, আর B বাদ পড়েছে।"
+        ],
+        "note": "‘প্রতিটি A-এর P ধর্ম আছে’ কথাটির নাকরণ (negation) হলো ‘অন্তত একটি A-এর P ধর্ম নেই’।"
+      }
+    }
+  },
+  {
+    "number": 55,
+    "section": "math",
+    "language": "en",
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 28,
+      "id": "55"
+    },
+    "text": {
+      "stem": "A child states that : “If line AB is shorter than line CD and line CD is shorter than line EF, then line AB will be shorter than line EF.”\nWhich property of measurement is being referred here ?",
+      "options": [
+        "Associative Property",
+        "Commutative Property",
+        "Transitive Property",
+        "Conservative Property"
+      ]
+    },
+    "translation": {
+      "stem": "একটি শিশু বলে: ‘AB রেখা CD রেখার চেয়ে ছোট এবং CD রেখা EF রেখার চেয়ে ছোট হলে AB রেখা EF রেখার চেয়ে ছোট হবে।’\nএখানে পরিমাপের কোন ধর্মটির কথা বলা হয়েছে?",
+      "options": [
+        "সহযোগ বিধি",
+        "বিনিময় বিধি",
+        "সংক্রমণ ধর্ম",
+        "সংরক্ষণ ধর্ম"
+      ]
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Associativity changes grouping in an operation such as addition.",
+          "Commutativity swaps the order of operands without changing the result.",
+          "If AB is shorter than CD and CD is shorter than EF, the length comparison carries from AB to EF.",
+          "Conservation means a quantity stays the same despite a change such as moving an object."
+        ],
+        "note": "Transitivity lets learners compare indirectly using a third length: a < b and b < c imply a < c."
+      },
+      "bn": {
+        "reasons": [
+          "সহযোগ বিধিতে যোগের মতো প্রক্রিয়ায় কোনগুলি একসঙ্গে ধরা হচ্ছে তা বদলায়।",
+          "বিনিময় বিধিতে ক্রম পাল্টালেও ফল বদলায় না।",
+          "AB, CD-এর চেয়ে ছোট এবং CD, EF-এর চেয়ে ছোট হলে এই তুলনার সূত্রে AB, EF-এর চেয়ে ছোট।",
+          "সংরক্ষণ বলতে বোঝায় স্থান বদলের মতো পরিবর্তন হলেও কোনো পরিমাণ একই থাকা।"
+        ],
+        "note": "সংক্রমণ ধর্মে (transitive property) তৃতীয় একটি দৈর্ঘ্য ব্যবহার করে পরোক্ষে তুলনা করা যায়: a < b ও b < c হলে a < c।"
+      }
+    }
+  },
+  {
+    "number": 56,
+    "section": "math",
+    "language": "en",
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 29,
+      "id": "56"
+    },
+    "text": {
+      "stem": "Which of the following is an example of play-way method of teaching counting and concept of number to children of grade I ?",
+      "options": [
+        "Teacher taking children to playground and making them recite numbers.",
+        "Allowing children to play freely as it may promote knowledge of numbers and counting skills.",
+        "Teacher using concrete materials like pebbles, tokens, beads and allowing children to play with these in a guided manner.",
+        "Teacher using number chart and showing it to all children seated across the class using a pointer."
+      ]
+    },
+    "translation": {
+      "stem": "প্রথম শ্রেণির শিশুদের গণনা ও সংখ্যার ধারণা শেখানোর খেলাভিত্তিক পদ্ধতির উদাহরণ নিচের কোনটি?",
+      "options": [
+        "শিক্ষক শিশুদের খেলার মাঠে নিয়ে গিয়ে সংখ্যা আবৃত্তি করান।",
+        "শিশুদের অবাধে খেলতে দেওয়া হয়, কারণ এতে সংখ্যা সম্পর্কে জ্ঞান ও গণনার দক্ষতা বাড়তে পারে।",
+        "শিক্ষক নুড়ি, টোকেন ও পুঁতির মতো মূর্ত বস্তু ব্যবহার করেন এবং শিশুদের নির্দেশনা দিয়ে সেগুলি নিয়ে খেলতে দেন।",
+        "শিক্ষক সংখ্যা-চার্ট ব্যবহার করেন এবং নির্দেশক দিয়ে শ্রেণিতে বসা সব শিশুকে তা দেখান।"
+      ]
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Recitation remains drill even if it takes place in a playground.",
+          "Free play may involve numbers, but the activity gives no prompt or support to practise counting.",
+          "Guided play with objects gives children a reason to count, group and compare quantities.",
+          "Showing a chart is demonstration; children do not engage in play."
+        ],
+        "note": "Guided play preserves exploration while giving children a mathematical goal such as counting each object once."
+      },
+      "bn": {
+        "reasons": [
+          "মাঠে হলেও সংখ্যা আবৃত্তি পুনরাবৃত্তির অনুশীলনই থাকে।",
+          "অবাধ খেলায় সংখ্যা আসতে পারে, তবে গোনা অনুশীলনের জন্য এখানে নির্দিষ্ট কোনো সূত্র বা সহায়তা নেই।",
+          "বস্তু নিয়ে নির্দেশিত খেলায় শিশু বাস্তবে গোনে, দল বানায় ও পরিমাণ তুলনা করে।",
+          "চার্ট দেখানো একটি প্রদর্শন; শিশুরা নিজেরা খেলায় অংশ নেয় না।"
+        ],
+        "note": "নির্দেশিত খেলা (guided play) অন্বেষণের সুযোগ রেখে প্রতিটি বস্তু একবার গোনার মতো লক্ষ্য দেয়।"
+      }
+    }
+  },
+  {
+    "number": 57,
+    "section": "math",
+    "language": "en",
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 29,
+      "id": "57"
+    },
+    "text": {
+      "stem": "Lesson planning belongs to which phase of teaching ?",
+      "options": [
+        "Pre-active",
+        "Interactive",
+        "Post-active",
+        "Interactive and Post-active"
+      ]
+    },
+    "translation": {
+      "stem": "পাঠ পরিকল্পনা শিক্ষাদানের কোন পর্যায়ের অন্তর্ভুক্ত?",
+      "options": [
+        "পাঠপূর্ব পর্যায়",
+        "মিথস্ক্রিয়ার পর্যায়",
+        "পাঠ-পরবর্তী পর্যায়",
+        "মিথস্ক্রিয়া ও পাঠ-পরবর্তী পর্যায়"
+      ]
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "The teacher prepares objectives, activities and materials before the lesson.",
+          "This is the delivery and interaction phase.",
+          "This phase evaluates and reflects on the lesson after delivery.",
+          "These are delivery and review; preparing the lesson belongs to the earlier phase."
+        ],
+        "note": "The pre-active phase plans, the interactive phase teaches, and the post-active phase reviews."
+      },
+      "bn": {
+        "reasons": [
+          "পাঠের আগে শিক্ষক উদ্দেশ্য, কার্যকলাপ ও উপকরণ ঠিক করেন।",
+          "এটি পাঠদান ও মিথস্ক্রিয়ার সময়।",
+          "এই সময়ে পাঠদানের পর কাজের মূল্যায়ন ও পর্যালোচনা হয়।",
+          "এই দুটি পাঠদান ও পর্যালোচনার ধাপ; প্রস্তুতি তার আগেই হয়।"
+        ],
+        "note": "পাঠপূর্ব ধাপে (pre-active) পরিকল্পনা, মিথস্ক্রিয়ার ধাপে (interactive) শিক্ষাদান এবং পাঠ-পরবর্তী ধাপে (post-active) পর্যালোচনা হয়।"
+      }
+    }
+  },
+  {
+    "number": 58,
+    "section": "math",
+    "language": "en",
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 30,
+      "id": "58"
+    },
+    "text": {
+      "stem": "A primary grade mathematics teacher distributes various circular cut-outs, rectangular strips to different groups of students in her class. She then asks them to use the material and solve the following question :\n“Sum of which fractions would make 1/2 ?”\nSuch questions :",
+      "options": [
+        "should be discouraged as it leads development of misconceptions related to fractions",
+        "are too difficult for children to solve at this level",
+        "should be encouraged as it leads to multiple answers",
+        "should be discouraged as multiple answers have no place in mathematics"
+      ]
+    },
+    "translation": {
+      "stem": "প্রাথমিক স্তরের একজন গণিতশিক্ষিকা তাঁর শ্রেণির বিভিন্ন দলে গোল কাগজের টুকরো ও আয়তাকার ফালি বিতরণ করেন। তারপর উপকরণগুলি ব্যবহার করে নিচের প্রশ্নের সমাধান করতে বলেন:\n‘কোন কোন ভগ্নাংশের যোগফল ১/২ হবে?’\nএই ধরনের প্রশ্ন:",
+      "options": [
+        "নিরুৎসাহিত করা উচিত, কারণ এগুলি ভগ্নাংশ নিয়ে ভুল ধারণা গড়ে তোলে",
+        "এই স্তরের শিশুদের পক্ষে সমাধান করা অতিরিক্ত কঠিন",
+        "উৎসাহিত করা উচিত, কারণ এগুলি থেকে একাধিক উত্তর পাওয়া যায়",
+        "নিরুৎসাহিত করা উচিত, কারণ গণিতে একাধিক উত্তরের জায়গা নেই"
+      ]
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "With the same-sized whole and clear representations, cut-outs help learners test rather than reinforce misconceptions.",
+          "Concrete materials make finding a few equivalent sums accessible.",
+          "Both 1/4 + 1/4 and 1/3 + 1/6 total 1/2; comparing answers develops flexible reasoning.",
+          "Mathematics includes open-ended questions with several valid answers."
+        ],
+        "note": "Open-ended fraction tasks develop number sense when learners compare different decompositions of the same amount."
+      },
+      "bn": {
+        "reasons": [
+          "একই মাপের পূর্ণ একক ও পরিষ্কার মডেল ব্যবহার করলে ভুল ধারণা যাচাই ও সংশোধন করা যায়।",
+          "মূর্ত উপকরণের সাহায্যে কয়েকটি সমান যোগফল খুঁজে পাওয়া এই স্তরেও সম্ভব।",
+          "১/৪ + ১/৪ এবং ১/৩ + ১/৬—দুটিই ১/২। উত্তর তুলনা করলে নমনীয় যুক্তি গড়ে ওঠে।",
+          "গণিতেও উন্মুক্ত প্রশ্ন থাকে, যার একাধিক বৈধ উত্তর হতে পারে।"
+        ],
+        "note": "উন্মুক্ত ভগ্নাংশের কাজ (open-ended fraction task) একই পরিমাণকে নানা ভগ্নাংশে ভেঙে তুলনা করার মাধ্যমে সংখ্যা-বোধ গড়ে তোলে।"
+      }
+    }
+  },
+  {
+    "number": 59,
+    "section": "math",
+    "language": "en",
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 30,
+      "id": "59"
+    },
+    "text": {
+      "stem": "The children in a mathematics class are given few wooden blocks for an activity. The children came up with the following statements :\n“My Math book weighs more than 2 blocks but less then 3 blocks.”\n“The weight of my pencil box is a bit less than 2 blocks.”\nThe purpose of the above activity is :",
+      "options": [
+        "to engage students in creative work while teacher is busy",
+        "to strengthen the concept of addition of weights",
+        "to introduce the concept of conversion of units to measure weight",
+        "to form the base to introduce the concept of measurement of weights"
+      ]
+    },
+    "translation": {
+      "stem": "গণিতের ক্লাসে একটি কাজের জন্য শিশুদের কয়েকটি কাঠের ব্লক দেওয়া হলো। শিশুরা বলল:\n‘আমার গণিত বইয়ের ওজন দুটি ব্লকের চেয়ে বেশি, কিন্তু তিনটি ব্লকের চেয়ে কম।’\n‘আমার পেনসিল বাক্সের ওজন দুটি ব্লকের চেয়ে একটু কম।’\nএই কাজের উদ্দেশ্য:",
+      "options": [
+        "শিক্ষক ব্যস্ত থাকলে শিক্ষার্থীদের সৃজনশীল কাজে ব্যস্ত রাখা",
+        "ওজন যোগ করার ধারণা মজবুত করা",
+        "ওজন মাপার একক রূপান্তরের ধারণা পরিচয় করানো",
+        "ওজন মাপার ধারণা শেখানোর ভিত্তি তৈরি করা"
+      ]
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "The task has a specific measurement aim rather than simply occupying the class.",
+          "Learners compare an object with groups of blocks, rather than finding the combined weight of several objects.",
+          "They use a single informal unit; no conversion is made.",
+          "Using equal blocks as a benchmark builds the idea of measuring by repeated units."
+        ],
+        "note": "Non-standard units build a basis for later standard measurement and for interpreting between-unit estimates."
+      },
+      "bn": {
+        "reasons": [
+          "কাজটির নির্দিষ্ট পরিমাপ-লক্ষ্য আছে; শুধু ক্লাসকে ব্যস্ত রাখা উদ্দেশ্য নয়।",
+          "শিশুরা ব্লকের দলের সঙ্গে একটি বস্তুর তুলনা করে; কয়েকটি বস্তুর মোট ওজন বের করছে না।",
+          "এখানে একটি অপ্রমিত একক ব্যবহার হচ্ছে; একক বদলানো হচ্ছে না।",
+          "সমান ওজনের ব্লককে মাপকাঠি ধরলে একই একক বারবার ব্যবহার করে মাপার ধারণা গড়ে ওঠে।"
+        ],
+        "note": "অপ্রমিত একক (non-standard units) ব্যবহার করে পরবর্তীতে প্রমিত মাপ শেখা এবং দুই মাপের মাঝের পরিমাণ অনুমান করার ভিত তৈরি হয়।"
+      }
+    }
+  },
+  {
+    "number": 60,
+    "section": "math",
+    "language": "en",
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 31,
+      "id": "60"
+    },
+    "text": {
+      "stem": "Which of the following assessment techniques are not part of Formative Assessment in mathematics ?",
+      "options": [
+        "Portfolios",
+        "Rubrics",
+        "Observation",
+        "Term-End Examination"
+      ]
+    },
+    "translation": {
+      "stem": "গণিতে নিচের কোন মূল্যায়ন কৌশলটি গঠনমূলক মূল্যায়নের অংশ নয়?",
+      "options": [
+        "পোর্টফোলিও",
+        "রুব্রিক",
+        "পর্যবেক্ষণ",
+        "পর্ব-শেষ পরীক্ষা"
+      ]
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "A portfolio can document progress and guide feedback over time.",
+          "A rubric makes the criteria clear and can guide improvement.",
+          "Observation during learning helps diagnose and address misconceptions.",
+          "An end-of-term examination conventionally sums up achievement, making it summative."
+        ],
+        "note": "Formative assessment guides ongoing learning; summative assessment reports achievement at the end of a period."
+      },
+      "bn": {
+        "reasons": [
+          "পোর্টফোলিওতে সময়ের সঙ্গে অগ্রগতির নমুনা থাকে এবং তার ভিত্তিতে প্রতিক্রিয়া দেওয়া যায়।",
+          "রুব্রিকে মানদণ্ড স্পষ্ট থাকে, যা উন্নতি করতে দিশা দেয়।",
+          "শেখার সময়ে পর্যবেক্ষণে ভুল ধারণা ধরা ও সংশোধন করা যায়।",
+          "পর্ব-শেষ পরীক্ষা সাধারণত পর্বের অর্জন মাপে, তাই এটি সমাপনী মূল্যায়ন।"
+        ],
+        "note": "গঠনমূলক মূল্যায়ন (formative assessment) চলমান শেখায় দিশা দেয়; সমাপনী মূল্যায়ন (summative assessment) পর্ব শেষে অর্জন জানায়।"
+      }
+    }
+  },
+  {
+    "number": 61,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "A person boarded a train on 6th September, 2022 at Ahmedabad for Thiruvananthapuram. The train departed at 11:30 hours from Ahmedabad and reached Thiruvananthapuram at 3:00 hours on 8th September, 2022. If the distance covered by the train is 2277 kilometres, the average speed of the train is",
+      "options": [
+        "60·5 km/h",
+        "57·9 km/h",
+        "59·5 km/h",
+        "59·0 km/h"
+      ]
+    },
+    "translation": {
+      "stem": "এক ব্যক্তি 6 সেপ্টেম্বর, 2022 তারিখে আমেদাবাদ থেকে তিরুবনন্তপুরমের উদ্দেশ্যে ট্রেনে ওঠেন। ট্রেনটি আমেদাবাদ থেকে 11:30 ঘণ্টায় ছেড়ে যায় এবং 8 সেপ্টেম্বর, 2022 তারিখে 3:00 ঘণ্টায় তিরুবনন্তপুরমে পৌঁছায়। যদি ট্রেনটি 2277 কিলোমিটার দূরত্ব অতিক্রম করে, তবে ট্রেনের গড় দ্রুতি হল",
+      "options": [
+        "60·5 কিমি/ঘণ্টা",
+        "57·9 কিমি/ঘণ্টা",
+        "59·5 কিমি/ঘণ্টা",
+        "59·0 কিমি/ঘণ্টা"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 32,
+      "id": "61"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "keyNote": "The stated distance and elapsed time give 2277 km ÷ 39.5 h ≈ 57.6 km/h. CBSE credits option 2 (57.9 km/h), the closest listed value.",
+    "explanation": {
+      "en": {
+        "reasons": [
+          "60·5 km/h is too high: it would require about 37.6 hours or 2389.8 km at the stated time.",
+          "57·9 km/h is the keyed value and the closest to 2277 ÷ 39.5 ≈ 57.6 km/h.",
+          "59·5 km/h would give about 2350.3 km in 39.5 hours, so it does not fit the stated distance.",
+          "59·0 km/h would give about 2330.5 km in 39.5 hours, so it is also too high."
+        ],
+        "note": "Topic: average speed, time and distance."
+      },
+      "bn": {
+        "reasons": [
+          "60·5 কিমি/ঘণ্টা বেশি; 39.5 ঘণ্টায় এটি প্রায় 2389.8 কিমি দূরত্ব বোঝায়, যা প্রদত্ত 2277 কিমি নয়।",
+          "57·9 কিমি/ঘণ্টা মূল চাবি (key); 2277 ÷ 39.5 ≈ 57.6 কিমি/ঘণ্টার সবচেয়ে কাছাকাছি মান।",
+          "59·5 কিমি/ঘণ্টা হলে 39.5 ঘণ্টায় প্রায় 2350.3 কিমি হয়, যা প্রদত্ত দূরত্বের সঙ্গে মেলে না।",
+          "59·0 কিমি/ঘণ্টা হলে 39.5 ঘণ্টায় প্রায় 2330.5 কিমি হয়, যা বেশি।"
+        ],
+        "note": "বিষয়: গড় দ্রুতি (average speed), সময় (time) ও দূরত্ব (distance)।"
+      }
+    }
+  },
+  {
+    "number": 62,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "The teaching material for visually challenged students is in braille script. The braille script is based on ______ points/dots.",
+      "options": [
+        "Four",
+        "Six",
+        "Eight",
+        "Two"
+      ]
+    },
+    "translation": {
+      "stem": "দৃষ্টিপ্রতিবন্ধী শিক্ষার্থীদের জন্য শিক্ষণসামগ্রী ব্রেইল লিপিতে থাকে। ব্রেইল লিপি ______ বিন্দু/ডটের উপর ভিত্তি করে।",
+      "options": [
+        "চার",
+        "ছয়",
+        "আট",
+        "দুই"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 32,
+      "id": "62"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "A braille cell has six raised dots, not four.",
+          "The standard braille cell is a 2 × 3 arrangement of six dots; this is the keyed answer.",
+          "Eight-dot braille is a specialised later variant, not the basic script referred to here.",
+          "Two dots are far too few to form the braille cell."
+        ],
+        "note": "Topic: braille and assistive materials."
+      },
+      "bn": {
+        "reasons": [
+          "ব্রেইল কোষে ছয়টি উঁচু বিন্দু থাকে, চারটি নয়।",
+          "প্রমিত ব্রেইল কোষ 2 × 3 সজ্জায় ছয়টি বিন্দু নিয়ে গঠিত; এটি মূল চাবি (key)।",
+          "আট-বিন্দুর ব্রেইল একটি বিশেষ পরবর্তী রূপ, এখানে উল্লিখিত মৌলিক লিপি নয়।",
+          "দুটি বিন্দু ব্রেইল কোষ গঠনের জন্য যথেষ্ট নয়।"
+        ],
+        "note": "বিষয়: ব্রেইল (braille) লিপি ও দৃষ্টিপ্রতিবন্ধী শিক্ষার্থীদের সহায়ক সামগ্রী (assistive material)।"
+      }
+    }
+  },
+  {
+    "number": 63,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Baoli refers to",
+      "options": [
+        "Well",
+        "Stepwell",
+        "Pond",
+        "Stream"
+      ]
+    },
+    "translation": {
+      "stem": "বাওলি বলতে বোঝায়",
+      "options": [
+        "কূপ",
+        "সিঁড়িযুক্ত কূপ",
+        "পুকুর",
+        "ঝরনা"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 33,
+      "id": "63"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "A well is a simple water source; it does not carry the stepped architectural form of a baoli.",
+          "A baoli is a stepwell, with steps leading down to the water; keyed.",
+          "A pond is a standing water body, not a baoli.",
+          "A stream is flowing water, not a baoli."
+        ],
+        "note": "Topic: traditional water architecture."
+      },
+      "bn": {
+        "reasons": [
+          "কূপ সাধারণ জলাশয়; বাওলির সিঁড়িযুক্ত স্থাপত্যরূপ এতে নেই।",
+          "বাওলি হল সিঁড়িযুক্ত কূপ (stepwell), যেখানে সিঁড়ি জলের কাছে নামে; মূল চাবি (key)।",
+          "পুকুর স্থির জলাশয়, বাওলি নয়।",
+          "ঝরনা প্রবাহিত জল, বাওলি নয়।"
+        ],
+        "note": "বিষয়: ঐতিহ্যবাহী জলস্থাপত্য (traditional water architecture) — বাওলি/সিঁড়িযুক্ত কূপ (stepwell)।"
+      }
+    }
+  },
+  {
+    "number": 64,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "The process of cooling due to evaporation is slow when the area of water surface in contact with the atmosphere",
+      "options": [
+        "increases and the humidity (water vapour) in air is high.",
+        "increases and the humidity (water vapour) in air is low.",
+        "decreases and the humidity (water vapour) in air is low.",
+        "decreases and the humidity (water vapour) in air is high."
+      ]
+    },
+    "translation": {
+      "stem": "জলীয় বাষ্পীভবনের কারণে শীতলীকরণের প্রক্রিয়া ধীর হয় যখন বায়ুমণ্ডলের সংস্পর্শে থাকা জলের পৃষ্ঠের ক্ষেত্রফল",
+      "options": [
+        "বাড়ে এবং বাতাসে আর্দ্রতা (জলীয় বাষ্প) বেশি থাকে।",
+        "বাড়ে এবং বাতাসে আর্দ্রতা (জলীয় বাষ্প) কম থাকে।",
+        "কমে এবং বাতাসে আর্দ্রতা (জলীয় বাষ্প) কম থাকে।",
+        "কমে এবং বাতাসে আর্দ্রতা (জলীয় বাষ্প) বেশি থাকে।"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 33,
+      "id": "64"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Increasing the surface area speeds evaporation, so this combination does not explain slow cooling even though high humidity opposes it.",
+          "Both factors — larger area and dry air — favour rapid evaporation.",
+          "A smaller area slows evaporation, but low humidity still allows a steep vapour-pressure gradient, so this is not the best description of slow cooling.",
+          "A smaller exposed area and high humidity both reduce the evaporation rate, so cooling is slow; keyed."
+        ],
+        "note": "Topic: evaporation, surface area and humidity."
+      },
+      "bn": {
+        "reasons": [
+          "পৃষ্ঠক্ষেত্রফল বাড়লে বাষ্পীভবন দ্রুত হয়; উচ্চ আর্দ্রতা বাধা দিলেও এই মিলিত অবস্থা ধীর শীতলীকরণ ব্যাখ্যা করে না।",
+          "বড় ক্ষেত্রফল ও শুষ্ক বাতাস—দুইই দ্রুত বাষ্পীভবনের পক্ষে।",
+          "ছোট ক্ষেত্রফল বাষ্পীভবন কমায়, কিন্তু কম আর্দ্রতায় বাষ্পচাপের পার্থক্য বেশি থাকে; তাই এটি সবচেয়ে ভালো ব্যাখ্যা নয়।",
+          "ছোট উন্মুক্ত ক্ষেত্রফল ও উচ্চ আর্দ্রতা—দুইই বাষ্পীভবনের হার কমায়, তাই শীতলীকরণ ধীর; মূল চাবি (key)।"
+        ],
+        "note": "বিষয়: বাষ্পীভবন (evaporation), পৃষ্ঠক্ষেত্রফল (surface area) ও আর্দ্রতা (humidity)।"
+      }
+    }
+  },
+  {
+    "number": 65,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "A teacher is displaying different vegetables with their edible parts. For garlic, she displays its",
+      "options": [
+        "Bulb",
+        "Root",
+        "Seed",
+        "Rhizome"
+      ]
+    },
+    "translation": {
+      "stem": "একজন শিক্ষক বিভিন্ন সবজি তাদের ভক্ষণযোগ্য অংশসহ প্রদর্শন করছেন। রসুনের ক্ষেত্রে তিনি প্রদর্শন করেন এর",
+      "options": [
+        "কন্দ",
+        "মূল",
+        "বীজ",
+        "রাইজোম"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 33,
+      "id": "65"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Garlic is a bulb: the edible part is made of thickened leaf bases; keyed.",
+          "The roots are not the edible storage part; garlic's roots are fibrous and discarded.",
+          "Garlic is not grown for its seeds as food.",
+          "A rhizome is an underground stem such as ginger or turmeric, not garlic."
+        ],
+        "note": "Topic: edible plant parts."
+      },
+      "bn": {
+        "reasons": [
+          "রসুন একটি কন্দ (bulb); ভক্ষণযোগ্য অংশ পুরু পাতার ভিত্তি দিয়ে গঠিত; মূল চাবি (key)।",
+          "মূল ভক্ষণযোগ্য সঞ্চয় অঙ্গ নয়; রসুনের মূল তন্তুময় ও বর্জিত হয়।",
+          "রসুন খাদ্যের জন্য বীজ হিসেবে চাষ করা হয় না।",
+          "রাইজোম হল আদা বা হলুদের মতো ভূগর্ভস্থ কাণ্ড, রসুন নয়।"
+        ],
+        "note": "বিষয়: ভক্ষণযোগ্য উদ্ভিদাংশ (edible plant parts) — কন্দ/বাল্ব (bulb)।"
+      }
+    }
+  },
+  {
+    "number": 66,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Millennium Development Goals with the aim of international development were replaced by which of the following in the United Nations General Assembly in the year 2015 ?",
+      "options": [
+        "Environment development Goals",
+        "Gender equality Goals",
+        "Sustainable development Goals",
+        "Social development Goals"
+      ]
+    },
+    "translation": {
+      "stem": "আন্তর্জাতিক উন্নয়নের লক্ষ্যে গৃহীত সহস্রাব্দ উন্নয়ন লক্ষ্যগুলি 2015 সালে জাতিসংঘের সাধারণ পরিষদে নিম্নলিখিত কোনটির দ্বারা প্রতিস্থাপিত হয়?",
+      "options": [
+        "পরিবেশ উন্নয়ন লক্ষ্য",
+        "লিঙ্গ সমতা লক্ষ্য",
+        "টেকসই উন্নয়ন লক্ষ্য",
+        "সামাজিক উন্নয়ন লক্ষ্য"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 34,
+      "id": "66"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Environment development Goals is not the successor framework adopted in 2015.",
+          "Gender equality is one goal within the successor framework, not its name.",
+          "The Sustainable Development Goals replaced the MDGs at the 2015 UN General Assembly; keyed.",
+          "Social development Goals is not the official successor framework."
+        ],
+        "note": "Topic: MDGs to SDGs (2015)."
+      },
+      "bn": {
+        "reasons": [
+          "পরিবেশ উন্নয়ন লক্ষ্য 2015 সালে গৃহীত উত্তরসূরি কাঠামো নয়।",
+          "লিঙ্গ সমতা উত্তরসূরি কাঠামোর একটি লক্ষ্য, তার নাম নয়।",
+          "2015 সালের জাতিসংঘ সাধারণ পরিষদে টেকসই উন্নয়ন লক্ষ্য সহস্রাব্দ উন্নয়ন লক্ষ্যকে প্রতিস্থাপন করে; মূল চাবি (key)।",
+          "সামাজিক উন্নয়ন লক্ষ্য কোনও সরকারি উত্তরসূরি কাঠামো নয়।"
+        ],
+        "note": "বিষয়: সহস্রাব্দ উন্নয়ন লক্ষ্য (MDG) থেকে টেকসই উন্নয়ন লক্ষ্য (SDG), 2015।"
+      }
+    }
+  },
+  {
+    "number": 67,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "The term ‘oil’ is used for which of the following ?",
+      "options": [
+        "Petrol and crude oil",
+        "Diesel and petrol",
+        "Crude oil and diesel",
+        "Petrol, diesel and crude oil"
+      ]
+    },
+    "translation": {
+      "stem": "‘তেল’ শব্দটি নিম্নলিখিত কোনটির ক্ষেত্রে ব্যবহৃত হয়?",
+      "options": [
+        "পেট্রোল ও অপরিশোধিত তেল",
+        "ডিজেল ও পেট্রোল",
+        "অপরিশোধিত তেল ও ডিজেল",
+        "পেট্রোল, ডিজেল ও অপরিশোধিত তেল"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 34,
+      "id": "67"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Petrol and crude oil alone leave out diesel, which is also commonly called oil.",
+          "Diesel and petrol alone leave out crude oil.",
+          "Crude oil and diesel alone leave out petrol.",
+          "In common usage ‘oil’ covers petrol, diesel and crude oil; keyed."
+        ],
+        "note": "Topic: everyday meaning of ‘oil’."
+      },
+      "bn": {
+        "reasons": [
+          "শুধু পেট্রোল ও অপরিশোধিত তেল বললে ডিজেল বাদ পড়ে, যা-ও তেল হিসেবে ব্যবহৃত হয়।",
+          "শুধু ডিজেল ও পেট্রোল বললে অপরিশোধিত তেল বাদ পড়ে।",
+          "শুধু অপরিশোধিত তেল ও ডিজেল বললে পেট্রোল বাদ পড়ে।",
+          "দৈনন্দিন ব্যবহারে ‘তেল’ বলতে পেট্রোল, ডিজেল ও অপরিশোধিত তেল—তিনটিই বোঝায়; মূল চাবি (key)।"
+        ],
+        "note": "বিষয়: ‘তেল’ (oil) শব্দের দৈনন্দিন ব্যবহার — পেট্রোল (petrol), ডিজেল (diesel) ও অপরিশোধিত তেল (crude oil)।"
+      }
+    }
+  },
+  {
+    "number": 68,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Select from the following a <u>pair</u> of Union Territories of India :",
+      "options": [
+        "Nagaland and Arunachal Pradesh",
+        "Lakshadweep and Chandigarh",
+        "Delhi and Uttarakhand",
+        "Ladakh and Mizoram"
+      ]
+    },
+    "translation": {
+      "stem": "নিম্নলিখিত থেকে ভারতের কেন্দ্রশাসিত অঞ্চলগুলির একটি <u>জোড়া</u> নির্বাচন করুন :",
+      "options": [
+        "নাগাল্যান্ড ও অরুণাচল প্রদেশ",
+        "লাক্ষাদ্বীপ ও চণ্ডীগড়",
+        "দিল্লি ও উত্তরাখণ্ড",
+        "লাদাখ ও মিজোরাম"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 35,
+      "id": "68"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Nagaland and Arunachal Pradesh are both States, not Union Territories.",
+          "Lakshadweep and Chandigarh are both Union Territories; keyed.",
+          "Delhi is a Union Territory, but Uttarakhand is a State, so the pair is mixed.",
+          "Ladakh is a Union Territory, but Mizoram is a State, so the pair is mixed."
+        ],
+        "note": "Topic: Union Territories of India."
+      },
+      "bn": {
+        "reasons": [
+          "নাগাল্যান্ড ও অরুণাচল প্রদেশ—দুইই রাজ্য, কেন্দ্রশাসিত অঞ্চল নয়।",
+          "লাক্ষাদ্বীপ ও চণ্ডীগড়—দুইই কেন্দ্রশাসিত অঞ্চল; মূল চাবি (key)।",
+          "দিল্লি কেন্দ্রশাসিত অঞ্চল, কিন্তু উত্তরাখণ্ড রাজ্য; তাই জোড়াটি মিশ্র।",
+          "লাদাখ কেন্দ্রশাসিত অঞ্চল, কিন্তু মিজোরাম রাজ্য; তাই জোড়াটি মিশ্র।"
+        ],
+        "note": "বিষয়: ভারতের কেন্দ্রশাসিত অঞ্চল (Union Territories)।"
+      }
+    }
+  },
+  {
+    "number": 69,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Which of the following statements is/are true regarding ‘Watershed Management’ ?\nA. Conservation of groundwater and surface water\nB. Can be handled at an individual level\nC. Allocation of funds is needed to plan\nD. Framing of watershed policy for conserving water",
+      "options": [
+        "A and B",
+        "A, C and D",
+        "A, B and C",
+        "Only A"
+      ]
+    },
+    "translation": {
+      "stem": "‘জলবিভাজিকা ব্যবস্থাপনা’-এর ক্ষেত্রে নিম্নলিখিত বিবৃতিগুলির মধ্যে কোনটি/কোনগুলি সত্য?\nA. ভূগর্ভস্থ ও ভূপৃষ্ঠের জল সংরক্ষণ\nB. ব্যক্তিগত স্তরে পরিচালনা করা যায়\nC. পরিকল্পনার জন্য অর্থ/তহবিলের বরাদ্দ প্রয়োজন\nD. জল সংরক্ষণের জন্য জলবিভাজিকা নীতি প্রণয়ন",
+      "options": [
+        "A এবং B",
+        "A, C এবং D",
+        "A, B এবং C",
+        "শুধু A"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 35,
+      "id": "69"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "B is not accepted: watershed management generally requires community and institutional coordination, not only individual effort.",
+          "A, C and D are accepted: conserving groundwater and surface water, allocating funds for planning, and framing watershed policy are all part of watershed management; keyed.",
+          "This includes B, which is not accepted, and omits D.",
+          "This omits C and D, both of which are valid."
+        ],
+        "note": "Topic: watershed management and water conservation."
+      },
+      "bn": {
+        "reasons": [
+          "B গ্রহণযোগ্য নয়: জলবিভাজিকা ব্যবস্থাপনায় সাধারণত সম্প্রদায় ও প্রতিষ্ঠানের সমন্বয় প্রয়োজন, শুধু ব্যক্তিগত প্রচেষ্টা নয়।",
+          "A, C ও D গ্রহণযোগ্য: ভূগর্ভস্থ ও ভূপৃষ্ঠের জল সংরক্ষণ, পরিকল্পনার জন্য তহবিল বরাদ্দ এবং জলবিভাজিকা নীতি প্রণয়ন—সবই ব্যবস্থাপনার অংশ; মূল চাবি (key)।",
+          "এতে B আছে, যা গ্রহণযোগ্য নয়, এবং D বাদ পড়েছে।",
+          "এতে C ও D—দুইই বাদ পড়েছে, অথচ দুটিই বৈধ।"
+        ],
+        "note": "বিষয়: জলবিভাজিকা ব্যবস্থাপনা (watershed management) ও জল সংরক্ষণ (water conservation)।"
+      }
+    }
+  },
+  {
+    "number": 70,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Which of the following is the National Tree of India ?",
+      "options": [
+        "Peepul Tree",
+        "Neem Tree",
+        "Banyan Tree",
+        "Kadamba Tree"
+      ]
+    },
+    "translation": {
+      "stem": "নিম্নলিখিত কোনটি ভারতের জাতীয় বৃক্ষ?",
+      "options": [
+        "পিপল গাছ",
+        "নিম গাছ",
+        "বট গাছ",
+        "কদম গাছ"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 36,
+      "id": "70"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "The peepul (sacred fig) is revered but is not the national tree.",
+          "Neem is valued medicinally but is not the national tree.",
+          "The banyan (Ficus benghalensis) is the national tree of India; keyed.",
+          "Kadamba is a common tree but not the national tree."
+        ],
+        "note": "Topic: national symbols of India."
+      },
+      "bn": {
+        "reasons": [
+          "পিপল (পবিত্র ডুমুর) পূজনীয়, কিন্তু জাতীয় বৃক্ষ নয়।",
+          "নিম ঔষধিগুণে মূল্যবান, কিন্তু জাতীয় বৃক্ষ নয়।",
+          "বটগাছ (Ficus benghalensis) ভারতের জাতীয় বৃক্ষ; মূল চাবি (key)।",
+          "কদম সাধারণ গাছ, জাতীয় বৃক্ষ নয়।"
+        ],
+        "note": "বিষয়: ভারতের জাতীয় প্রতীক (national symbols) — জাতীয় বৃক্ষ (national tree)।"
+      }
+    }
+  },
+  {
+    "number": 71,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Changpa is :",
+      "options": [
+        "A tribe living in cold deserts",
+        "A tribe living on the mountains",
+        "A tribe living in plateau region",
+        "A tribe living near rivers"
+      ]
+    },
+    "translation": {
+      "stem": "চাংপা হল :",
+      "options": [
+        "ঠান্ডা মরুভূমিতে বসবাসকারী একটি উপজাতি",
+        "পাহাড়ে বসবাসকারী একটি উপজাতি",
+        "মালভূমি অঞ্চলে বসবাসকারী একটি উপজাতি",
+        "নদীর কাছে বসবাসকারী একটি উপজাতি"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 36,
+      "id": "71"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "keyNote": "Official key 2 retained. The Changpa are standardly described as living in the cold desert of Changthang, so options 1 and 3 are also defensible; the official key treats their high-altitude mountain habitat as decisive.",
+    "explanation": {
+      "en": {
+        "reasons": [
+          "The Changpa are commonly described as living in the Changthang cold desert; this option is defensible, but the official key does not accept it.",
+          "Official key: the Changpa are a high-altitude Trans-Himalayan pastoral tribe, so ‘living on the mountains’ is the keyed description.",
+          "The Changthang is a plateau, so this is factually close, but the official key prefers the broader mountain description in option 2.",
+          "They are not a river-dwelling tribe; their habitat is high, dry plateau terrain."
+        ],
+        "note": "Topic: Changpa habitat."
+      },
+      "bn": {
+        "reasons": [
+          "চাংপারা সাধারণত চাংথাং ঠান্ডা মরুভূমিতে বাস করে বলে বর্ণিত হয়; এই বিকল্প যুক্তিযুক্ত, তবে সরকারি চাবি (official key) এটি গ্রহণ করে না।",
+          "সরকারি চাবি (official key): চাংপারা উচ্চ উচ্চতার ট্রান্স-হিমালয়ান পশুপালক উপজাতি, তাই ‘পাহাড়ে বসবাসকারী’ মূল চাবি।",
+          "চাংথাং একটি মালভূমি, তবে সরকারি চাবি বিকল্প 2-এর বিস্তৃত ‘পাহাড়’ বর্ণনা বেছে নেয়।",
+          "তারা নদীতীরবর্তী উপজাতি নয়; তাদের বাসস্থান উচ্চ, শুষ্ক মালভূমি অঞ্চল।"
+        ],
+        "note": "বিষয়: চাংপা (Changpa) উপজাতি ও তাদের বাসস্থান (habitat) — চাংথাং (Changthang)।"
+      }
+    }
+  },
+  {
+    "number": 72,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "With respect to the location of the Capital of India, the direction of Chandigarh (Capital of Punjab) and Dehradun (Capital of Uttarakhand) respectively are",
+      "options": [
+        "North-east and North-west",
+        "South-east and North-east",
+        "North-west and North-east",
+        "South-west and North-west"
+      ]
+    },
+    "translation": {
+      "stem": "ভারতের রাজধানীর অবস্থানের সাপেক্ষে চণ্ডীগড় (পাঞ্জাবের রাজধানী) এবং দেরাদুন (উত্তরাখণ্ডের রাজধানী)-এর দিক যথাক্রমে",
+      "options": [
+        "উত্তর-পূর্ব ও উত্তর-পশ্চিম",
+        "দক্ষিণ-পূর্ব ও উত্তর-পূর্ব",
+        "উত্তর-পশ্চিম ও উত্তর-পূর্ব",
+        "দক্ষিণ-পশ্চিম ও উত্তর-পশ্চিম"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 37,
+      "id": "72"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "North-east and North-west reverses the first direction: Chandigarh is north-west of Delhi.",
+          "South-east and North-east is wrong for Chandigarh, which lies north-west.",
+          "Chandigarh is north-west of Delhi and Dehradun is north-east; keyed.",
+          "South-west is wrong for both cities relative to Delhi."
+        ],
+        "note": "Topic: direction and location."
+      },
+      "bn": {
+        "reasons": [
+          "উত্তর-পূর্ব ও উত্তর-পশ্চিম—প্রথম দিক উল্টো; চণ্ডীগড় দিল্লির উত্তর-পশ্চিমে।",
+          "দক্ষিণ-পূর্ব ও উত্তর-পূর্ব—চণ্ডীগড় উত্তর-পশ্চিমে হওয়ায় প্রথমটি ভুল।",
+          "চণ্ডীগড় দিল্লির উত্তর-পশ্চিমে এবং দেরাদুন উত্তর-পূর্বে; মূল চাবি (key)।",
+          "দক্ষিণ-পশ্চিম—দুই শহরের জন্যই দিল্লির সাপেক্ষে ভুল।"
+        ],
+        "note": "বিষয়: দিক ও অবস্থান (direction and location) — দিল্লির সাপেক্ষে চণ্ডীগড় ও দেরাদুন।"
+      }
+    }
+  },
+  {
+    "number": 73,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "The important factor contributing to ‘substance abuse’ is :",
+      "options": [
+        "The gender of the abuser",
+        "Locality where they belong from growing tobacco",
+        "Substances regularly used by other family members",
+        "Climatic condition of the area"
+      ]
+    },
+    "translation": {
+      "stem": "‘পদার্থের অপব্যবহার’-এ অবদান রাখা গুরুত্বপূর্ণ কারণ হল :",
+      "options": [
+        "অপব্যবহারকারীর লিঙ্গ",
+        "তারা যে অঞ্চলের বাসিন্দা সেখানে তামাক চাষ হয়",
+        "পরিবারের অন্যান্য সদস্যদের নিয়মিত ব্যবহৃত পদার্থ",
+        "এলাকার জলবায়ু অবস্থা"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 37,
+      "id": "73"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Gender alone is not the important contributing factor.",
+          "Tobacco-growing locality is not the key family-level factor described.",
+          "Regular substance use by other family members, through modelling and access, is a major factor; keyed.",
+          "Climate is not the important factor in substance abuse."
+        ],
+        "note": "Topic: substance abuse risk factors."
+      },
+      "bn": {
+        "reasons": [
+          "শুধু লিঙ্গ গুরুত্বপূর্ণ কারণ নয়।",
+          "তামাক চাষের এলাকা পরিবারের প্রধান কারণ নয়।",
+          "পরিবারের অন্য সদস্যদের নিয়মিত পদার্থ ব্যবহার—অনুকরণ ও সহজলভ্যতার মাধ্যমে—গুরুত্বপূর্ণ কারণ; মূল চাবি (key)।",
+          "জলবায়ু পদার্থের অপব্যবহারের গুরুত্বপূর্ণ কারণ নয়।"
+        ],
+        "note": "বিষয়: পদার্থের অপব্যবহার (substance abuse) ও পারিবারিক প্রভাব (family influence)।"
+      }
+    }
+  },
+  {
+    "number": 74,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Migration is an important concept in the social sciences. Emigration basically denotes which of the following ?",
+      "options": [
+        "Movement from one country to another",
+        "Movement from one urban region to another",
+        "Movement out of a country",
+        "Movement into a country"
+      ]
+    },
+    "translation": {
+      "stem": "প্রবসন সামাজিক বিজ্ঞানের একটি গুরুত্বপূর্ণ ধারণা। উৎপ্রবাসন মূলত নিম্নলিখিত কোনটিকে বোঝায়?",
+      "options": [
+        "এক দেশ থেকে অন্য দেশে চলাচল",
+        "এক শহরাঞ্চল থেকে অন্য শহরাঞ্চলে চলাচল",
+        "দেশের বাইরে চলে যাওয়া",
+        "দেশের ভিতরে প্রবেশ করা"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 38,
+      "id": "74"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Movement from one country to another can be either emigration or immigration; too broad.",
+          "Urban-to-urban movement is internal migration, not emigration.",
+          "Emigration means movement out of a country; keyed.",
+          "Movement into a country is immigration, not emigration."
+        ],
+        "note": "Topic: migration terminology."
+      },
+      "bn": {
+        "reasons": [
+          "এক দেশ থেকে অন্য দেশে চলাচল উৎপ্রবাসন বা অভিবাসন—দুইই হতে পারে; অতি বিস্তৃত।",
+          "শহর থেকে শহরে চলাচল অভ্যন্তরীণ প্রবসন, উৎপ্রবাসন নয়।",
+          "উৎপ্রবাসন বলতে দেশ থেকে বাইরে চলে যাওয়া বোঝায়; মূল চাবি (key)।",
+          "দেশের ভিতরে প্রবেশ করা অভিবাসন (immigration), উৎপ্রবাসন নয়।"
+        ],
+        "note": "বিষয়: প্রবসন (migration) পরিভাষা — উৎপ্রবাসন (emigration) বনাম অভিবাসন (immigration)।"
+      }
+    }
+  },
+  {
+    "number": 75,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "The place where the Changpas use to keep their sheep and goats is called :",
+      "options": [
+        "Rebo",
+        "Lekha",
+        "Shed",
+        "Pen"
+      ]
+    },
+    "translation": {
+      "stem": "চাংপারা তাদের ভেড়া ও ছাগল যে স্থানে রাখত, সেই স্থানকে বলা হয় :",
+      "options": [
+        "রেবো",
+        "লেখা",
+        "শেড",
+        "পেন"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 38,
+      "id": "75"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Rebo is the Changpa tent, not the livestock enclosure.",
+          "Lekha is the Changpa enclosure or corral for sheep and goats; keyed.",
+          "Shed is a generic English word, not the specific Changpa term.",
+          "Pen is generic, not the term used in the source."
+        ],
+        "note": "Topic: Changpa pastoral life."
+      },
+      "bn": {
+        "reasons": [
+          "রেবো চাংপাদের তাঁবু, পশুর আবদ্ধ স্থান নয়।",
+          "লেখা চাংপাদের ভেড়া-ছাগল রাখার আবদ্ধ স্থান/কোরাল; মূল চাবি (key)।",
+          "শেড সাধারণ ইংরেজি শব্দ, নির্দিষ্ট চাংপা পরিভাষা নয়।",
+          "পেন সাধারণ শব্দ, উৎসে ব্যবহৃত পরিভাষা নয়।"
+        ],
+        "note": "বিষয়: চাংপা (Changpa) পশুপালন (pastoralism) — ভেড়া-ছাগলের আবদ্ধ স্থান (lekha)।"
+      }
+    }
+  },
+  {
+    "number": 76,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Which of the following terms describes the characteristics of an EVS teacher ?\nA. Content transmitter\nB. Learning facilitator\nC. Co-learner\nD. Behaviour transformer\nE. Content transactor",
+      "options": [
+        "A and B",
+        "A and E",
+        "B and C",
+        "B and D"
+      ]
+    },
+    "translation": {
+      "stem": "নিম্নলিখিত কোন পদগুলি একটি EVS শিক্ষকের বৈশিষ্ট্য বর্ণনা করে?\nA. বিষয়বস্তু সংচারক\nB. শিক্ষণ সহায়ক\nC. সহ-শিক্ষার্থী\nD. আচরণ রূপান্তরকারী\nE. বিষয়বস্তু লেনদেনকারী",
+      "options": [
+        "A এবং B",
+        "A এবং E",
+        "B এবং C",
+        "B এবং D"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 39,
+      "id": "76"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "A content transmitter is a transmission-model role, not the EVS teacher's characteristic in the keyed set.",
+          "This pairs A with E; both are transmission/transaction roles, not the keyed facilitator roles.",
+          "An EVS teacher acts as a learning facilitator and a co-learner; keyed.",
+          "Behaviour transformer is not the standard pair; B is paired with D, not C."
+        ],
+        "note": "Topic: roles of an EVS teacher."
+      },
+      "bn": {
+        "reasons": [
+          "বিষয়বস্তু সংচারক (content transmitter) হলো প্রচারমূলক মডেলের ভূমিকা, মূল চাবিতে EVS শিক্ষকের বৈশিষ্ট্য নয়।",
+          "এটি A-কে E-এর সঙ্গে জোড়া দেয়; দুটিই সংচারণ/লেনদেন ভূমিকা, মূল চাবির সহায়ক ভূমিকা নয়।",
+          "EVS শিক্ষক শিক্ষণ সহায়ক (learning facilitator) ও সহ-শিক্ষার্থী (co-learner)—দুই ভূমিকাই পালন করেন; মূল চাবি (key)।",
+          "আচরণ রূপান্তরকারী মূল জোড়া নয়; এখানে B-কে D-এর সঙ্গে দেখানো হয়েছে, C-এর সঙ্গে নয়।"
+        ],
+        "note": "বিষয়: EVS শিক্ষকের ভূমিকা (roles) — শিক্ষণ সহায়ক (learning facilitator) ও সহ-শিক্ষার্থী (co-learner)।"
+      }
+    }
+  },
+  {
+    "number": 77,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "‘Buzz groups’ in EVS teaching-learning process are to",
+      "options": [
+        "Check effects of noise pollution",
+        "Assess the goals of EVS transaction",
+        "Assign a small group an issue along with task to complete",
+        "Reduce lack of interest in themes"
+      ]
+    },
+    "translation": {
+      "stem": "EVS শিক্ষণ-শিখন প্রক্রিয়ায় ‘বাজ গ্রুপ’-এর কাজ হল",
+      "options": [
+        "শব্দ দূষণের প্রভাব পরীক্ষা করা",
+        "EVS লেনদেনের লক্ষ্য মূল্যায়ন করা",
+        "একটি ছোট দলকে একটি সমস্যা ও সম্পূর্ণ করার কাজ দেওয়া",
+        "বিষয়ে আগ্রহের অভাব কমানো"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 40,
+      "id": "77"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Buzz groups are not about noise pollution; the name refers to lively small-group talk.",
+          "They are not primarily for assessing programme goals.",
+          "A buzz group is a small group given an issue and a task to complete; keyed.",
+          "They may raise interest, but the defining purpose is the small-group issue task."
+        ],
+        "note": "Topic: buzz group technique."
+      },
+      "bn": {
+        "reasons": [
+          "বাজ গ্রুপ শব্দ দূষণ নিয়ে নয়; নামটি প্রাণবন্ত ছোট দলীয় আলোচনার ইঙ্গিত দেয়।",
+          "এগুলি মূলত কর্মসূচির লক্ষ্য মূল্যায়নের জন্য নয়।",
+          "বাজ গ্রুপ হলো একটি ছোট দলকে একটি সমস্যা ও সম্পূর্ণ করার কাজ দেওয়া; মূল চাবি (key)।",
+          "এগুলি আগ্রহ বাড়াতে পারে, তবে মূল উদ্দেশ্য হলো ছোট দলে সমস্যা-কাজ।"
+        ],
+        "note": "বিষয়: বাজ গ্রুপ (buzz group) কৌশল ও সহযোগিতামূলক শিখন (cooperative learning)।"
+      }
+    }
+  },
+  {
+    "number": 78,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "During a forest visit, Shima observed a brightly coloured flower plant. Shima requested her teacher to pluck the plant for her garden. Teacher replied “Every beautiful flower and plant should not be plucked. This is a rare plant and the species may be lost if all the students start plucking the plant from the forest.” Teacher is trying to fulfil which of the following objectives of EVS teaching ?\nA. Developing an awareness about relationship between human beings and environment.\nB. Developing an awareness about environmental problems resulting due to human activities.\nC. Developing an awareness about conserving environment for human survival.\nD. Developing a sense of responsibility to ensure appropriate actions to solve environmental problems.",
+      "options": [
+        "A, B and C",
+        "B, C and D",
+        "A, C and D",
+        "A, B and D"
+      ]
+    },
+    "translation": {
+      "stem": "একটি বনভ্রমণের সময় শিমা একটি উজ্জ্বল রঙের ফুলগাছ দেখতে পায়। শিমা তার শিক্ষককে তার বাগানের জন্য গাছটি তোলার অনুরোধ করে। শিক্ষক উত্তর দেন, “প্রতিটি সুন্দর ফুল ও গাছ তোলা উচিত নয়। এটি একটি বিরল গাছ এবং যদি সমস্ত শিক্ষার্থী বন থেকে গাছটি তোলা শুরু করে তবে প্রজাতিটি হারিয়ে যেতে পারে।” শিক্ষক EVS শিক্ষণের নিম্নলিখিত কোন উদ্দেশ্যটি পূরণ করার চেষ্টা করছেন?\nA. মানুষ ও পরিবেশের মধ্যে সম্পর্ক সম্পর্কে সচেতনতা তৈরি করা।\nB. মানুষের কার্যকলাপের ফলে সৃষ্ট পরিবেশগত সমস্যা সম্পর্কে সচেতনতা তৈরি করা।\nC. মানুষের বেঁচে থাকার জন্য পরিবেশ সংরক্ষণ সম্পর্কে সচেতনতা তৈরি করা।\nD. পরিবেশগত সমস্যা সমাধানের জন্য উপযুক্ত পদক্ষেপ নিশ্চিত করার দায়বদ্ধতার বোধ তৈরি করা।",
+      "options": [
+        "A, B এবং C",
+        "B, C এবং D",
+        "A, C এবং D",
+        "A, B এবং D"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 40,
+      "id": "78"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "A is accepted: the teacher links human behaviour to the plant's survival.",
+          "B is accepted: plucking by students is a human activity that could cause species loss.",
+          "C is accepted in the key: protecting the rare plant is presented as necessary conservation of the environment.",
+          "D is not in the key: the reply builds awareness rather than explicitly assigning responsibility for solving an environmental problem."
+        ],
+        "note": "Topic: objectives of EVS teaching."
+      },
+      "bn": {
+        "reasons": [
+          "A গ্রহণযোগ্য: শিক্ষক মানুষের আচরণের সঙ্গে গাছের টিকে থাকার সম্পর্ক দেখান।",
+          "B গ্রহণযোগ্য: শিক্ষার্থীদের গাছ তোলা একটি মানবিক কার্যকলাপ, যা প্রজাতি হারানোর কারণ হতে পারে।",
+          "C মূল চাবিতে গ্রহণযোগ্য: বিরল গাছ ও তার পরিবেশ সংরক্ষণের মাধ্যমে পরিবেশ সংরক্ষণের সচেতনতা তৈরি হয়।",
+          "D মূল চাবিতে নেই: উত্তরটি সচেতনতা তৈরি করে, পরিবেশগত সমস্যা সমাধানের দায়িত্ব স্পষ্টভাবে অর্পণ করে না।"
+        ],
+        "note": "বিষয়: EVS শিক্ষণের উদ্দেশ্য (objectives) — পরিবেশ সচেতনতা (environmental awareness) ও সংরক্ষণ (conservation)।"
+      }
+    }
+  },
+  {
+    "number": 79,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "In order to study an identified environmental issue which method would be most appropriate ?",
+      "options": [
+        "Interview method",
+        "Observation method",
+        "Problem-solving method",
+        "Questionnaire method"
+      ]
+    },
+    "translation": {
+      "stem": "একটি চিহ্নিত পরিবেশগত সমস্যা অধ্যয়নের জন্য কোন পদ্ধতিটি সবচেয়ে উপযুক্ত হবে?",
+      "options": [
+        "সাক্ষাৎকার পদ্ধতি",
+        "পর্যবেক্ষণ পদ্ধতি",
+        "সমস্যা-সমাধান পদ্ধতি",
+        "প্রশ্নাবলি পদ্ধতি"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 41,
+      "id": "79"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Interviews can collect views, but they are not the most direct way to study the issue itself.",
+          "Observation is useful, but the keyed method goes further into investigating and resolving the issue.",
+          "Problem-solving method involves identifying, investigating and working toward solutions; keyed.",
+          "Questionnaires collect responses but do not by themselves study the issue in depth."
+        ],
+        "note": "Topic: methods of studying environmental issues."
+      },
+      "bn": {
+        "reasons": [
+          "সাক্ষাৎকারে মতামত পাওয়া যায়, কিন্তু সমস্যাটি সরাসরি অধ্যয়নের সবচেয়ে উপযুক্ত উপায় নয়।",
+          "পর্যবেক্ষণ উপযোগী, তবে মূল পদ্ধতি সমস্যাটি তদন্ত ও সমাধানের দিকে এগিয়ে যায়।",
+          "সমস্যা-সমাধান পদ্ধতিতে সমস্যা চিহ্নিতকরণ, তদন্ত ও সমাধানের দিকে কাজ করা হয়; মূল চাবি (key)।",
+          "প্রশ্নাবলি উত্তর সংগ্রহ করে, কিন্তু নিজে থেকে সমস্যাটি গভীরভাবে অধ্যয়ন করে না।"
+        ],
+        "note": "বিষয়: পরিবেশগত সমস্যা অধ্যয়ন (studying environmental issues) — সমস্যা-সমাধান পদ্ধতি (problem-solving method)।"
+      }
+    }
+  },
+  {
+    "number": 80,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Revati wants to educate children about planting the seeds which they collected. Which of the following resources should Revati use for this ?",
+      "options": [
+        "Community resources",
+        "Institutional resources",
+        "Natural resources",
+        "Technology resources"
+      ]
+    },
+    "translation": {
+      "stem": "রেবতী শিশুদেরকে তাদের সংগ্রহ করা বীজ রোপণ সম্পর্কে শিক্ষিত করতে চান। এর জন্য রেবতীর নিম্নলিখিত কোন সম্পদ ব্যবহার করা উচিত?",
+      "options": [
+        "সামাজিক সম্পদ",
+        "প্রাতিষ্ঠানিক সম্পদ",
+        "প্রাকৃতিক সম্পদ",
+        "প্রযুক্তিগত সম্পদ"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 42,
+      "id": "80"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Community resources bring local people, knowledge and practices into the learning; keyed.",
+          "Institutional resources are school or agency resources, not the best fit for planting collected seeds.",
+          "The seeds are natural material, but the question asks for the educational resource to organise the activity; the key selects community resources.",
+          "Technology resources are not needed for this activity."
+        ],
+        "note": "Topic: types of EVS resources."
+      },
+      "bn": {
+        "reasons": [
+          "সামাজিক/কমিউনিটি সম্পদ স্থানীয় মানুষ, জ্ঞান ও চর্চাকে শিখনে যুক্ত করে; মূল চাবি (key)।",
+          "প্রাতিষ্ঠানিক সম্পদ বিদ্যালয়/সংস্থার সম্পদ; সংগ্রহ করা বীজ রোপণের জন্য সবচেয়ে উপযুক্ত নয়।",
+          "বীজ প্রাকৃতিক উপাদান, কিন্তু প্রশ্নটি কার্যকলাপ সংগঠনের শিক্ষামূলক সম্পদ চায়; চাবি কমিউনিটি সম্পদ বেছে নেয়।",
+          "এই কার্যকলাপের জন্য প্রযুক্তিগত সম্পদ প্রয়োজন নেই।"
+        ],
+        "note": "বিষয়: EVS সম্পদ (resources) — সামাজিক/কমিউনিটি সম্পদ (community resources)।"
+      }
+    }
+  },
+  {
+    "number": 81,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Asking lots of questions to the students in EVS classroom",
+      "options": [
+        "makes students understand the concepts better",
+        "engages them and improves discipline",
+        "helps students realise the importance of the topic",
+        "helps in differentiating between learners"
+      ]
+    },
+    "translation": {
+      "stem": "EVS শ্রেণিকক্ষে শিক্ষার্থীদের অনেক প্রশ্ন জিজ্ঞাসা করলে",
+      "options": [
+        "শিক্ষার্থীরা ধারণাগুলি আরও ভালোভাবে বুঝতে পারে",
+        "তারা যুক্ত থাকে এবং শৃঙ্খলা উন্নত হয়",
+        "শিক্ষার্থীরা বিষয়ের গুরুত্ব উপলব্ধি করতে সাহায্য পায়",
+        "শিক্ষার্থীদের মধ্যে পার্থক্য করতে সাহায্য করে"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 42,
+      "id": "81"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Questioning helps learners articulate and revise ideas, so concepts are understood better; keyed.",
+          "Engagement may rise, but improving discipline is not the main purpose of questioning.",
+          "Awareness of importance can follow, but the keyed direct benefit is conceptual understanding.",
+          "Differentiation is not the purpose; questioning should support all learners."
+        ],
+        "note": "Topic: questioning in EVS."
+      },
+      "bn": {
+        "reasons": [
+          "প্রশ্নকরণ শিক্ষার্থীদের ভাবনা প্রকাশ ও সংশোধনে সাহায্য করে, তাই ধারণা ভালোভাবে বোঝা যায়; মূল চাবি (key)।",
+          "যুক্ত থাকা বাড়তে পারে, কিন্তু শৃঙ্খলা উন্নত করা প্রশ্নকরণের প্রধান উদ্দেশ্য নয়।",
+          "বিষয়ের গুরুত্ব উপলব্ধি ফল হতে পারে, তবে মূল প্রত্যক্ষ সুবিধা ধারণাগত বোঝাপড়া।",
+          "পার্থক্য করা উদ্দেশ্য নয়; প্রশ্নকরণ সব শিক্ষার্থীকে সহায়তা করবে।"
+        ],
+        "note": "বিষয়: EVS শ্রেণিকক্ষে প্রশ্নকরণ (questioning) ও ধারণা বোঝা (conceptual understanding)।"
+      }
+    }
+  },
+  {
+    "number": 82,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Swami lives near a river. Due to heavy rains, water pipelines were damaged and drinking water supply was interrupted. Swami's father bought a water can. Swami asked his father, “Why do we have to purchase canned water when so much water is flowing in the river around us ?” What should Swami's father do ?",
+      "options": [
+        "Tell Swami that during rainy season water gets contaminated and it is unsafe to drink such water.",
+        "Tell Swami that river water may contain bacteria, viruses and other parasites and may cause diseases.",
+        "Tell Swami that canned water is treated to make it clean and safe for drinking.",
+        "Tell Swami to compare river water and canned water in a glass and observe the difference."
+      ]
+    },
+    "translation": {
+      "stem": "স্বামী একটি নদীর কাছে থাকে। ভারী বৃষ্টির কারণে জলপাইপ ক্ষতিগ্রস্ত হয় এবং পানীয় জলের সরবরাহ বাধাগ্রস্ত হয়। স্বামীর বাবা একটি জলের ক্যান কেনেন। স্বামী তার বাবাকে জিজ্ঞাসা করে, “আমাদের চারপাশে নদীতে এত জল প্রবাহিত হলে আমাদের কেন ক্যানের জল কিনতে হয়?” স্বামীর বাবার কী করা উচিত?\n",
+      "options": [
+        "স্বামীকে বলা যে বর্ষাকালে জল দূষিত হয় এবং এমন জল পান করা নিরাপদ নয়।",
+        "স্বামীকে বলা যে নদীর জলে ব্যাকটেরিয়া, ভাইরাস ও অন্যান্য পরজীবী থাকতে পারে এবং রোগ হতে পারে।",
+        "স্বামীকে বলা যে ক্যানের জল পরিশোধন করে পরিষ্কার ও পান করার জন্য নিরাপদ করা হয়েছে।",
+        "স্বামীকে নদীর জল ও ক্যানের জল একটি গ্লাসে রেখে তুলনা করে পার্থক্য পর্যবেক্ষণ করতে বলা।"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 43,
+      "id": "82"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "This gives a general warning but does not help Swami understand the difference.",
+          "This gives facts about pathogens but is still a lecture, not an inquiry.",
+          "This explains treatment but does not engage Swami in evidence.",
+          "Comparing the two water samples lets Swami observe and reason for himself; keyed."
+        ],
+        "note": "Topic: inquiry and observation."
+      },
+      "bn": {
+        "reasons": [
+          "এটি সাধারণ সতর্কতা দেয়, কিন্তু স্বামীকে পার্থক্য বুঝতে সাহায্য করে না।",
+          "এটি রোগজীবাণুর তথ্য দেয়, তবুও বক্তৃতা, অনুসন্ধান নয়।",
+          "এটি পরিশোধনের ব্যাখ্যা দেয়, কিন্তু স্বামীকে প্রমাণের সঙ্গে যুক্ত করে না।",
+          "দুই জলের নমুনা তুলনা করলে স্বামী নিজে পর্যবেক্ষণ ও যুক্তি করতে পারে; মূল চাবি (key)।"
+        ],
+        "note": "বিষয়: অনুসন্ধান (inquiry) ও পর্যবেক্ষণ (observation) — নদীর জল বনাম ক্যানের জল।"
+      }
+    }
+  },
+  {
+    "number": 83,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Effective discussion",
+      "options": [
+        "deviates from the main topic",
+        "encourages participation",
+        "involves criticism",
+        "helps in identifying the best view"
+      ]
+    },
+    "translation": {
+      "stem": "কার্যকর আলোচনা",
+      "options": [
+        "মূল বিষয় থেকে সরে যায়",
+        "অংশগ্রহণকে উৎসাহিত করে",
+        "সমালোচনা অন্তর্ভুক্ত করে",
+        "সর্বোত্তম দৃষ্টিভঙ্গি চিহ্নিত করতে সাহায্য করে"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 43,
+      "id": "83"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Deviation from the topic is a failure of discussion, not effectiveness.",
+          "Effective discussion encourages participation; keyed.",
+          "Criticism may occur but is not the defining feature.",
+          "Identifying the best view may be an outcome, but participation is the key characteristic."
+        ],
+        "note": "Topic: discussion skills."
+      },
+      "bn": {
+        "reasons": [
+          "মূল বিষয় থেকে সরে যাওয়া আলোচনার ব্যর্থতা, কার্যকারিতা নয়।",
+          "কার্যকর আলোচনা অংশগ্রহণকে উৎসাহিত করে; মূল চাবি (key)।",
+          "সমালোচনা থাকতে পারে, কিন্তু এটি মূল বৈশিষ্ট্য নয়।",
+          "সর্বোত্তম দৃষ্টিভঙ্গি চিহ্নিত করা ফল হতে পারে, তবে মূল বৈশিষ্ট্য অংশগ্রহণ।"
+        ],
+        "note": "বিষয়: আলোচনা (discussion) ও অংশগ্রহণ (participation)।"
+      }
+    }
+  },
+  {
+    "number": 84,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Class-V planned to plant some plants in the school garden. Tessi suggested that the boys should dig pits by taking mud out and the girls will water the plants. Kush objected, “Why can girls not dig pits ?” How should the classroom teacher address this issue ?",
+      "options": [
+        "Tell the children that Tessi is right because boys are more stronger physically than girls.",
+        "Tell the children that girls are more caring than boys hence they should water the plants.",
+        "Tell the children to choose their role in planting plants according to their choice.",
+        "Tell the children to discuss what girls and boys should do and why they think so."
+      ]
+    },
+    "translation": {
+      "stem": "পঞ্চম শ্রেণি বিদ্যালয়ের বাগানে কিছু গাছ লাগানোর পরিকল্পনা করে। টেসি প্রস্তাব দেয় যে ছেলেরা কাদা সরিয়ে গর্ত খুঁড়বে এবং মেয়েরা গাছে জল দেবে। কুশ আপত্তি করে বলে, “মেয়েরা কেন গর্ত খুঁড়তে পারবে না?” শ্রেণিকক্ষের শিক্ষক এই বিষয়টি কীভাবে সমাধান করবেন?",
+      "options": [
+        "শিশুদের বলা যে টেসি ঠিক, কারণ ছেলেরা মেয়েদের চেয়ে শারীরিকভাবে বেশি শক্তিশালী।",
+        "শিশুদের বলা যে মেয়েরা ছেলেদের চেয়ে বেশি যত্নশীল, তাই তাদের গাছে জল দেওয়া উচিত।",
+        "শিশুদের বলা যে তারা গাছ লাগানোর ক্ষেত্রে তাদের পছন্দ অনুযায়ী নিজেদের ভূমিকা বেছে নিক।",
+        "শিশুদের বলা যে তারা আলোচনা করুক ছেলে ও মেয়েদের কী করা উচিত এবং তারা কেন এমন মনে করে।"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 44,
+      "id": "84"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "This reinforces a gender stereotype and is not appropriate.",
+          "This replaces one stereotype with another.",
+          "Free choice avoids discussion of the stereotype, so it does not address Kush's objection.",
+          "Discussing what boys and girls should do, and why, opens the gender stereotype to reflection; keyed."
+        ],
+        "note": "Topic: gender stereotypes in EVS."
+      },
+      "bn": {
+        "reasons": [
+          "এটি লিঙ্গ স্টেরিওটাইপকে জোরদার করে, উপযুক্ত নয়।",
+          "এটি এক স্টেরিওটাইপের বদলে অন্য স্টেরিওটাইপ দেয়।",
+          "স্বাধীন পছন্দ স্টেরিওটাইপ নিয়ে আলোচনা এড়িয়ে যায়, তাই কুশের আপত্তির সমাধান হয় না।",
+          "ছেলে-মেয়েরা কী করবে এবং কেন মনে করে তা আলোচনা করলে লিঙ্গ স্টেরিওটাইপ প্রতিফলনের সুযোগ হয়; মূল চাবি (key)।"
+        ],
+        "note": "বিষয়: লিঙ্গ ভূমিকা (gender roles) ও স্টেরিওটাইপ (stereotype) — শ্রেণিকক্ষে আলোচনা (discussion)।"
+      }
+    }
+  },
+  {
+    "number": 85,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "‘Comprehensive’ in Continuous and Comprehensive Evaluation refers to",
+      "options": [
+        "both scholastic and non-scholastic areas of a student's growth",
+        "regularity in assessment",
+        "identifying learning difficulties",
+        "evaluation of co-curricular activities"
+      ]
+    },
+    "translation": {
+      "stem": "নিরন্তর ও ব্যাপক মূল্যায়নে ‘ব্যাপক’ বলতে বোঝায়",
+      "options": [
+        "শিক্ষার্থীর বৃদ্ধির শিক্ষামূলক ও অশিক্ষামূলক উভয় ক্ষেত্র",
+        "মূল্যায়নে নিয়মিততা",
+        "শিখনগত অসুবিধা চিহ্নিত করা",
+        "সহ-পাঠ্যক্রমিক কার্যকলাপের মূল্যায়ন"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 44,
+      "id": "85"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Comprehensive covers both scholastic and non-scholastic growth; keyed.",
+          "Regularity refers to the ‘continuous’ part, not ‘comprehensive’.",
+          "Identifying learning difficulties is a purpose of assessment, not the meaning of comprehensive.",
+          "Co-curricular evaluation is only one part, not the full meaning."
+        ],
+        "note": "Topic: CCE meaning."
+      },
+      "bn": {
+        "reasons": [
+          "ব্যাপক (comprehensive) শিক্ষার্থীর শিক্ষামূলক ও অশিক্ষামূলক উভয় বৃদ্ধিকে অন্তর্ভুক্ত করে; মূল চাবি (key)।",
+          "নিয়মিততা ‘নিরন্তর’ (continuous) অংশের সঙ্গে সম্পর্কিত, ‘ব্যাপক’ নয়।",
+          "শিখনগত অসুবিধা চিহ্নিত করা মূল্যায়নের উদ্দেশ্য, ‘ব্যাপক’-এর অর্থ নয়।",
+          "সহ-পাঠ্যক্রমিক মূল্যায়ন এর একটি অংশ মাত্র, সম্পূর্ণ অর্থ নয়।"
+        ],
+        "note": "বিষয়: নিরন্তর ও ব্যাপক মূল্যায়ন (CCE) — scholastic ও non-scholastic ক্ষেত্র।"
+      }
+    }
+  },
+  {
+    "number": 86,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Which of the following are the process skills of Environmental Studies ?\nA. Enlisting facts\nB. Questioning\nC. Hypothesizing\nD. Experimenting\nE. Reaching final conclusion\nF. Dialogue\nG. Changing conclusion based on observation\nH. Analysis of data",
+      "options": [
+        "B, D, F, G and H",
+        "A, B, C, D and E",
+        "A, C, D, F and G",
+        "A, D, E, F and H"
+      ]
+    },
+    "translation": {
+      "stem": "নিম্নলিখিত কোনগুলি পরিবেশ অধ্যয়নের প্রক্রিয়া দক্ষতা?\nA. তথ্য তালিকাভুক্ত করা\nB. প্রশ্ন করা\nC. অনুমান করা\nD. পরীক্ষা করা\nE. চূড়ান্ত সিদ্ধান্তে পৌঁছানো\nF. সংলাপ\nG. পর্যবেক্ষণের ভিত্তিতে সিদ্ধান্ত পরিবর্তন করা\nH. তথ্যের বিশ্লেষণ করা",
+      "options": [
+        "B, D, F, G এবং H",
+        "A, B, C, D এবং E",
+        "A, C, D, F এবং G",
+        "A, D, E, F এবং H"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 45,
+      "id": "86"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        1
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "B, D, F, G and H are questioning, experimenting, dialogue, revising conclusions and data analysis; keyed set.",
+          "A (enlisting facts) and E (reaching a final conclusion) are not process skills in the keyed set.",
+          "A is not a process skill, and H (analysis of data) is missing.",
+          "A and E are not process skills, and H is missing."
+        ],
+        "note": "Topic: process skills in EVS."
+      },
+      "bn": {
+        "reasons": [
+          "B, D, F, G ও H যথাক্রমে প্রশ্নকরণ, পরীক্ষণ, সংলাপ, পর্যবেক্ষণের ভিত্তিতে সিদ্ধান্ত পরিবর্তন ও তথ্য বিশ্লেষণ; মূল চাবি (key)।",
+          "A (তথ্য তালিকাভুক্ত করা) ও E (চূড়ান্ত সিদ্ধান্তে পৌঁছানো) মূল চাবিতে প্রক্রিয়া দক্ষতা নয়।",
+          "A প্রক্রিয়া দক্ষতা নয়, এবং H (তথ্য বিশ্লেষণ) বাদ পড়েছে।",
+          "A ও E প্রক্রিয়া দক্ষতা নয়, এবং H বাদ পড়েছে।"
+        ],
+        "note": "বিষয়: EVS প্রক্রিয়া দক্ষতা (process skills) — প্রশ্নকরণ (questioning), পরীক্ষণ (experimenting), সংলাপ (dialogue), তথ্য বিশ্লেষণ (data analysis)।"
+      }
+    }
+  },
+  {
+    "number": 87,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "For EVS teaching, effective teaching-learning material",
+      "options": [
+        "needs to be costly",
+        "should be made by teachers themselves",
+        "needs to be learner-centred",
+        "should be impersonal"
+      ]
+    },
+    "translation": {
+      "stem": "EVS শিক্ষণের জন্য কার্যকর শিক্ষণ-শিখন সামগ্রী",
+      "options": [
+        "ব্যয়বহুল হওয়া প্রয়োজন",
+        "শিক্ষকদের দ্বারা নিজেদের তৈরি করা উচিত",
+        "শিক্ষার্থী-কেন্দ্রিক হওয়া প্রয়োজন",
+        "নির্ব্যক্তিক হওয়া উচিত"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 46,
+      "id": "87"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        3
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Cost is not a criterion of effective material; low-cost material is often preferred.",
+          "Teacher-made material can be useful, but it is not a requirement.",
+          "Learner-centred material connects with children's needs and experiences; keyed.",
+          "Impersonal material is the opposite of good EVS material."
+        ],
+        "note": "Topic: teaching-learning materials."
+      },
+      "bn": {
+        "reasons": [
+          "ব্যয় কার্যকর সামগ্রীর মানদণ্ড নয়; কম ব্যয়ের সামগ্রী প্রায়ই পছন্দনীয়।",
+          "শিক্ষক-নির্মিত সামগ্রী উপযোগী হতে পারে, কিন্তু এটি বাধ্যতামূলক নয়।",
+          "শিক্ষার্থী-কেন্দ্রিক সামগ্রী শিশুর প্রয়োজন ও অভিজ্ঞতার সঙ্গে যুক্ত হয়; মূল চাবি (key)।",
+          "নির্ব্যক্তিক সামগ্রী ভালো EVS সামগ্রীর বিপরীত।"
+        ],
+        "note": "বিষয়: শিক্ষণ-শিখন সামগ্রী (TLM) ও শিক্ষার্থী-কেন্দ্রিকতা (learner-centredness)।"
+      }
+    }
+  },
+  {
+    "number": 88,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "A teacher asked students to bring seeds to teach, “How seeds grow into plants.” Soha and Tara brought different sized mustard seeds. Soha's seeds were bigger than Tara's seeds. Teacher asked students, “Which seeds will grow bigger plants ?” Which of the following response of students will be suitable ?",
+      "options": [
+        "Bigger sized seeds will grow bigger plants.",
+        "Smaller sized seeds will grow smaller plants.",
+        "Big and small sized seeds will grow same sized plants.",
+        "Seeds must be sown to observe which seeds will grow bigger plants."
+      ]
+    },
+    "translation": {
+      "stem": "একজন শিক্ষক শিক্ষার্থীদের বীজ আনতে বললেন, “বীজ থেকে কীভাবে গাছ জন্মায়” শেখানোর জন্য। সোহা ও তারা বিভিন্ন আকারের সরিষার বীজ আনল। সোহার বীজ তারার বীজের চেয়ে বড় ছিল। শিক্ষক শিক্ষার্থীদের জিজ্ঞাসা করলেন, “কোন বীজ থেকে বড় গাছ জন্মাবে?” শিক্ষার্থীদের নিম্নলিখিত কোন উত্তরটি উপযুক্ত হবে?",
+      "options": [
+        "বড় আকারের বীজ থেকে বড় গাছ জন্মাবে।",
+        "ছোট আকারের বীজ থেকে ছোট গাছ জন্মাবে।",
+        "বড় ও ছোট আকারের বীজ থেকে একই আকারের গাছ জন্মাবে।",
+        "কোন বীজ থেকে বড় গাছ জন্মাবে তা পর্যবেক্ষণ করতে বীজ বপন করতে হবে।"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 46,
+      "id": "88"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "This assumes bigger seeds always produce bigger plants without testing.",
+          "This is the opposite assumption, also untested.",
+          "This assumes no difference without evidence.",
+          "Sowing the seeds and observing the plants tests the question; keyed."
+        ],
+        "note": "Topic: fair test and observation."
+      },
+      "bn": {
+        "reasons": [
+          "এটি পরীক্ষা না করেই ধরে নেয় বড় বীজ সবসময় বড় গাছ দেবে।",
+          "এটি বিপরীত অনুমান, তাও পরীক্ষা করা হয়নি।",
+          "এটি প্রমাণ ছাড়াই কোনো পার্থক্য নেই বলে ধরে নেয়।",
+          "বীজ বপন করে গাছ পর্যবেক্ষণ করলে প্রশ্নটির পরীক্ষা হয়; মূল চাবি (key)।"
+        ],
+        "note": "বিষয়: ন্যায্য পরীক্ষা (fair test) ও পর্যবেক্ষণ (observation) — বীজের আকার ও গাছের বৃদ্ধি।"
+      }
+    }
+  },
+  {
+    "number": 89,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Importance of practical work at primary level",
+      "options": [
+        "clearly focuses on outcome of the practical work",
+        "helps to retain information for a longer time",
+        "enhances teacher's role in learning",
+        "enhances affective domain of students"
+      ]
+    },
+    "translation": {
+      "stem": "প্রাথমিক স্তরে ব্যবহারিক কাজের গুরুত্ব",
+      "options": [
+        "ব্যবহারিক কাজের ফলাফলের উপর স্পষ্টভাবে মনোযোগ দেয়",
+        "তথ্য দীর্ঘ সময় ধরে মনে রাখতে সাহায্য করে",
+        "শিখনে শিক্ষকের ভূমিকা বাড়ায়",
+        "শিক্ষার্থীদের আবেগীয় ক্ষেত্রকে সমৃদ্ধ করে"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 47,
+      "id": "89"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        2
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Focusing on the outcome is not the main value of practical work.",
+          "Practical work gives concrete experience that aids longer retention; keyed.",
+          "It usually shifts emphasis from the teacher to the learner, not enhances the teacher's role.",
+          "Affective development can occur, but retention of information is the keyed importance."
+        ],
+        "note": "Topic: practical work at primary level."
+      },
+      "bn": {
+        "reasons": [
+          "ফলাফলে মনোযোগ দেওয়া ব্যবহারিক কাজের মূল মূল্য নয়।",
+          "ব্যবহারিক কাজ প্রত্যক্ষ অভিজ্ঞতা দেয়, যা তথ্য দীর্ঘকাল মনে রাখতে সাহায্য করে; মূল চাবি (key)।",
+          "এটি সাধারণত শিক্ষকের ভূমিকা কমিয়ে শিক্ষার্থীর দিকে নিয়ে যায়, বাড়ায় না।",
+          "আবেগীয় বিকাশ ঘটতে পারে, তবে তথ্য ধরে রাখাই মূল গুরুত্ব।"
+        ],
+        "note": "বিষয়: প্রাথমিক স্তরে ব্যবহারিক কাজ (practical work) ও তথ্য ধরে রাখা (retention)।"
+      }
+    }
+  },
+  {
+    "number": 90,
+    "section": "evs",
+    "language": "en",
+    "text": {
+      "stem": "Shabana was conducting an activity to teach classification. She asked her students to place things in different groups.\nRiddhi placed knife and apple together in one group. What should Shabana do ?",
+      "options": [
+        "Tell Riddhi that knife is a metal and must be placed along with other metals.",
+        "Tell Riddhi that apple is a fruit and must be placed along with other fruits.",
+        "Tell Riddhi that she has placed knife and apple together in one group, which is wrong.",
+        "Ask Riddhi to explain why she has placed knife and apple together in one group."
+      ]
+    },
+    "translation": {
+      "stem": "শবানা শ্রেণিবিন্যাস শেখানোর জন্য একটি কার্যকলাপ পরিচালনা করছিলেন। তিনি তার শিক্ষার্থীদের জিনিসগুলি বিভিন্ন দলে রাখতে বললেন।\nরিদ্ধি একটি ছুরি ও একটি আপেল একই দলে রাখল। শবানার কী করা উচিত?",
+      "options": [
+        "রিদ্ধিকে বলা যে ছুরি ধাতু এবং এটি অবশ্যই অন্যান্য ধাতুর সঙ্গে রাখতে হবে।",
+        "রিদ্ধিকে বলা যে আপেল একটি ফল এবং এটি অবশ্যই অন্যান্য ফলের সঙ্গে রাখতে হবে।",
+        "রিদ্ধিকে বলা যে সে ছুরি ও আপেল একই দলে রেখেছে, যা ভুল।",
+        "রিদ্ধিকে জিজ্ঞাসা করা যে সে কেন ছুরি ও আপেল একই দলে রেখেছে তা ব্যাখ্যা করতে।"
+      ]
+    },
+    "source": {
+      "file": "CTET_Dec-2022-CBT_2023-01-17_Paper-I_L1-Hindi_L2-English_Question-Paper_No-Bengali_Official.pdf",
+      "page": 47,
+      "id": "90"
+    },
+    "rule": {
+      "kind": "choices",
+      "options": [
+        4
+      ]
+    },
+    "explanation": {
+      "en": {
+        "reasons": [
+          "Telling Riddhi the metal rule ignores her own grouping rationale.",
+          "Telling Riddhi the fruit rule also imposes the teacher's classification.",
+          "Simply calling it wrong closes down reasoning.",
+          "Asking Riddhi to explain her grouping invites her to justify and reflect; keyed."
+        ],
+        "note": "Topic: classification and children's reasoning."
+      },
+      "bn": {
+        "reasons": [
+          "ছুরি ধাতু—এই নিয়ম বললে রিদ্ধির নিজের দলবদ্ধতার যুক্তি উপেক্ষিত হয়।",
+          "আপেল ফল—এই নিয়ম বললেও শিক্ষকের শ্রেণিবিন্যাস চাপিয়ে দেওয়া হয়।",
+          "শুধু ভুল বলা শিশুর যুক্তি বন্ধ করে দেয়।",
+          "রিদ্ধিকে তার দলবদ্ধতার কারণ ব্যাখ্যা করতে বললে সে যুক্তি ও প্রতিফলনের সুযোগ পায়; মূল চাবি (key)।"
+        ],
+        "note": "বিষয়: শ্রেণিবিন্যাস (classification) ও শিশুর যুক্তি (reasoning)।"
+      }
+    }
+  }
+]
