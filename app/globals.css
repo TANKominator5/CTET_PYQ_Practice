@@ -108,12 +108,16 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 .paper-table li + li { border-top: 1px solid var(--line); }
 .paper-table a { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto auto; align-items: center; gap: .8rem; min-height: 65px; padding: .55rem .8rem; }
 .paper-table a:hover { background: #edf3e7; }
+.paper-table a.paper-solved { background: #ddeccb; }
+.paper-table a.paper-solved:hover { background: #cfdfb4; }
+.paper-table a.paper-solved .paper-icon { background: var(--green); color: #fff; }
 .paper-name { display: grid; gap: .14rem; }
 .paper-name strong { font-weight: 820; }
 .paper-name > span, .paper-count { font-size: .82rem; color: var(--muted); }
 .paper-arrow { color: var(--green); }
 .badge { display: inline-flex; align-items: center; vertical-align: middle; width: max-content; padding: .22rem .46rem; color: #48574d; background: #e9eee5; border-radius: 5px; font-size: .7rem; font-weight: 800; }
 .badge.ready { color: var(--green); background: var(--soft); }
+.badge.solved { gap: .25rem; color: #fff; background: var(--green); }
 .empty { border: 1px dashed #a4b6a6; border-radius: 10px; padding: 2rem 1rem; text-align: center; color: var(--muted); }
 .empty > svg { margin-inline: auto; color: var(--green); }
 .empty h2 { font-size: 1.2rem; font-weight: 800; margin: .55rem 0; color: var(--ink); }

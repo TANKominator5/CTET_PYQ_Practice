@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowUpRight, BookCopy, Search, SearchX } from "lucide-react";
+import { ArrowUpRight, BookCopy, Check, Search, SearchX } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import type { Paper } from "@/lib/content-types";
@@ -16,7 +16,8 @@ function preferredLanguages(paper: Paper) {
   return Number(paper.language1 === "English" && paper.language2 === "Bengali");
 }
 
-export function PaperLibrary({ papers, readyMarks }: { papers: Paper[]; readyMarks: Record<string, number> }) {
+export function PaperLibrary({ papers, readyMarks, solvedPaperIds }: { papers: Paper[]; readyMarks: Record<string, number>; solvedPaperIds: string[] }) {
+  const solved = new Set(solvedPaperIds);
   const [year, setYear] = useState<number | null>(null);
   const [query, setQuery] = useState("");
   const years = Array.from(new Set(papers.map((paper) => paper.year)));
@@ -40,18 +41,21 @@ export function PaperLibrary({ papers, readyMarks }: { papers: Paper[]; readyMar
             <header><h2>{session}</h2><span>{list.length} {list.length === 1 ? "version" : "versions"}</span></header>
             <ul className="paper-table">
               {list.toSorted((a, b) => b.sitting.localeCompare(a.sitting) || b.label.localeCompare(a.label) ||
-                preferredLanguages(b) - preferredLanguages(a)).map((paper) => (
+                preferredLanguages(b) - preferredLanguages(a)).map((paper) => {
+                const isSolved = solved.has(paper.id);
+                return (
                 <li key={paper.id}>
-                  <Link href={`/papers/${paper.id}`}>
+                  <Link href={`/papers/${paper.id}`} className={isSolved ? "paper-solved" : undefined}>
                     <span className="paper-icon"><BookCopy size={19} /></span>
                     <span className="paper-name"><strong>{paper.label}{paper.sitting.length > 7 && ` · ${new Date(`${paper.sitting}T12:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" })}`}</strong>
                       <span>{languageLabel(paper)}{paper.partial ? " · Supplement only" : ""}</span></span>
                     <span className="paper-count">{readyMarks[paper.id] ?? paper.sections.length * 30} marks</span>
-                    <span className={paper.id in readyMarks ? "badge ready" : "badge"}>{paper.id in readyMarks ? "Ready" : "In review"}</span>
+                    <span className={isSolved ? "badge solved" : paper.id in readyMarks ? "badge ready" : "badge"}>{isSolved ? <><Check size={12} /> Solved</> : paper.id in readyMarks ? "Ready" : "In review"}</span>
                     <ArrowUpRight size={17} className="paper-arrow" />
                   </Link>
                 </li>
-              ))}
+                );
+              })}
             </ul>
           </section>
         ))}
