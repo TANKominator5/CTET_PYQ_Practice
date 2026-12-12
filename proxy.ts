@@ -6,6 +6,9 @@ export async function proxy(request: NextRequest) {
   let response = NextResponse.next({ request });
   const config = supabaseConfig();
   if (!config || !request.cookies.getAll().some(({ name }) => name.startsWith("sb-"))) return response;
+  // Server Function calls verify the learner themselves (requireLearner), and can
+  // write refreshed cookies directly, so skip the extra auth round trip here.
+  if (request.headers.has("next-action")) return response;
 
   const client = createServerClient(config.url, config.key, {
     cookies: {

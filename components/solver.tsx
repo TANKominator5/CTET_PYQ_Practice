@@ -3,7 +3,7 @@
 import { ArrowLeft, ArrowRight, Check, Clock3, Flag, Languages, LayoutGrid } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useCallback, useEffect, useRef, useState, useTransition } from "react";
+import { useCallback, useEffect, useRef, useState, type RefObject } from "react";
 import { editAttempt } from "@/app/attempt/actions";
 import { outcomeFor, type Attempt, type AttemptEdit } from "@/lib/attempt";
 import { modeNames, sectionNames, type Feedback, type Option, type QuestionView } from "@/lib/content-types";
@@ -15,19 +15,73 @@ function formatTimer(seconds: number) {
     .map((value) => String(value).padStart(2, "0")).join(":");
 }
 
+/** What the server will make of an edit, applied locally so the screen updates at once. */
+function applyEdit(attempt: Attempt, edit: AttemptEdit): Attempt {
+  switch (edit.kind) {
+    case "position":
+      return { ...attempt, position: edit.number };
+    case "answer":
+      if (attempt.mode !== "exam" && attempt.answers[edit.number]) return attempt;
+      return { ...attempt, position: edit.number, answers: { ...attempt.answers, [edit.number]: edit.option } };
+    case "clear": {
+      const answers = { ...attempt.answers };
+      delete answers[edit.number];
+      return { ...attempt, position: edit.number, answers };
+    }
+    case "flag":
+      return {
+        ...attempt, position: edit.number,
+        flags: attempt.flags.includes(edit.number) ? attempt.flags.filter((n) => n !== edit.number) : [...attempt.flags, edit.number],
+      };
+    default:
+      return attempt;
+  }
+}
+
+function ExamTimer({ deadline, openedAt, offset, onExpiredChange }: {
+  deadline: number; openedAt: number; offset: RefObject<number>; onExpiredChange: (expired: boolean) => void;
+}) {
+  const [now, setNow] = useState(openedAt);
+  const callback = useRef(onExpiredChange);
+  const remaining = Math.max(0, Math.ceil((deadline - now) / 1000));
+  const expired = remaining === 0;
+
+  useEffect(() => {
+    callback.current = onExpiredChange;
+  });
+  useEffect(() => {
+    const interval = window.setInterval(() => setNow(Date.now() + offset.current), 250);
+    return () => window.clearInterval(interval);
+  }, [offset]);
+  useEffect(() => {
+    callback.current(expired);
+  }, [expired]);
+
+  return (
+    <div className={`timer ${remaining <= 300 ? "timer-low" : ""}`} role="timer" aria-label="Time remaining">
+      <Clock3 size={19} /><span>{formatTimer(remaining)}</span>
+    </div>
+  );
+}
+
 export function Solver({ initial, questions, checked, openedAt, title }: {
   initial: Attempt; questions: QuestionView[]; checked: Record<number, Feedback>; openedAt: number; title: string;
 }) {
   const router = useRouter();
+  // `attempt` is what the learner sees: the server's last answer plus edits still being saved.
   const [attempt, setAttempt] = useState(initial);
   const [feedback, setFeedback] = useState(checked);
   const [revealed, setRevealed] = useState<number | null>(null);
   const [confirm, setConfirm] = useState(false);
   const [error, setError] = useState("");
-  const [pending, startTransition] = useTransition();
-  const [serverClock, setServerClock] = useState(openedAt);
-  const offset = useRef<number | null>(null);
-  const requestedTimeout = useRef(false);
+  const [saving, setSaving] = useState(false);
+  const [finishing, setFinishing] = useState(false);
+  const [expired, setExpired] = useState(false);
+  const confirmed = useRef(initial);
+  const shown = useRef(initial);
+  const queue = useRef<AttemptEdit[]>([]);
+  const running = useRef(false);
+  const offset = useRef(0);
   const feedbackRef = useRef<HTMLDivElement>(null);
   const exam = attempt.mode === "exam";
   const results = `/attempt/${attempt.id}/results`;
@@ -38,65 +92,111 @@ export function Solver({ initial, questions, checked, openedAt, title }: {
   const outcome = explanation ? outcomeFor(explanation.rule, answer) : null;
   const reveal = revealed === question.number;
   const answered = Object.keys(attempt.answers).length;
-  const remaining = attempt.deadline_at ? Math.max(0, Math.ceil((Date.parse(attempt.deadline_at) - serverClock) / 1000)) : null;
 
-  const save = useCallback((edit: AttemptEdit) => {
-    setError("");
-    startTransition(async () => {
-      try {
-        const result = await editAttempt(attempt.id, attempt.version, edit);
+  const show = useCallback((next: Attempt) => {
+    shown.current = next;
+    setAttempt(next);
+  }, []);
+
+  // Saves run one at a time: each needs the version the previous one produced,
+  // and the server ignores an edit made against an out-of-date version.
+  const drain = useCallback(async () => {
+    if (running.current) return;
+    running.current = true;
+    setSaving(true);
+    const fail = (message: string) => {
+      queue.current = [];
+      // Fall back to what is actually saved, but stay on the question being viewed.
+      show({ ...confirmed.current, position: shown.current.position });
+      setFinishing(false);
+      setError(message);
+    };
+    try {
+      while (queue.current.length) {
+        const edit = queue.current.shift()!;
+        const before = confirmed.current;
+        let result: Awaited<ReturnType<typeof editAttempt>>;
+        try {
+          result = await editAttempt(before.id, before.version, edit);
+        } catch {
+          fail("The connection was interrupted. Try saving again.");
+          break;
+        }
         if ("error" in result) {
-          setError(result.error);
-          return;
+          fail(result.error);
+          break;
         }
         offset.current = result.serverTime - Date.now();
-        setServerClock(result.serverTime);
         const updated = result.attempt;
-        setAttempt(updated);
+        confirmed.current = updated;
         if (result.feedback) {
           const { number, data } = result.feedback;
           setFeedback((current) => ({ ...current, [number]: data }));
-          if (edit.kind === "answer" && edit.number === number) {
+          if (edit.kind === "answer" && edit.number === number && shown.current.position === number) {
             requestAnimationFrame(() => feedbackRef.current?.focus({ preventScroll: true }));
           }
         }
-        if (edit.kind !== "refresh" && !updated.finished_at) {
-          const didApply = edit.kind === "answer" ? updated.answers[edit.number] === edit.option
-            : edit.kind === "position" ? updated.position === edit.number
-            : edit.kind === "clear" ? !updated.answers[edit.number]
-            : edit.kind === "flag" && attempt.flags.includes(edit.number) !== updated.flags.includes(edit.number);
-          if (!didApply) setError("This attempt changed in another tab or device. Check the saved answers and try again.");
+        if (updated.finished_at) {
+          queue.current = [];
+          show(updated);
+          setConfirm(false);
+          if (exam) router.replace(results);
+          else setFinishing(false);
+          break;
         }
-        if (exam && updated.finished_at) router.replace(results);
-        else if (edit.kind === "finish" || edit.kind === "refresh") setConfirm(false);
-      } catch {
-        setError("The connection was interrupted. Try saving again.");
+        const didApply = edit.kind === "answer" ? updated.answers[edit.number] === edit.option
+          : edit.kind === "position" ? updated.position === edit.number
+          : edit.kind === "clear" ? !updated.answers[edit.number]
+          : edit.kind === "flag" ? before.flags.includes(edit.number) !== updated.flags.includes(edit.number)
+          : true;
+        if (!didApply) {
+          fail("This attempt changed in another tab or device. Check the saved answers and try again.");
+          break;
+        }
+        if (edit.kind === "finish" || edit.kind === "refresh") {
+          setConfirm(false);
+          setFinishing(false);
+        }
+        show(queue.current.reduce(applyEdit, updated));
       }
-    });
-  }, [attempt.flags, attempt.id, attempt.version, exam, results, router]);
-
-  useEffect(() => {
-    if (!exam || attempt.finished_at) return;
-    if (offset.current === null) offset.current = openedAt - Date.now();
-    const interval = window.setInterval(() => setServerClock(Date.now() + (offset.current ?? 0)), 250);
-    return () => window.clearInterval(interval);
-  }, [exam, attempt.finished_at, openedAt]);
-
-  useEffect(() => {
-    if (remaining === 0 && !pending && !attempt.finished_at && !requestedTimeout.current) {
-      requestedTimeout.current = true;
-      save({ kind: "refresh" });
-    } else if (remaining !== null && remaining > 0) {
-      requestedTimeout.current = false;
+    } finally {
+      running.current = false;
+      setSaving(false);
     }
-  }, [remaining, pending, attempt.finished_at, save]);
+  }, [exam, results, router, show]);
+
+  const save = useCallback((edit: AttemptEdit) => {
+    setError("");
+    // Only the latest position matters, so rapid navigation becomes one save.
+    if (edit.kind === "position") queue.current = queue.current.filter((item) => item.kind !== "position");
+    queue.current.push(edit);
+    show(applyEdit(shown.current, edit));
+    if (edit.kind === "finish" || edit.kind === "refresh") setFinishing(true);
+    void drain();
+  }, [drain, show]);
+
+  useEffect(() => {
+    offset.current = openedAt - Date.now();
+  }, [openedAt]);
+
+  useEffect(() => {
+    if (!saving) return;
+    const warn = (event: BeforeUnloadEvent) => event.preventDefault();
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [saving]);
+
+  const onExpiredChange = (value: boolean) => {
+    setExpired(value);
+    if (value && !confirmed.current.finished_at) save({ kind: "refresh" });
+  };
 
   function navigate(number: number) {
     setRevealed(null);
     save({ kind: "position", number });
   }
 
-  const blocked = pending || Boolean(attempt.finished_at) || remaining === 0;
+  const blocked = finishing || Boolean(attempt.finished_at) || expired;
   const selectLocked = blocked || (!exam && Boolean(answer));
   return (
     <main id="main" className="wrap page attempt-page">
@@ -104,11 +204,11 @@ export function Solver({ initial, questions, checked, openedAt, title }: {
         <div>
           <Link className="back-link" href={`/papers/${attempt.paper_id}`}><ArrowLeft size={16} /> Paper details</Link>
           <h1>{title}</h1>
-          <p>{modeNames[attempt.mode]} mode <span aria-hidden="true">·</span> {answered}/{attempt.numbers.length} answered</p>
+          <p>{modeNames[attempt.mode]} mode <span aria-hidden="true">·</span> {answered}/{attempt.numbers.length} answered
+            {saving && <> <span aria-hidden="true">·</span> Saving…</>}</p>
         </div>
-        {remaining !== null && <div className={`timer ${remaining <= 300 ? "timer-low" : ""}`} role="timer" aria-label="Time remaining">
-          <Clock3 size={19} /><span>{formatTimer(remaining)}</span>
-        </div>}
+        {attempt.deadline_at && !attempt.finished_at && <ExamTimer deadline={Date.parse(attempt.deadline_at)} openedAt={openedAt}
+          offset={offset} onExpiredChange={onExpiredChange} />}
       </header>
       <div className="solve-layout">
         <section className="panel solve-panel" aria-label="Current question">
@@ -138,7 +238,7 @@ export function Solver({ initial, questions, checked, openedAt, title }: {
             })}
           </div>
           {error && <p className="notice" role="alert">{error}</p>}
-          {remaining === 0 && !attempt.finished_at && <button type="button" className="button primary" disabled={pending} onClick={() => save({ kind: "refresh" })}>Finish expired exam</button>}
+          {expired && !attempt.finished_at && <button type="button" className="button primary" disabled={finishing} onClick={() => save({ kind: "refresh" })}>Finish expired exam</button>}
           {explanation && outcome && <div ref={feedbackRef} tabIndex={-1} aria-label="Answer feedback"><FeedbackPanel data={explanation} outcome={outcome} selected={answer} /></div>}
           <div className="solve-actions">
             <button className="button secondary small" type="button" disabled={blocked || index <= 0}

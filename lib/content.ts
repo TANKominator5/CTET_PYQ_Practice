@@ -19,7 +19,30 @@ export function questionSection(number: number): Section {
   return "language2";
 }
 
-export const loadEdition = cache(async (id: string, revision?: string) => {
+type Edition = { revision: string; questions: Question[]; marks: number };
+
+// A revision is the hash of the file's contents, so a parsed revision never goes
+// stale. Keep the most recently used ones across requests: answering a question
+// otherwise re-reads, hashes and parses the whole paper on every click.
+const recentEditions = new Map<string, Promise<Edition | null>>();
+const recentEditionLimit = 12;
+
+export const loadEdition = cache((id: string, revision?: string): Promise<Edition | null> => {
+  if (!revision) return readEdition(id);
+  const key = `${id}:${revision}`;
+  let edition = recentEditions.get(key);
+  if (edition) {
+    recentEditions.delete(key);
+  } else {
+    edition = readEdition(id, revision);
+    edition.then((value) => { if (!value) recentEditions.delete(key); }, () => recentEditions.delete(key));
+  }
+  recentEditions.set(key, edition);
+  while (recentEditions.size > recentEditionLimit) recentEditions.delete(recentEditions.keys().next().value!);
+  return edition;
+});
+
+async function readEdition(id: string, revision?: string): Promise<Edition | null> {
   if (!findPaper(id) || (revision && !/^[a-f0-9]{16}$/.test(revision))) return null;
   try {
     const file = revision ? `${id}.${revision}.json` : `${id}.json`;
@@ -38,7 +61,7 @@ export const loadEdition = cache(async (id: string, revision?: string) => {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") return null;
     throw error;
   }
-});
+}
 
 export const readyPaperIds = cache(async () => {
   try {
